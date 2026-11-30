@@ -9,11 +9,13 @@
     "changed": 13,
     "changedMeaning": "仅修正13条天津摘要中岗位编号与人数连写的歧义，名额和条件未变",
     "removed": 0,
-    "todayNewCampus": 3,
+    "todayNewCampus": 0,
     "newInPersonPositionRows": 3,
     "excludedOfficialNoticesOrOriginalEmployerBriefs": 3,
     "knownExcludedPositionRows": 16,
-    "countingNote": "衢州2个在职教师岗、江铃14个专业/学历不符岗位分别按具体行计；北科院、南开科研助理及财开按3份公告/企业原简章计，不将二者相加冒充新职位。"
+    "countingNote": "衢州2个在职教师岗、江铃14个专业/学历不符岗位分别按具体行计；北科院、南开科研助理及财开按3份公告/企业原简章计，不将二者相加冒充新职位。",
+    "todayNewUnifiedExam": 3,
+    "campusCountingNote": "按jobs.recruitChannel严格计数：新增3条均为统一招考，新增校园招聘为0；面向应届不自动等同校园招聘。"
   },
   "cloud": {
     "updatedAt": "北京时间 2026-11-30 14:39",

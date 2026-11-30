@@ -1,0 +1,1228 @@
+{
+  "date": "2026-11-30",
+  "repository": "peggie1/job-radar",
+  "result": {
+    "before": 116,
+    "after": 119,
+    "added": 3,
+    "addedHeadcount": 7,
+    "changed": 13,
+    "changedMeaning": "仅修正13条天津摘要中岗位编号与人数连写的歧义，名额和条件未变",
+    "removed": 0,
+    "todayNewCampus": 3,
+    "newInPersonPositionRows": 3,
+    "excludedOfficialNoticesOrOriginalEmployerBriefs": 3,
+    "knownExcludedPositionRows": 16,
+    "countingNote": "衢州2个在职教师岗、江铃14个专业/学历不符岗位分别按具体行计；北科院、南开科研助理及财开按3份公告/企业原简章计，不将二者相加冒充新职位。"
+  },
+  "cloud": {
+    "updatedAt": "北京时间 2026-11-30 14:39",
+    "discoveredCumulative": 245,
+    "successfulSources": 11,
+    "totalSources": 96,
+    "newOrSeen": 84,
+    "reviewedPrimaryPoolItems": 7,
+    "reviewedAutomatedItems": 5,
+    "reviewedManualPoolItems": 2,
+    "promotedFromCloud": 0,
+    "excluded": 2,
+    "duplicateExistingNotice": 1,
+    "pending": 4,
+    "dispositions": [
+      {
+        "id": "lead-d24831d1a3d3fcdf",
+        "title": "天津市西青区教育系统2027年公开招聘公告",
+        "status": "duplicate_existing_notice",
+        "url": "https://tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427",
+        "canonicalExistingUrl": "https://www.tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427",
+        "existingIds": [
+          "tianjin-xiqing-zhangjiawo-geo-2-2027",
+          "tianjin-xiqing-shiyan-xiqing-2027",
+          "tianjin-xiqing-zhongbei-2027",
+          "tianjin-xiqing-bureau-affiliated-2027"
+        ],
+        "reason": "11月24日官方83名事业编总招，2025/2026未就业及2027应届可报。www和无www为同一公告，不把云端新增URL当新增地理岗。原始计划附件链接已定位；本次未重复逐行读表，未证实4岗条件变化。",
+        "attachmentUrl": "https://cms.tjxqjy.cn/displaypage/upload/200908120945320321/200908121002502756/200908121006430835/FILE/2026/11/24/2026112410364030612.xlsx"
+      },
+      {
+        "leadId": "lead-76ea2e44bcb92b92",
+        "relatedLeadIds": [
+          "lead-baae8d2902f3dccb"
+        ],
+        "org": "江铃汽车股份有限公司",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120888.html",
+        "employerPortal": "https://jmc.zhiye.com/campus",
+        "officialPositionQuery": "https://jmc.zhiye.com/api/JobAd/GetJobAdPageList",
+        "status": "pending-one-role-major-and-nature",
+        "verification": "普通无登录独立浏览器读取官方门户及其实际调用的公开岗位查询接口，随后按该原请求查询全部15个校园岗位，读取每岗Duty、Require和职位ID；未猜接口、未登录或投递。",
+        "excludedPositionCount": 14,
+        "excludedPositionIds": [
+          561317188,
+          561317189,
+          561317190,
+          561317191,
+          561317192,
+          561317193,
+          561317194,
+          561317195,
+          561317197,
+          561317196,
+          561317198,
+          561317199,
+          561317200,
+          561317201
+        ],
+        "exclusionReason": "博士岗限博士；其余对应整车零部件、工程项目、动力、仿真、整车性能、软件质量、海外产品、技术销售、供应商质量、智能制造、投产及现场工艺等均列车辆、机械、电气、材料、软件、工程等专业；海外市场KD/客户洞察明确市场营销、国际贸易、商务英语或英葡西语类，并需适应海外派驻。人文地理研究或GIS基础不能替代这些专业，也不因出现市场规划、ESG或碳管理字样自动判合格。",
+        "pendingPosition": {
+          "positionId": 561317187,
+          "title": "职能管理岗",
+          "duty": "成本、财务分析、ESG项目、战略推进等相关工作",
+          "major": "车辆工程、经济、金融、财务分析、会计学、可持续发展、法律、工商管理等相关专业",
+          "graduateRule": "2027应届本硕博，2025、2026择业未就业者亦可投递，取得毕业学位证；CET4及以上",
+          "reason": "未列地理学或人文地理，是否按可持续发展相关专业认可需单位确认；更像泛职能备选，不包装成区域产业研究岗。还未独立闭环上市公司当前控制性质、实际合同主体、岗位城市及薪资，故不晋级。",
+          "deadlineNote": "接口EndTime为0001-01-01占位，不能当真实截止或永久有效；高校页今日上新亦不能据此补造期限。"
+        },
+        "travelNote": "职能边界岗如后续确认可报，也只作备选，不建议为宣讲会专程跨城；先确认实际岗位、城市及待遇。",
+        "id": "lead-76ea2e44bcb92b92"
+      },
+      {
+        "leadId": "lead-fa4b129ff8060bf5",
+        "relatedLeadIds": [
+          "lead-6955638721accd91"
+        ],
+        "org": "中国供销集团及所属招聘单位",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120874.html",
+        "officialAnnouncement": "https://zggxjt.iguopin.com/notice",
+        "officialPositionList": "https://zggxjt.iguopin.com/job",
+        "status": "pending-concrete-role-details",
+        "newVerification": "今日国聘官方公告及具体职位列表已可公开读取，与11月29日仅页面壳/连接失败不同。原公告确认11月12日至12月6日报名、2027应届及初次就业留学回国、笔试面试及考察体检；具体列表显示24个岗位及招聘单位，不把高校集团级不限专业标签当具体职位条件。",
+        "concretePositionsSeen": [
+          {
+            "org": "中国供销电子商务有限公司",
+            "titles": [
+              "区域服务岗",
+              "产业帮扶市场经理岗",
+              "业务经理岗",
+              "业务结算岗",
+              "后端开发岗",
+              "法务岗"
+            ],
+            "location": "北京西城区"
+          },
+          {
+            "org": "中国供销农产品集团有限公司",
+            "title": "项目管理岗",
+            "location": "北京西城区"
+          },
+          {
+            "org": "中国供销商贸流通集团有限公司",
+            "title": "投资运营岗",
+            "location": "北京西城区"
+          },
+          {
+            "org": "北京全国棉花交易市场集团有限公司",
+            "title": "文字岗",
+            "location": "北京西城区"
+          },
+          {
+            "org": "中国供销粮油有限公司",
+            "titles": [
+              "法务岗",
+              "信息管理岗"
+            ],
+            "location": "上海静安区"
+          }
+        ],
+        "reason": "已取得具体单位和职位名称，但未取得这些岗位的完整专业、职责及合同主体。尝试区域服务岗公开详情一次，页面动态加载不稳定，点击等待30秒超时后不反复重试。产业帮扶、区域服务、项目管理可能涉及市场客户或招商销售，未读具体职责不得写成产业研究或网点布局分析。",
+        "extraEligibilityRisks": "公告写普通高校应届生于2027年7月前取得2027年度双证；用户预计2027年7月毕业，是否满足该具体截止口径亦需确认。总社全资社有企业的性质不直接等同国务院国资委直属央企，且集团性质不能替代实际用人单位、劳动合同主体核验。",
+        "graduateYear": "2027届，取得双证具体月份口径待确认",
+        "deadline": "2026-12-06",
+        "notPromoted": true,
+        "id": "lead-fa4b129ff8060bf5"
+      },
+      {
+        "leadId": "lead-9a0be72cb267c74b",
+        "org": "浙江省财开集团有限公司",
+        "position": "集团管理培训生",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120124.html",
+        "employerPortal": "https://www.zjsck.com/",
+        "status": "excluded-expired-source-and-major",
+        "sourceReadback": "今日高校原链接直接显示该信息已过期。最新线索快照保留的原简章专业列经济、管理、法学，理学仅数学，工学仅电子信息与计算机；不是所有理学均可报，人文地理不符合。",
+        "secondaryWindowLead": "第三方同公告写11月16日24时截止；因本次未重新取得单位官网完整原公告，不把第三方日期写作新岗位的已核截止。",
+        "reason": "高校原页已失效且原始专业范围明确不含人文地理，线索不晋级；不因单位经营资产资源管理就扩大专业。",
+        "id": "lead-9a0be72cb267c74b"
+      },
+      {
+        "id": "lead-b58fa26e981f5773",
+        "status": "excluded",
+        "isAutomatedCloudLead": true,
+        "title": "北京市科学技术研究院2026年度急需紧缺人才引进公告",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261126_4958307.html",
+        "reason": "当日官方域名索引提供完整原文，通用条件明确博士学位、正高级职称和北京市常住户口；人文地理硕士、晋城户籍不符合。截止12月7日不改变资格判断。",
+        "readLimit": "直接open解析初次只返回页头；后用官方域名搜索拿到完整正文重核，不声称已逐行读附件。"
+      },
+      {
+        "id": "sinomaps-geography-editor-social-2026-pending-2027",
+        "status": "pending",
+        "isAutomatedCloudLead": false,
+        "title": "中国地图出版社科普和少儿分社地理编辑",
+        "url": "https://www.sinomaps.com/xwdt/gsgg/202609/23/1662676311596902373.html",
+        "reason": "今日已完整读取官网正文。地理相关硕士、北京及税前月1万—1.5万元明确，但仍为社会招聘，未写2027届预聘或当前报名截止。当前未毕业者是否受理、是否仍有缺额须单位确认，不直接晋级。"
+      },
+      {
+        "id": "manual-citic-puyu-2027-official-role-pending",
+        "status": "pending",
+        "isAutomatedCloudLead": false,
+        "title": "中信出版2027璞玉计划具体编辑岗",
+        "url": "https://app135149.dingtalkoxm.com/campus-recruitment/zxcb/100004552#/",
+        "reason": "企业指定网申入口当前不可读，高校原简章入口仅用于发现。未闭环具体编辑岗位专业、合同主体及当前期限，不用集团2027总简章推定人文地理符合所有编辑岗。"
+      }
+    ],
+    "note": "3个新岗位来自主动检索并核验衢州原文及两份附件，不算云端晋级。relatedLeadIds为同公告关联来源，不再重复计作一次独立完整核验；累计245及newOrSeen84不是已核验岗位数。"
+  },
+  "newPositions": [
+    {
+      "id": "quzhou-bj11-geography-1-2027",
+      "org": "北京十一衢州实验中学",
+      "title": "高中地理教师1（2027应届，序号25）",
+      "headcount": "2人",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 12:00",
+      "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+      "travelAdvice": "值得专程去"
+    },
+    {
+      "id": "quzhou-municipal-junior-social-politics-1-2027",
+      "org": "衢州市教育局直属义教段学校",
+      "title": "初中社政教师1（2027应届，序号64）",
+      "headcount": "3人",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 12:00",
+      "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+      "travelAdvice": "拿到正式面试再去"
+    },
+    {
+      "id": "quzhou-municipal-junior-social-politics-2-2027",
+      "org": "衢州市教育局直属义教段学校",
+      "title": "初中社政教师2（2027应届，序号65）",
+      "headcount": "2人",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 12:00",
+      "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+      "travelAdvice": "拿到正式面试再去"
+    }
+  ],
+  "criticalRestrictions": {
+    "source": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+    "deadline": "2026-12-04 12:00",
+    "writtenExam": "2026-12-13 09:00至11:00",
+    "onePostOnly": true,
+    "integrity": "入围面试及后续环节不得主动放弃；违反记入诚信档案，三年内不得报考本区域教师招聘。不扩大为全国所有公职招聘。",
+    "service": "试用期合格后签订5年服务期协议，试用具体长度未说明。",
+    "examConflict": "与西青教师12月13日笔试同日，先核时间和行程；不能保证兼考。",
+    "generalTravel": "先评估真实就职意愿、诚信限制、服务期与路费；高中地理正式考试可考虑专程，社政综合岗先确认授课和分配，不为普通宣讲跨城。"
+  },
+  "near7DayDeadlines": [
+    {
+      "id": "fuzhou-municipal-gezhi-geography-06-2027",
+      "org": "福州格致中学",
+      "title": "高中地理教师（岗位6，合并招考后选岗）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 17:30",
+      "url": "https://jyj.fuzhou.gov.cn/zwgk/tzgg/202611/t20261124_5396336.htm"
+    },
+    {
+      "id": "fuzhou-municipal-senior-geography-06-2027",
+      "org": "福州高级中学",
+      "title": "完中地理教师（岗位6，合并招考后选岗）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 17:30",
+      "url": "https://jyj.fuzhou.gov.cn/zwgk/tzgg/202611/t20261124_5396336.htm"
+    },
+    {
+      "id": "fuzhou-municipal-no11-geography-06-2027",
+      "org": "福州第十一中学",
+      "title": "完中地理教师（岗位6，合并招考后选岗）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 17:30",
+      "url": "https://jyj.fuzhou.gov.cn/zwgk/tzgg/202611/t20261124_5396336.htm"
+    },
+    {
+      "id": "fuzhou-municipal-no19-geography-06-2027",
+      "org": "福州第十九中学",
+      "title": "初中地理教师（岗位6，合并招考后选岗）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 17:30",
+      "url": "https://jyj.fuzhou.gov.cn/zwgk/tzgg/202611/t20261124_5396336.htm"
+    },
+    {
+      "id": "fuzhou-municipal-tsinghua-geography-06-2027",
+      "org": "清华附中福州学校",
+      "title": "完中地理教师（岗位6，合并招考后选岗）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 17:30",
+      "url": "https://jyj.fuzhou.gov.cn/zwgk/tzgg/202611/t20261124_5396336.htm"
+    },
+    {
+      "id": "esph-science-editor-campus-2027",
+      "org": "教育科学出版社有限公司",
+      "title": "科学编辑（2027届）",
+      "deadline": "2026-12-02",
+      "applyEnd": "2026-12-02 24:00",
+      "url": "https://jybzp.chsi.com.cn/home/bul/announcement/ox46z75cse945nsd"
+    },
+    {
+      "id": "tianjin-xiqing-zhangjiawo-geo-2-2027",
+      "org": "天津市西青区张家窝中学",
+      "title": "中学地理教师（二）（2027统招，序号4）",
+      "deadline": "2026-12-03",
+      "applyEnd": "2026-12-03 16:00",
+      "url": "https://www.tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427"
+    },
+    {
+      "id": "tianjin-xiqing-shiyan-xiqing-2027",
+      "org": "天津市实验中学西青学校",
+      "title": "中学地理教师（2027统招，序号24）",
+      "deadline": "2026-12-03",
+      "applyEnd": "2026-12-03 16:00",
+      "url": "https://www.tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427"
+    },
+    {
+      "id": "tianjin-xiqing-zhongbei-2027",
+      "org": "天津市西青区中北中学",
+      "title": "中学地理教师（2027统招，序号27）",
+      "deadline": "2026-12-03",
+      "applyEnd": "2026-12-03 16:00",
+      "url": "https://www.tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427"
+    },
+    {
+      "id": "tianjin-xiqing-bureau-affiliated-2027",
+      "org": "天津市西青区教育局直属学校",
+      "title": "中学地理教师（2027统招，序号46）",
+      "deadline": "2026-12-03",
+      "applyEnd": "2026-12-03 16:00",
+      "url": "https://www.tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427"
+    },
+    {
+      "id": "tianjin-first-2027-geography-20",
+      "org": "天津市滨海新区塘沽第一中学",
+      "title": "中学地理教师1（2027统招，序号20）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-21",
+      "org": "天津市滨海新区塘沽第一中学",
+      "title": "中学地理教师2（2027统招，序号21）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-50",
+      "org": "天津市滨海新区塘沽第二中学",
+      "title": "中学地理教师（2027统招，序号50）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-56",
+      "org": "天津市滨海新区塘沽第三中学",
+      "title": "中学地理教师（2027统招，序号56）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-64",
+      "org": "天津市滨海新区塘沽渤海石油第一中学",
+      "title": "中学地理教师（2027统招，序号64）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-74",
+      "org": "天津市滨海新区远洋城中学",
+      "title": "中学地理教师（2027统招，序号74）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-77",
+      "org": "天津市滨海新区汉沽第一中学",
+      "title": "中学地理教师（2027统招，序号77）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-93",
+      "org": "天津市滨海新区大港第八中学",
+      "title": "中学地理教师（2027统招，序号93）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-109",
+      "org": "天津市滨海新区大港油田第一中学",
+      "title": "中学地理教师（2027统招，序号109）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-113",
+      "org": "天津市滨海新区大港油田第二中学",
+      "title": "中学地理教师（2027统招，序号113）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-128",
+      "org": "天津市滨海新区云山道学校",
+      "title": "中学地理教师（2027统招，序号128）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-135",
+      "org": "天津市滨海新区塘沽洞庭学校",
+      "title": "中学地理教师（2027统招，序号135）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-142",
+      "org": "天津市滨海新区塘沽第五中学",
+      "title": "中学地理教师（2027统招，序号142）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-149",
+      "org": "天津市滨海新区大港第六中学",
+      "title": "中学地理教师（2027统招，序号149）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-231",
+      "org": "天津市第二十中学",
+      "title": "中学地理教师（2027统招，序号231）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-235",
+      "org": "天津市第二南开学校",
+      "title": "九年一贯制中小学、高中，地理教师（2027统招，序号235）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-247",
+      "org": "天津市第十一中学",
+      "title": "中学地理教师（2027统招，序号247）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-279",
+      "org": "天津市第二十一中学",
+      "title": "中学地理教师（2027统招，序号279）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-288",
+      "org": "天津市第五十五中学",
+      "title": "中学地理教师（2027统招，序号288）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-314",
+      "org": "天津市汉阳道中学",
+      "title": "中学地理教师（2027统招，序号314）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-398",
+      "org": "天津市河东区教育局所属事业单位",
+      "title": "中学地理教师1（2027统招，序号398）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-399",
+      "org": "天津市河东区教育局所属事业单位",
+      "title": "中学地理教师2（2027统招，序号399）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-508",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "中学地理教师1（2027统招，序号508）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-509",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "中学地理教师2（2027统招，序号509）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-536",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "九年一贯制或十二年制学校地理教师1（2027统招，序号536）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-537",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "九年一贯制或十二年制学校地理教师2（2027统招，序号537）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-639",
+      "org": "天津市南开区教育局所属中学",
+      "title": "中学地理教师1（2027统招，序号639）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-640",
+      "org": "天津市南开区教育局所属中学",
+      "title": "中学地理教师2（2027统招，序号640）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-650",
+      "org": "天津市南开区职业中等专业学校",
+      "title": "中学地理教师（2027统招，序号650）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-714",
+      "org": "天津市河北区教育局所属中学",
+      "title": "中学地理教师1（2027统招，序号714）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-715",
+      "org": "天津市河北区教育局所属中学",
+      "title": "中学地理教师2（2027统招，序号715）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-783",
+      "org": "天津市红桥区教育局所属中学",
+      "title": "中学地理教师1（2027统招，序号783）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "tianjin-first-2027-geography-864",
+      "org": "天津市实验中学",
+      "title": "中学地理教师（2027统招，序号864）",
+      "deadline": "2026-12-07",
+      "applyEnd": "2026-12-07 16:00",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html"
+    },
+    {
+      "id": "quzhou-bj11-geography-1-2027",
+      "org": "北京十一衢州实验中学",
+      "title": "高中地理教师1（2027应届，序号25）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 12:00",
+      "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html"
+    },
+    {
+      "id": "quzhou-municipal-junior-social-politics-1-2027",
+      "org": "衢州市教育局直属义教段学校",
+      "title": "初中社政教师1（2027应届，序号64）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 12:00",
+      "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html"
+    },
+    {
+      "id": "quzhou-municipal-junior-social-politics-2-2027",
+      "org": "衢州市教育局直属义教段学校",
+      "title": "初中社政教师2（2027应届，序号65）",
+      "deadline": "2026-12-04",
+      "applyEnd": "2026-12-04 12:00",
+      "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html"
+    }
+  ],
+  "oldReview": {
+    "expiredOrToday": 0,
+    "unknownDeadlineRetained": 51,
+    "teacherBatches": "西青原文已重读，11/26起至12/3 16:00；天津第一批原始图片公告今日16:00已进入报名窗口，12/7 16:00止，不混用两批。",
+    "esph": "教科社原文再次读取仍12/2 24:00，旧ID保留；仅公开招聘维护，没有访问私人报名页面。",
+    "fuzhou": "用原官网再次读全文，研究生路径、第一类先占额/第二类余岗、12/4 17:30截止等既有重要提示仍成立。附件未重复完整解读，不声称当日逐条重核所有旧岗位。"
+  },
+  "displayCorrections": [
+    {
+      "id": "tianjin-first-2027-geography-20",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市滨海新区塘沽第一中学中学地理教师12人，",
+      "newPrefix": "天津市滨海新区塘沽第一中学：中学地理教师1，招2人。",
+      "headcountUnchanged": "2人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-21",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市滨海新区塘沽第一中学中学地理教师21人，",
+      "newPrefix": "天津市滨海新区塘沽第一中学：中学地理教师2，招1人。",
+      "headcountUnchanged": "1人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-398",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河东区教育局所属事业单位中学地理教师14人，",
+      "newPrefix": "天津市河东区教育局所属事业单位：中学地理教师1，招4人。",
+      "headcountUnchanged": "4人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-399",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河东区教育局所属事业单位中学地理教师22人，",
+      "newPrefix": "天津市河东区教育局所属事业单位：中学地理教师2，招2人。",
+      "headcountUnchanged": "2人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-508",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河西区教育系统所属学校中学地理教师12人，",
+      "newPrefix": "天津市河西区教育系统所属学校：中学地理教师1，招2人。",
+      "headcountUnchanged": "2人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-509",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河西区教育系统所属学校中学地理教师21人，",
+      "newPrefix": "天津市河西区教育系统所属学校：中学地理教师2，招1人。",
+      "headcountUnchanged": "1人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-536",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河西区教育系统所属学校九年一贯制或十二年制学校地理教师11人，",
+      "newPrefix": "天津市河西区教育系统所属学校：九年一贯制或十二年制学校地理教师1，招1人。",
+      "headcountUnchanged": "1人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-537",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河西区教育系统所属学校九年一贯制或十二年制学校地理教师21人，",
+      "newPrefix": "天津市河西区教育系统所属学校：九年一贯制或十二年制学校地理教师2，招1人。",
+      "headcountUnchanged": "1人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-639",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市南开区教育局所属中学中学地理教师14人，",
+      "newPrefix": "天津市南开区教育局所属中学：中学地理教师1，招4人。",
+      "headcountUnchanged": "4人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-640",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市南开区教育局所属中学中学地理教师23人，",
+      "newPrefix": "天津市南开区教育局所属中学：中学地理教师2，招3人。",
+      "headcountUnchanged": "3人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-714",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河北区教育局所属中学中学地理教师13人，",
+      "newPrefix": "天津市河北区教育局所属中学：中学地理教师1，招3人。",
+      "headcountUnchanged": "3人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-715",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市河北区教育局所属中学中学地理教师21人，",
+      "newPrefix": "天津市河北区教育局所属中学：中学地理教师2，招1人。",
+      "headcountUnchanged": "1人"
+    },
+    {
+      "id": "tianjin-first-2027-geography-783",
+      "field": "summary",
+      "reason": "岗位编号1/2与招聘人数连写造成歧义；只加清晰分隔，不改岗位名称、人数、条件、日期或原文。",
+      "oldPrefix": "天津市红桥区教育局所属中学中学地理教师12人，",
+      "newPrefix": "天津市红桥区教育局所属中学：中学地理教师1，招2人。",
+      "headcountUnchanged": "2人"
+    }
+  ],
+  "urlDedupe": {
+    "file": "index.html",
+    "change": "仅将已验证同公告的www.tjxqjy.cn与tjxqjy.cn归一，避免云端西青重复展示；不删除leads或collector-status，不改其他域名规则。",
+    "unitTests": "5项通过；不同公告ID和其他域名差异仍保留。"
+  },
+  "additionalCoverage": {
+    "nationalStudentEmploymentPlatform": "对ncss.cn作3组教师/区域研究校招交叉检索，定位北京十一一分校、国机金刚石等原平台页；动态正文不可直接完整读，无法闭环用人单位专业及当前期限，只作线索，不统计为新增。",
+    "exampleLeads": [
+      "https://www.ncss.cn/student/jobs/RULs6NZGya4Kn5HL5Av8Sd/detail.html",
+      "https://www.ncss.cn/student/jobs/3gwKPZBdEh9gEb4NnjoH9f/detail.html"
+    ],
+    "coverageLimit": "有限批次交叉检索不等于全国或各城市全量已核完。"
+  },
+  "teacherAudit": {
+    "date": "2026-11-30",
+    "scope": {
+      "profile": "2027年人文地理硕士、地理科学师范本科、团员、高中地理教资；不读取个人简历成绩等材料",
+      "oldJobs": "current-jobs.json，更新时间北京时间2026-11-29，共116条",
+      "cloud": "current-lead-index.json，更新时间北京时间2026-11-30 14:39，共245条",
+      "collector": {
+        "successfulSources": 11,
+        "totalSources": 96,
+        "newOrSeen": 84
+      },
+      "searchRounds": 4,
+      "extraWork": "根允许对衢州原始附件闭环额外2—3分钟；未增加检索轮。只读解表与字段整理，不操作私人报名网页。",
+      "actualCoverage": [
+        "新增西青教育官方公告与现库4岗去重",
+        "南京玄武11月官方正文及附件链接定位，附件未读",
+        "衢州111名官方正文+原始岗位计划及专业目录完整地理/社政行及共同条件",
+        "舟山50名转载追原及附件链接定位，原文与表未闭环",
+        "江苏苏锡常、浙江杭湖嘉、天津与太原晋城长治地理教师交叉搜索；多为旧年或无具体新岗，不能声称这些城市全覆盖"
+      ]
+    },
+    "result": {
+      "newPositionRows": 3,
+      "newHeadcount": 7,
+      "updatedPositionRows": 0,
+      "cloudPromoted": 0,
+      "cloudDeduplicatedNotices": 1,
+      "cloudExcludedNotices": 0,
+      "verifiedExcludedPositionRows": 2,
+      "verifiedExcludedHeadcount": 3,
+      "pendingNotices": 3,
+      "countingNote": "衢州全批111人为招聘人数，本次仅新增序号25/64/65三条真实岗位行7人。义教段两个社政岗为官方统一岗位池，未分到单校，不按3人/2人虚造学校；同批只能报一岗。"
+    },
+    "cloudLeadDispositions": [
+      {
+        "id": "lead-d24831d1a3d3fcdf",
+        "title": "天津市西青区教育系统2027年公开招聘公告",
+        "status": "duplicate_existing_notice",
+        "url": "https://tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427",
+        "canonicalExistingUrl": "https://www.tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427",
+        "existingIds": [
+          "tianjin-xiqing-zhangjiawo-geo-2-2027",
+          "tianjin-xiqing-shiyan-xiqing-2027",
+          "tianjin-xiqing-zhongbei-2027",
+          "tianjin-xiqing-bureau-affiliated-2027"
+        ],
+        "reason": "11月24日官方83名事业编总招，2025/2026未就业及2027应届可报。www和无www为同一公告，不把云端新增URL当新增地理岗。原始计划附件链接已定位；本次未重复逐行读表，未证实4岗条件变化。",
+        "attachmentUrl": "https://cms.tjxqjy.cn/displaypage/upload/200908120945320321/200908121002502756/200908121006430835/FILE/2026/11/24/2026112410364030612.xlsx"
+      }
+    ],
+    "verifiedNotice": {
+      "title": "衢州市教育局直属学校2027年公开招聘事业编制教育人才公告",
+      "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+      "publishedAt": "2026-11-25",
+      "source": "市教育局",
+      "readMethod": "PowerShell正常匿名HTTP可读；web直接访问失败，Python直连证书验证失败，未降低证书验证标准。经正常匿名请求在内存取得附件后只读解开DOCX原始表格XML，无编辑、转写或私有数据。",
+      "attachments": [
+        {
+          "name": "衢州市教育局直属学校2027年公开招聘事业编制教育人才计划表.docx",
+          "officialPage": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+          "location": "主公告附件1原始下载链接（/api-gateway/jpaas-web-server/front/document/download）",
+          "tableRows": 68,
+          "reviewedRows": [
+            1,
+            2,
+            26,
+            27,
+            65,
+            66,
+            67,
+            68
+          ],
+          "positionSequence": [
+            25,
+            26,
+            64,
+            65,
+            66
+          ],
+          "notes": "合计111，附件本身无另列学业排名、师范院校或额外专业限制；专业要求见附件2。"
+        },
+        {
+          "name": "招聘岗位专业要求一览表.docx",
+          "officialPage": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+          "location": "主公告附件2原始下载链接（同官方document/download）",
+          "tableRows": 25,
+          "geographyRow": 12,
+          "socialPoliticsRow": 21,
+          "notes": "地理教师硕研接受地理学类；社政硕研明确列人文地理学、本科明确地理科学，均与本人专业直接对应。表后注称在职身份可不受专业限制，但不能反套给应届。"
+        }
+      ],
+      "keyFacts": {
+        "deadline": "2026-12-04 12:00",
+        "initialReviewEnd": "2026-12-05 17:00",
+        "exam": "2026-12-13 09:00—11:00笔试，随后按比例现场资格复审及半结构化面试，地点另通知",
+        "applicationLimit": "每人只能报1岗；通过初审不能改报，未通过截止前最多3次改报或补充修改",
+        "integrityOriginal": "考生一经入围面试及后续环节，不得主动放弃本次教师招聘，如有违反，将记入诚信档案，三年内不得报考本区域教师招聘。",
+        "integrityInterpretation": "触发时点为入围面试及后续环节，不提前扩大到单纯网报；地域范围仅按原文写本区域教师招聘，不等同全国或所有公职考试。",
+        "service": "试用期合格后须签5年服务期协议，除法定规定外不得调离原单位；试用具体长度未说明。",
+        "politics": "三条岗位计划政治面貌均不限，不是硬性党员",
+        "hukou": "主公告及已核岗位行没有明确户籍条件，填未说明，不擅改户籍不限",
+        "match": "资格专业直接匹配与竞争力分开；高中地理方向较强，初中社政还需历史政治综合教学与跨学段准备，不能保证录用。"
+      }
+    },
+    "excluded": [
+      {
+        "countUnit": "具体岗位行",
+        "count": 2,
+        "headcount": 3,
+        "url": "http://jyj.qz.gov.cn/col/col1229278217/art/2026/art_52f6ff47f7f94a04b5fc83bb53e76cdb.html",
+        "positions": [
+          {
+            "sequence": 26,
+            "org": "北京十一衢州实验中学",
+            "title": "高中地理教师2",
+            "headcount": 2
+          },
+          {
+            "sequence": 66,
+            "org": "衢州市教育局直属义教段学校",
+            "title": "初中社政教师3",
+            "headcount": 1
+          }
+        ],
+        "reason": "官方计划现有身份要求为在职教师；主公告还需连续3学年（6学期）相应学科在职教学经历等条件。用户2027应届，不能将疫情教学实习或校内实践当连续在职。第三方把高中地理教师2写成应届与原表相反，不采用。"
+      }
+    ],
+    "pending": [
+      {
+        "title": "南京市玄武区教育局所属学校2026年11月教师24名",
+        "url": "http://www.xwzf.gov.cn/xwqrmzf/202611/t20261126_6049832.html",
+        "status": "official_body_and_attachment_links_read_not_position_closed",
+        "attachments": [
+          "http://www.xwzf.gov.cn/xwqrmzf/202611/P020261126603817854970.xlsx",
+          "http://www.xwzf.gov.cn/xwqrmzf/202611/P020261126603818962110.xlsx"
+        ],
+        "reason": "主公告正常HTTP定位成功，web超时及HTTPS SSL错误不代表公告撤销。附件原链接已取得，但未完成本日XLSX读表；第三方13岗目录未见地理只是线索，不能据此正式宣布全批无合适岗或把该24名入库。12月3日16:00截止需以当前官方报名说明为准。"
+      },
+      {
+        "title": "舟山市直属普通高中、初中学校2026下半年教师50名",
+        "leadUrl": "https://www.djdzp.cn/a/1754",
+        "officialHosts": [
+          "http://zsrls.zhoushan.gov.cn/",
+          "http://zsjy.zhoushan.gov.cn/"
+        ],
+        "status": "employer_original_and_position_plan_not_closed",
+        "reason": "第三方可定位原始公告及教育局原DOCX附件链接，称12月5日17:00截止、12月12日现场复审、13日笔试；另平台显示已下线。不能以第三方上下线判断真实开放状态。未读官方岗位专业表，尤其初中社会是否接受人文地理仍须核；50是全批人数，不当50个地理职位，也不将普通宣讲当到场条件。"
+      },
+      {
+        "title": "浙江省教育厅部分直属事业单位11月30日招聘",
+        "leadUrl": "https://m.fenbi.com/page/exam-information-detail/470818332897280",
+        "status": "new_lead_only",
+        "reason": "最后一轮命中杭州外国语学校等公开招聘12月15日线索，未追完原始公告、具体地理岗位及附件，不写入已核验岗位。"
+      }
+    ],
+    "limitations": [
+      "最多4轮检索后收口，仅衢州批次获准额外2—3分钟完成原附件核。未新增检索范围数量冒充岗位数。",
+      "未完成所有地方主管目录与补充公告全量穷尽；衢州本次未检索到可证实覆盖此次3岗的后续核减/更正，报名与考试前仍须看主管当前通知。",
+      "未读取个人材料，未操作科学编辑或其他私人报名网页，未修改最终jobs、未GitHub写。"
+    ]
+  },
+  "enterpriseAudit": {
+    "date": "2026-11-30",
+    "repository": "peggie1/job-radar",
+    "scope": "2027人文地理硕士、地理师范本科的央国企及地方国企校招；不使用2026税务画像，不读取私人报名材料",
+    "snapshot": {
+      "existingJobCount": 116,
+      "jobsUpdatedAt": "11月29日主线当前快照",
+      "cloudLeadCount": 245,
+      "collectorUpdatedAt": "北京时间 2026-11-30 14:39",
+      "successfulSources": 11,
+      "totalSources": 96,
+      "newOrSeen": 84
+    },
+    "added": [],
+    "changed": [],
+    "verifiedPromotionCount": 0,
+    "cloudLeadsExamined": 3,
+    "cloudLeadPromotionCount": 0,
+    "cloudLeadExclusionCount": 1,
+    "cloudLeadPendingCount": 2,
+    "countingNote": "本分支实核3条云端公告线索；江铃具体14个岗位专业或博士学历不符，另1岗专业边界待确认。集团公告、15个门户职位及供销24个职位列表均不计作已核验匹配岗位。旧江铃、旧供销同批关联线索不重复计算晋级。",
+    "leadDisposition": [
+      {
+        "leadId": "lead-76ea2e44bcb92b92",
+        "relatedLeadIds": [
+          "lead-baae8d2902f3dccb"
+        ],
+        "org": "江铃汽车股份有限公司",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120888.html",
+        "employerPortal": "https://jmc.zhiye.com/campus",
+        "officialPositionQuery": "https://jmc.zhiye.com/api/JobAd/GetJobAdPageList",
+        "status": "pending-one-role-major-and-nature",
+        "verification": "普通无登录独立浏览器读取官方门户及其实际调用的公开岗位查询接口，随后按该原请求查询全部15个校园岗位，读取每岗Duty、Require和职位ID；未猜接口、未登录或投递。",
+        "excludedPositionCount": 14,
+        "excludedPositionIds": [
+          561317188,
+          561317189,
+          561317190,
+          561317191,
+          561317192,
+          561317193,
+          561317194,
+          561317195,
+          561317197,
+          561317196,
+          561317198,
+          561317199,
+          561317200,
+          561317201
+        ],
+        "exclusionReason": "博士岗限博士；其余对应整车零部件、工程项目、动力、仿真、整车性能、软件质量、海外产品、技术销售、供应商质量、智能制造、投产及现场工艺等均列车辆、机械、电气、材料、软件、工程等专业；海外市场KD/客户洞察明确市场营销、国际贸易、商务英语或英葡西语类，并需适应海外派驻。人文地理研究或GIS基础不能替代这些专业，也不因出现市场规划、ESG或碳管理字样自动判合格。",
+        "pendingPosition": {
+          "positionId": 561317187,
+          "title": "职能管理岗",
+          "duty": "成本、财务分析、ESG项目、战略推进等相关工作",
+          "major": "车辆工程、经济、金融、财务分析、会计学、可持续发展、法律、工商管理等相关专业",
+          "graduateRule": "2027应届本硕博，2025、2026择业未就业者亦可投递，取得毕业学位证；CET4及以上",
+          "reason": "未列地理学或人文地理，是否按可持续发展相关专业认可需单位确认；更像泛职能备选，不包装成区域产业研究岗。还未独立闭环上市公司当前控制性质、实际合同主体、岗位城市及薪资，故不晋级。",
+          "deadlineNote": "接口EndTime为0001-01-01占位，不能当真实截止或永久有效；高校页今日上新亦不能据此补造期限。"
+        },
+        "travelNote": "职能边界岗如后续确认可报，也只作备选，不建议为宣讲会专程跨城；先确认实际岗位、城市及待遇。"
+      },
+      {
+        "leadId": "lead-fa4b129ff8060bf5",
+        "relatedLeadIds": [
+          "lead-6955638721accd91"
+        ],
+        "org": "中国供销集团及所属招聘单位",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120874.html",
+        "officialAnnouncement": "https://zggxjt.iguopin.com/notice",
+        "officialPositionList": "https://zggxjt.iguopin.com/job",
+        "status": "pending-concrete-role-details",
+        "newVerification": "今日国聘官方公告及具体职位列表已可公开读取，与11月29日仅页面壳/连接失败不同。原公告确认11月12日至12月6日报名、2027应届及初次就业留学回国、笔试面试及考察体检；具体列表显示24个岗位及招聘单位，不把高校集团级不限专业标签当具体职位条件。",
+        "concretePositionsSeen": [
+          {
+            "org": "中国供销电子商务有限公司",
+            "titles": [
+              "区域服务岗",
+              "产业帮扶市场经理岗",
+              "业务经理岗",
+              "业务结算岗",
+              "后端开发岗",
+              "法务岗"
+            ],
+            "location": "北京西城区"
+          },
+          {
+            "org": "中国供销农产品集团有限公司",
+            "title": "项目管理岗",
+            "location": "北京西城区"
+          },
+          {
+            "org": "中国供销商贸流通集团有限公司",
+            "title": "投资运营岗",
+            "location": "北京西城区"
+          },
+          {
+            "org": "北京全国棉花交易市场集团有限公司",
+            "title": "文字岗",
+            "location": "北京西城区"
+          },
+          {
+            "org": "中国供销粮油有限公司",
+            "titles": [
+              "法务岗",
+              "信息管理岗"
+            ],
+            "location": "上海静安区"
+          }
+        ],
+        "reason": "已取得具体单位和职位名称，但未取得这些岗位的完整专业、职责及合同主体。尝试区域服务岗公开详情一次，页面动态加载不稳定，点击等待30秒超时后不反复重试。产业帮扶、区域服务、项目管理可能涉及市场客户或招商销售，未读具体职责不得写成产业研究或网点布局分析。",
+        "extraEligibilityRisks": "公告写普通高校应届生于2027年7月前取得2027年度双证；用户预计2027年7月毕业，是否满足该具体截止口径亦需确认。总社全资社有企业的性质不直接等同国务院国资委直属央企，且集团性质不能替代实际用人单位、劳动合同主体核验。",
+        "graduateYear": "2027届，取得双证具体月份口径待确认",
+        "deadline": "2026-12-06",
+        "notPromoted": true
+      },
+      {
+        "leadId": "lead-9a0be72cb267c74b",
+        "org": "浙江省财开集团有限公司",
+        "position": "集团管理培训生",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120124.html",
+        "employerPortal": "https://www.zjsck.com/",
+        "status": "excluded-expired-source-and-major",
+        "sourceReadback": "今日高校原链接直接显示该信息已过期。最新线索快照保留的原简章专业列经济、管理、法学，理学仅数学，工学仅电子信息与计算机；不是所有理学均可报，人文地理不符合。",
+        "secondaryWindowLead": "第三方同公告写11月16日24时截止；因本次未重新取得单位官网完整原公告，不把第三方日期写作新岗位的已核截止。",
+        "reason": "高校原页已失效且原始专业范围明确不含人文地理，线索不晋级；不因单位经营资产资源管理就扩大专业。"
+      }
+    ],
+    "additionalPending": [
+      {
+        "org": "上海城投集团相关校园招聘单位",
+        "officialPortal": "https://chengtou.zhiye.com/campus/jobs",
+        "status": "pending-specific-role",
+        "reason": "高校汇总称部分职位11月30日截止，但官方公开页当前提取无正文，未读具体岗位的专业、实际单位及期限，未按集团场次入库，未要求用户为截止日贸然投递或跨城。"
+      },
+      {
+        "org": "合肥市产业投资控股集团",
+        "leadSource": "https://hera-webapp.fenbi.com/api/article/detail?app=web&id=469746253064192",
+        "status": "historical-lead-only",
+        "reason": "产业投资方向检索命中2027校招，但转载报名窗口止于11月13日、11月24日已发线上测评通知；本次不再以历史总招聘学科表中的地理学为当前岗位资格，不把正在考试当仍能报名。未作官方新增。"
+      },
+      {
+        "org": "陕西文化产业投资控股集团",
+        "leadSource": "https://scc.hnu.edu.cn/detail/company?company_id=326104",
+        "status": "pending-original-posting-and-degree-major",
+        "reason": "高校企业页发现2027青英梦想计划17人线索，标签含本科人文地理与城乡规划，但未闭环具体岗位原文、硕士人文地理是否接受、报名期限和实际职责。不能把本科专业名称自动等同用户本科地理科学或硕士人文地理，不晋级。"
+      }
+    ],
+    "coverage": {
+      "rounds": "有限4轮检索，原单位公开门户核查优先，阻塞不持续重试；非全国全量企业覆盖",
+      "regions": [
+        "天津苏南浙江关键词检索",
+        "北京",
+        "上海",
+        "杭州",
+        "合肥",
+        "江西",
+        "西安"
+      ],
+      "directions": [
+        "产业区域研究咨询",
+        "土地资产与集团经营",
+        "文旅内容及规划",
+        "海洋产业",
+        "交通及社会调查",
+        "物流农产品流通",
+        "可持续发展与ESG专业边界"
+      ],
+      "channels": [
+        "本日245条云端索引及116条旧库去重",
+        "单位指定国聘与北森公开门户及实际公开查询",
+        "高校企业原简章",
+        "第三方和高校汇总仅用于追源"
+      ],
+      "deduplication": "广州市城市规划、广规科技和中旅等既有职位不重复新增；学校或第三方标集团人数/专业大类不替代具体岗位。",
+      "limits": "本分支0新增，未完成具体专业、单位性质和合同主体闭环的均留线索；不将岗位列表数量、扩围方向数或查询命中数冒充新增数量。"
+    },
+    "travelAdviceSummary": "本分支无新增已核验岗位，无新增必须到场事项。规划设计技术岗不得因专业有关就夸录用竞争力，用户GIS一般、无成熟作品集；原则为获得正式面试并确认条件后再去，不为普通宣讲跨城。",
+    "privacy": "只读公开招聘和本次仓库快照；不读取、上传或修改用户科学编辑报名网页、履历、证件、论文、未公开研究数据或地图；不写GitHub、不修改最终jobs.json。"
+  },
+  "publicAudit": {
+    "date": "2026-11-30",
+    "repository": "peggie1/job-radar",
+    "profile": "2027年7月人文地理学硕士毕业；地理科学师范本科、共青团员、高中地理教师资格；无博士、无已发表论文、GIS基础一般",
+    "scope": {
+      "currentSnapshots": [
+        "current-lead-index.json",
+        "current-status-summary.json",
+        "current-jobs.json"
+      ],
+      "snapshotRead": true,
+      "cloudUpdatedAt": "北京时间 2026-11-30 14:39",
+      "cloudPoolCount": 245,
+      "successfulSources": 11,
+      "totalSources": 96,
+      "oldJobsCount": 116,
+      "oldJobsUpdatedAt": "北京时间 2026-11-29",
+      "searchRounds": 4,
+      "directions": [
+        "公开事业单位及人才引进",
+        "教育与地图出版",
+        "科技馆博物馆科普教育",
+        "科研辅助及管理",
+        "自然资源与土地研究"
+      ],
+      "regionsActuallyQueried": [
+        "北京",
+        "天津",
+        "上海",
+        "宁波及浙江",
+        "南京及江苏",
+        "山西",
+        "全国自然资源/科研机构线索"
+      ],
+      "note": "四轮交叉检索不等于这些地区各单位全量核验；高校及第三方只作线索，不把招生、论坛、项目征集或志愿者招募当作正式工作岗位。根代理已先读取当日GitHub leads/status再读取jobs，本分支使用这些当前快照，不重存大文件。"
+    },
+    "result": {
+      "added": 0,
+      "changed": 0,
+      "removed": 0,
+      "todayNewCampus": 0,
+      "reviewedCloudPoolItems": 3,
+      "reviewedAutomatedCloudLeads": 1,
+      "reviewedExistingManualPoolItems": 2,
+      "cloudPromoted": 0,
+      "cloudExcluded": 1,
+      "cloudPending": 2,
+      "completedExcludedNotices": 2,
+      "completedExcludedPositionRows": null,
+      "note": "北科院与南开科研助理均按完整公告的通用硬条件或截止日期排除；未读附件行数不折算成具体岗位数。云端北科院处置是公告排除数的子集，不相加。"
+    },
+    "leadDisposition": [
+      {
+        "id": "lead-b58fa26e981f5773",
+        "status": "excluded",
+        "isAutomatedCloudLead": true,
+        "title": "北京市科学技术研究院2026年度急需紧缺人才引进公告",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261126_4958307.html",
+        "reason": "当日官方域名索引提供完整原文，通用条件明确博士学位、正高级职称和北京市常住户口；人文地理硕士、晋城户籍不符合。截止12月7日不改变资格判断。",
+        "readLimit": "直接open解析初次只返回页头；后用官方域名搜索拿到完整正文重核，不声称已逐行读附件。"
+      },
+      {
+        "id": "sinomaps-geography-editor-social-2026-pending-2027",
+        "status": "pending",
+        "isAutomatedCloudLead": false,
+        "title": "中国地图出版社科普和少儿分社地理编辑",
+        "url": "https://www.sinomaps.com/xwdt/gsgg/202609/23/1662676311596902373.html",
+        "reason": "今日已完整读取官网正文。地理相关硕士、北京及税前月1万—1.5万元明确，但仍为社会招聘，未写2027届预聘或当前报名截止。当前未毕业者是否受理、是否仍有缺额须单位确认，不直接晋级。"
+      },
+      {
+        "id": "manual-citic-puyu-2027-official-role-pending",
+        "status": "pending",
+        "isAutomatedCloudLead": false,
+        "title": "中信出版2027璞玉计划具体编辑岗",
+        "url": "https://app135149.dingtalkoxm.com/campus-recruitment/zxcb/100004552#/",
+        "reason": "企业指定网申入口当前不可读，高校原简章入口仅用于发现。未闭环具体编辑岗位专业、合同主体及当前期限，不用集团2027总简章推定人文地理符合所有编辑岗。"
+      }
+    ],
+    "existingJobsReviewed": [
+      {
+        "id": "esph-science-editor-campus-2027",
+        "status": "retain_existing_no_proven_change",
+        "url": "https://jybzp.chsi.com.cn/home/bul/announcement/ox46z75cse945nsd",
+        "jobListingUrl": "https://jybzp.chsi.com.cn/home/jobs?identity=3&orgId=57j7dcaj0z4haa1h",
+        "deadline": "2026-12-02",
+        "evidence": "今日完整原公告仍明确12月2日24:00报名截止、12月5—6日确认笔试、12月9/10日预测试、12月12日线上笔试；工作在北京、中央文化企业不是事业编。原库已有科学编辑1人，不重复新增。",
+        "limitation": "公开具体岗位列表本次只返回加载壳，未重新取岗位附件，不声称今日重新完整核验所有岗位要求；没有新证据改变原库0705等已核条件。",
+        "travelAdvice": "拿到正式面试再去",
+        "travelReason": "师范地理及人文地理与科学内容有相关基础，编辑实务仍需考核。先网上报名和线上笔试，收到正式面试通知后再结合赴京路费、地点和待遇安排行程。"
+      }
+    ],
+    "excluded": [
+      {
+        "title": "北京市科学技术研究院2026年度急需紧缺人才引进公告",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261126_4958307.html",
+        "count": 1,
+        "countUnit": "公告",
+        "reason": "通用博士、正高和北京常住户口硬条件不符；岗位是带队研发及成果转化，非普通硕士科研助理。"
+      },
+      {
+        "title": "南开大学关于部分科研助理岗位招聘的公告",
+        "url": "https://rsc.nankai.edu.cn/2026/1020/c14462a604815/page.htm",
+        "count": 1,
+        "countUnit": "公告",
+        "reason": "今日官方正文明确报名截止2026年11月2日17:00，已截止；为劳务派遣非事业编。不因网页仍在或含应届生就当作11月末新开放批次。",
+        "attachmentStatus": "通用期限足以排除，未逐行读取XLS附件，岗位行数不计。"
+      }
+    ],
+    "pending": [
+      {
+        "title": "中国地图出版社科普和少儿分社地理编辑",
+        "url": "https://www.sinomaps.com/xwdt/gsgg/202609/23/1662676311596902373.html",
+        "reason": "同上manual池处置，2027毕业受理及当前缺额未确认；不是工资越高就无需核届别。"
+      },
+      {
+        "title": "中信出版2027璞玉计划具体编辑岗位",
+        "url": "https://app135149.dingtalkoxm.com/campus-recruitment/zxcb/100004552#/",
+        "schoolLeadUrl": "https://job.tju.edu.cn/company/index/id/18593.html",
+        "reason": "企业指定具体岗位入口不可访问，专业、当前开放和具体用工未闭环；只作线索。"
+      },
+      {
+        "title": "中国科学技术发展战略研究院科研辅助人员2名",
+        "url": "http://casted.org.cn/tzgg/20261102/271078.html",
+        "leadUrl": "https://www.gaoxiaojob.com/announcement/detail/442434.html",
+        "reason": "第三方转载称理工等硕士、11月30日截止、非事业编派遣，但原单位正文当前不可访问；未明确2027毕业预聘及实际剩余窗口，不能把转载今日截止当作已核验可报通知，不入库。"
+      },
+      {
+        "title": "宁波博物院编外工作人员2名（9月旧公告）",
+        "url": "https://ycyg.nbhr.org.cn/Article/Info?ClassGuid=45c2f5bb-5221-45a5-a7cc-da6eb580e79d&InfoGuid=b75c9301-d8dc-4545-94ff-7fc7be68549b",
+        "reason": "检索定位公共人才平台9月原简章线索，岗位为安全管理与资料研究，不是11月末新公告。未取得主管部门当期原文及2027受理依据；不把搜到的旧编外职位当作新编制岗位，也不据平台专业摘要逐岗排除计数。"
+      },
+      {
+        "title": "中国社会科学院2027文博岗位2",
+        "leadUrl": "https://xiaozhaobao.com.cn/job/37660296",
+        "reason": "第三方列教育/外语/新闻/考古博物馆类，并非明确人文地理；尚未取得对应官方完整岗位附件和届别/政治等条件，不作为已核验岗位。"
+      }
+    ],
+    "travel": {
+      "newlyVerifiedOnsiteRequirements": 0,
+      "statement": "本分支无新增已核实必须线下到场事项。出版、科研和科普方向先核专业与届别，再网申或联系单位；不要求用户为普通宣讲跨城。未虚构任何面试邀请，未以单位事业身份推断本岗编制。"
+    },
+    "limitations": [
+      "北科院直接页面解析与官方搜索完整正文可读性不同，审计区分读取方式；原文通用硬条件足以排除，不借机假称附件全读。",
+      "多条原始岗位入口为动态壳或无法访问，未知部分保留pending；没有用新增检索方向数、招聘人数或学校场次凑新增。",
+      "未读取本人私有简历、成绩、家庭、证件、未公开论文数据地图，未登录、注册、填表、上传、发邮件或电话联系。",
+      "未写最终jobs.json或GitHub，仅输出本分支候选和核验审计；无新增不代表全国无合适岗位。"
+    ]
+  },
+  "validation": {
+    "coreFields": 34,
+    "optionalPreserved": [
+      "verificationStatus",
+      "sourceLevel"
+    ],
+    "count": 119,
+    "missingFields": 0,
+    "enumErrors": 0,
+    "duplicateIds": 0,
+    "duplicateSpecificPositions": 0,
+    "invalidSalaryMin": 0,
+    "expiredRows": 0
+  },
+  "publication": {
+    "status": "pending_after_commit"
+  },
+  "privacy": "只公开招聘资料和原附件；未读或上传私人报名材料、未发表论文、未公开数据或地图，未操作任何个人申请网页。"
+}

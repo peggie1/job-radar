@@ -84,7 +84,7 @@
     const DEFAULTS={type:'全部',city:'全部',unit:'全部',position:'全部',nature:'全部',degree:'全部',assessment:'全部',interviewMode:'全部',travelAdvice:'全部',recruitChannel:'全部',verificationStatus:'全部',consistency:'全部',match:'全部',deadlineWindow:'all',graduateYear:'全部',politics:'全部',hukou:'全部',salaryFilter:'all',progressFilter:'全部',applicationStatus:'全部',q:'',view:'all',sort:'smart'};
     const state={jobs:[],...DEFAULTS,saved:new Set(JobProgress.readFavorites())};
     const $=s=>document.querySelector(s),esc=v=>String(v??'未说明').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),daysLeft=d=>d?Math.ceil((new Date(d+'T23:59:59')-new Date())/864e5):99999;
-    function sourceUrlKey(value){try{const u=new URL(String(value||'').trim());u.hash=u.hash==='#'?'':u.hash;['t','_','refcode'].forEach(k=>u.searchParams.delete(k));u.searchParams.sort();u.pathname=u.pathname.replace(/\/$/,'')||'/';return u.href}catch{return ''}}
+    function sourceUrlKey(value){try{const u=new URL(String(value||'').trim());if(u.hostname==='www.tjxqjy.cn')u.hostname='tjxqjy.cn';u.hash=u.hash==='#'?'':u.hash;['t','_','refcode'].forEach(k=>u.searchParams.delete(k));u.searchParams.sort();u.pathname=u.pathname.replace(/\/$/,'')||'/';return u.href}catch{return ''}}
     function verifiedSourceUrls(j){const texts=Array.isArray(j.important)?j.important:[j.important];return[j.url,...texts.flatMap(t=>String(t||'').match(/https?:\/\/[^\s<>"'，。；、]+/g)||[])].map(x=>sourceUrlKey(String(x).replace(/[)）\]】,.;；]+$/,''))).filter(Boolean)}
     async function refreshJobs(){
       const btn=$('#refresh');btn.disabled=true;btn.textContent='同步中…';

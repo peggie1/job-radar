@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-02",
+  "repository": "peggie1/job-radar",
+  "profile": "2027年7月人文地理硕士、本科地理科学师范、团员、高中地理教资；不混入2026税务画像",
+  "baseline": {
+    "sha": "6d47793aff7f8c4f17d83d8873762f3073e27650",
+    "updatedAt": "北京时间 2026-12-01",
+    "count": 120
+  },
+  "result": {
+    "added": 0,
+    "changed": 5,
+    "removed": 0,
+    "after": 120,
+    "todayNewCampus": 0,
+    "changedIDs": [
+      "tianjin-first-2027-geography-398",
+      "tianjin-first-2027-geography-399",
+      "tianjin-first-2027-geography-639",
+      "tianjin-first-2027-geography-640",
+      "tianjin-first-2027-geography-650"
+    ],
+    "changeMeaning": "补核南开/河东5岗具体12/27 9—11笔试、80/20、本人复审和12/1 10时报考/审核/交费三口径快照；不是新增名额或资格放宽",
+    "officialNoticesOrEmployerOriginalBriefsExcluded": 11,
+    "excludedConcreteRelevantRowsAdditional": 2,
+    "countingNote": "医院3份通知原表实际读57行仅按3份通知排除；另武大骨干地理1行、地理所派遣科研助理1行单列，不与公告计量相加。江铃未闭环不计硬排除，企业分支原4批口径校正为3份有明确截止的原简章。条件候选74613未过资格/职责/用工核验不晋级，不调用无效枚举对象进入jobs。"
+  },
+  "cloud": {
+    "snapshotAt": "北京时间 2026-12-01 22:44",
+    "discoveredCumulative": 247,
+    "successfulSources": 9,
+    "totalSources": 96,
+    "connectedSources": 69,
+    "newOrSeen": 63,
+    "addedOn20261201": 4,
+    "newCountCaution": "247为累计线索；63为云端newOrSeen，不是新增已核验岗位。12/1日期标记4条，不与昨日245净差2混用。",
+    "preserveRawPool": true,
+    "reviewedNewDateMarkedLeads": 4,
+    "promoted": 0,
+    "excluded": 3,
+    "pending": 1,
+    "dispositions": [
+      {
+        "id": "lead-d3322b75d47c13db",
+        "status": "excluded",
+        "reason": "原文与原岗位表专业、生源、党员或博士门槛不符，不按医院名直接排除",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961794.html"
+      },
+      {
+        "id": "lead-cf91f9a61dc1b55e",
+        "status": "excluded",
+        "reason": "对象为2026出站博士后及符合北京常住户口/人事关系或引进条件的社会人员，不是2027应届硕士招聘。",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961802.html"
+      },
+      {
+        "id": "lead-bed9d5219cc69437",
+        "status": "excluded",
+        "reason": "正文仅招眼科副主任医师1人、急诊科副主任医师1人，对象为社会人员。无管理、研究、科普岗位。",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261130_4960101.html"
+      },
+      {
+        "id": "lead-6c329880940c1799",
+        "status": "pending",
+        "reason": "高校用人单位原简章已读，经营管理专业名单不含地理；官方具体岗位动态页未闭环，不从总标签判符合",
+        "url": "https://career.nankai.edu.cn/correcruit/content/id/120885.html"
+      }
+    ],
+    "rawLeadsShaPreserved": "c2e2e8c8a80ec56e2a2501d02b17e372459bf19e",
+    "collectorStatusShaPreserved": "1b45a38200ae8b1287e281219bdef5fca9f76c90"
+  },
+  "rootAudit": {
+    "date": "2026-12-02",
+    "task": "geography-root-public-cross-check",
+    "profile": "2027年7月人文地理硕士、本科地理科学师范、团员、高中地理教资；只读公开资料",
+    "result": {
+      "new": 0,
+      "changed": 0,
+      "removed": 0,
+      "verifiedExcludedNotices": 1,
+      "excludedPositionRows": 0
+    },
+    "officialChecks": [
+      {
+        "title": "龙岗区产服集团春雨计划2026第一批",
+        "url": "https://www.lg.gov.cn/xxgk/zwgk/rsxx/ryzp/content/post_13048113.html",
+        "publishedAt": "2026-10-30",
+        "status": "excluded_notice_deadline_passed",
+        "reason": "官方主管政府页全文明确报名截至2026-11-13。高校毕业生产业分析师2人虽专业不限、毕业2025-09-01至2027-07-31，但全公告已截止；不将总12类岗位算为本人排除行。未填表附件不影响截止排除结论。"
+      }
+    ],
+    "pending": [
+      {
+        "title": "中国气象局在京单位2027招聘",
+        "officialUrls": [
+          "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/gxbyszpzl/202611/t20261117_599721.html",
+          "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202611/t20261117_599721.html",
+          "https://www.cmatec.cn/"
+        ],
+        "status": "primary_notice_and_attachment_not_read",
+        "reason": "人社原文两已知转载路径及气象人才官网正常请求超时，未忽略安全警告、未猜接口、未登录；第三方硕士技术岗含地理大类标签不能代表具体岗位接受人文地理。不晋级，不把93人/77岗当已核或排除。"
+      }
+    ],
+    "ncssChecks": [
+      {
+        "url": "https://www.ncss.cn/student/jobs/TkcPfaG5Tcu5nhUBFwFQX6/detail.html",
+        "status": "dynamic_empty_public_page",
+        "reason": "搜索摘要为机械/材料/自动化等中试岗位，直接公开页面仅Input空壳，未核具体岗位/雇主不得入库，也不计官方排除。"
+      }
+    ],
+    "higherEducationJobFair": [
+      {
+        "url": "https://www.ues.pku.edu.cn/sytzgg/37fec591488a45b7993f08a2033bf7ad.htm",
+        "status": "event_only_not_position",
+        "reason": "北大城环2027双选会10/13—22为用人单位报名，未列具体当前岗位，不把场次入库或要求用户去。"
+      },
+      {
+        "url": "https://geo.ecnu.edu.cn/09/90/c42580a788880/page.htm",
+        "status": "clue_index_only",
+        "reason": "华东师大地理10/26汇总页用于交叉发现单位；广州地理所、广规科技已有库，其他多旧截止、博士、辅导员，不把汇总行数当新增。"
+      }
+    ],
+    "legacySourceChecks": [
+      {
+        "id": "gongmei-affiliated-high-geo-2027",
+        "sources": [
+          "https://jy.buu.edu.cn/art/2026/9/4/art_29313_835765.html",
+          "https://geo.ecnu.edu.cn/c7/5d/c42580a771933/page.htm"
+        ],
+        "status": "retained_not_source_promoted",
+        "reason": "高校转载2027简章没写具体地理岗正文，地理1人来自另一高校早期转载，未追到学校/主管原文，本日不改原库、不虚称完整新核验。"
+      },
+      {
+        "id": "beijing-seventh-experimental-geo-2027",
+        "url": "https://xinwen.bjd.com.cn/content/s6ae349a5e4b0e42f8f0239ac.html",
+        "status": "retained_source_pending",
+        "reason": "北京平谷署名在京报稿含2027地理应届若干，但尚未对应学校或主管原招原文，未拿报道当今天官方新核；无新截止证据不因未再搜到而删。"
+      },
+      {
+        "id": "cscec8-second-urban-renewal-2027",
+        "url": "https://job.cscec8b.com.cn/campus/jobs",
+        "status": "retained_concrete_original_pending",
+        "reason": "官方校招目录含卓越管培和城运岗，未闭环二公司原城市更新具体岗，现有第三方原url问题仍待追源，不包装本次新核。"
+      }
+    ],
+    "coverage": "根交叉国家大学生就业平台、高校就业与双选会、政府国企原文、气象主管源；教师与企业/事业分支另计。范围有限，不代表全国全量；既有120岗期限逐条机器核查，无已知截止早于今天，未重读全部原附件。"
+  },
+  "teacherAudit": {
+    "checkedAt": "2026-12-02",
+    "scope": "2027届地理画像教师分支；只读公开信息，不操作私人报名/材料或GitHub写入",
+    "baseline": {
+      "updatedAt": "北京时间 2026-12-01",
+      "count": 120
+    },
+    "added": 0,
+    "patched": 5,
+    "removed": 0,
+    "excludedAnnouncementCount": 1,
+    "excludedRelevantPositionRowCount": 1,
+    "exclusions": [
+      {
+        "sourceTitle": "武汉大学2027年附属中小学事业编教师招聘启事",
+        "publishedAt": "2026-11-30",
+        "url": "https://www.whu.edu.cn/info/5231/279054.htm",
+        "position": "优秀骨干教师—中学地理",
+        "headcount": 2,
+        "reason": "地理仅列在优秀骨干25人计划，要求中学系列中级及以上职称、长期中学教学且指定获奖/荣誉之一；2027优秀青年19人计划无地理。用户2027硕士应届不满足骨干条件，不能将骨干地理2人错算作青年校招。正文岗位表完整阅读，无独立岗位附件。"
+      }
+    ],
+    "verifiedSources": [
+      {
+        "title": "南开区教育系统2027年度公开招聘报考须知",
+        "url": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/beifang/WebPage.aspx?id=95ae023299df482eb156d1086e7a1658",
+        "facts": "12/27 9—11、80/20、本人复审；资格复审安排随1/15成绩公布。"
+      },
+      {
+        "title": "河东区教育系统2027年公开招聘报考须知",
+        "url": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/beifang/WebPage.aspx?id=4359ee8c788643ad8dd22dd0c18cc2c4",
+        "facts": "12/27 9—11、80/20、本人复审；面试缴费及后续安排另通知。"
+      },
+      {
+        "title": "南开统计原图",
+        "url": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/beifang/WebPage.aspx?id=9e549b6a1b20446990bd2cefd73529a7",
+        "snapshotAt": "2026-12-01 10:00",
+        "rows": [
+          "1004/28 6报考0审核0交费",
+          "1004/29 8报考0审核0交费",
+          "1007/01 2报考0审核0交费"
+        ],
+        "inspection": "原图透明背景普通渲染为白底放大目视，无AI改图或内容修改"
+      },
+      {
+        "title": "河东统计原图",
+        "url": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/beifang/WebPage.aspx?id=fe80b5c8298247bc8a8a29c076491e59",
+        "snapshotAt": "2026-12-01 10:00",
+        "rows": [
+          "1001/17 12报考1审核1交费",
+          "1001/18 3报考1审核1交费"
+        ],
+        "inspection": "原图普通白底渲染目视"
+      },
+      {
+        "title": "两区公开时间轴",
+        "url": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/beifang/WebList.aspx?id=b1715d68959042188f700ee3ab2d8eba",
+        "otherUrl": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/beifang/WebList.aspx?id=1df80f2ef6fb4932a9bd5df73839486a",
+        "method": "仅调用实际官方页面源码公开GetGgList/GetTimeList，未猜测或绕过认证",
+        "facts": "报名12/7 16、初审12/8 16、交费12/9 16、改报12/10 9—16、准考证12/23 9、笔试12/27 9—11"
+      }
+    ],
+    "pending": [
+      {
+        "title": "2027年延安市事业单位校园招聘",
+        "url": "https://www.yanan.gov.cn/xw/gggs/2125848524839989249.html",
+        "reason": "发现官方URL但本次未闭环原文及原岗位附件，不把第三方PDF或不同321/291口径计为已核岗位。"
+      },
+      {
+        "title": "舟山教育局2027教师招聘",
+        "reason": "未完成官方原文附件及具体截止闭环，不能套第三方12/5断言。"
+      },
+      {
+        "title": "杭州市西湖高级中学地理教师（非事业）线索",
+        "reason": "仅第三方索引，未核原学校公告及2027应届可报性，不晋级。"
+      }
+    ],
+    "searchScope": {
+      "priority": "苏州、无锡、常州、杭州、湖州、嘉兴教师2027官方域名与2026年12月关键字；天津分区官方详细核验",
+      "supplement": "南京、南通、镇江、扬州、宁波、绍兴、金华及全国2027地理教师线索；武大具体官方公告读取",
+      "limits": "有方向性检索但不宣称覆盖全部城市或全国总量；搜索无结果不是无岗位。未重新搜到不删除旧有效岗位。"
+    },
+    "nextSevenDays": [
+      {
+        "id": "tianjin-first-2027-geography-398",
+        "deadline": "2026-12-07",
+        "applyEnd": "2026-12-07 16:00"
+      },
+      {
+        "id": "tianjin-first-2027-geography-399",
+        "deadline": "2026-12-07",
+        "applyEnd": "2026-12-07 16:00"
+      },
+      {
+        "id": "tianjin-first-2027-geography-639",
+        "deadline": "2026-12-07",
+        "applyEnd": "2026-12-07 16:00"
+      },
+      {
+        "id": "tianjin-first-2027-geography-640",
+        "deadline": "2026-12-07",
+        "applyEnd": "2026-12-07 16:00"
+      },
+      {
+        "id": "tianjin-first-2027-geography-650",
+        "deadline": "2026-12-07",
+        "applyEnd": "2026-12-07 16:00"
+      }
+    ],
+    "travel": "本次无新增校招；天津五岗维持强匹配正式招考值得专程去：先网报审核缴费、拿准考证再安排12/27笔试，后续本人资格复审和试讲另通知。无须为普通宣讲赴外地，工资、具体校区/工作量未公布，不保证录用。"
+  },
+  "enterpriseAudit": {
+    "checkedAt": "2026-12-02 09:08 Asia/Shanghai",
+    "scope": "地理画像：央国企与地方国企校招，8分钟限时；未开展财会画像检索。",
+    "github": {
+      "repository": "peggie1/job-radar",
+      "ref": "main",
+      "path": "jobs.json",
+      "count": 120,
+      "updatedAt": "北京时间 2026-12-01",
+      "readOnly": true,
+      "dedup": "候选74613的id与岗位链接未在120条内；未重复外研社230942716。"
+    },
+    "counts": {
+      "publishReadyNew": 0,
+      "conditionalFullFieldCandidates": 1,
+      "excludedBatches": 4,
+      "pendingSpecificRoleLeads": 4
+    },
+    "promotion": {
+      "cloudTotalBefore": 247,
+      "cloudSucceededBefore": "9/96",
+      "connectionsBefore": 69,
+      "lastRunBefore": "2026-12-01 22:44",
+      "newLeadReviewed": "lead-6c329880940c1799",
+      "newLeadPromoted": 0,
+      "officialRoleDiscovered": 2,
+      "officialRoleConditionalCandidate": 1,
+      "cloudWrites": 0,
+      "note": "以上云端基数来自父任务；本子任务未写云端或GitHub。"
+    },
+    "candidateDecision": {
+      "id": "cscec-sr-jianyun-urban-operation-74613-campus-2027",
+      "status": "待核，不建议自动发布",
+      "competitiveness": "中弱",
+      "why": "专业官方明确接受人文地理，但缺相关实习且职责和劳动合同待核。",
+      "requiredBeforePromotion": [
+        "最低学历",
+        "党员等列举究竟均为优先或部分硬门槛；团员资格",
+        "工作职责是否研究策划或招商销售、KPI",
+        "是否项目驻场和出差频次",
+        "劳动合同签约法人与直签/派遣性质"
+      ]
+    },
+    "checks": [
+      {
+        "org": "广州南方投资集团有限公司",
+        "leadId": "lead-6c329880940c1799",
+        "status": "本轮不晋级；具体岗待核",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120885.html",
+        "officialApplication": "https://gznftz.hotjob.cn/",
+        "sourceLevel": "用人单位在南开就业网发布的原简章",
+        "evidence": "2027届有效，报名到2026-12-10 17:00；经营管理专业名单未列地理，最高学历对应专业报考。",
+        "unknowns": "动态招聘官网在网页读取和浏览器实际打开后均空白，未取得具体岗位；不能据理学/管理类总标签判匹配。",
+        "competitiveness": "中弱，不建议专程",
+        "promotion": 0
+      },
+      {
+        "org": "中国供销集团有限公司",
+        "status": "待核具体岗，不晋级",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120874.html",
+        "officialNotice": "https://www.ccoopg.com/news.html?aid=1892853",
+        "officialApplication": "https://zggxjt.iguopin.com/",
+        "sourceLevel": "高校就业网用人单位原简章；官网公告403/不可读取；招聘站实际打开仅版权",
+        "evidence": "2027届，11/12至12/6；学历专业须看系统岗位。",
+        "unknowns": "未取得原始24岗具体信息；不能把管理类视为不限专业，更不能把水产产业研究经历视为水产学历。",
+        "competitiveness": "未评定",
+        "promotion": 0
+      },
+      {
+        "org": "江铃汽车股份有限公司",
+        "status": "本轮排除",
+        "source": "https://career.nankai.edu.cn/correcruit/content/id/120888.html",
+        "officialApplication": "https://jmc.zhiye.com/campus",
+        "evidence": "2027校招原简章所列专业主要汽车、电气、机械及计算机等；尚无对应地理画像具体新岗。",
+        "unknowns": "截止未说明，排除原因不是过期；不能据理学总标签适配。",
+        "promotion": 0
+      },
+      {
+        "org": "中粮集团",
+        "status": "已核本轮秋招截止；网传春招待官方具体岗位",
+        "source": "https://campus.51job.com/cofco/m/brochure.html",
+        "evidence": "官方承接的2027校招简章明确2026-10-28截止；当前页面还含测试岗位，不当有效岗位。",
+        "rumourSource": "https://news.cau.edu.cn/jcdt/ea44bc5f887e44fca547f445516fe1cd.htm",
+        "unknowns": "高校活动报道所谓不限专业只支持部分岗位口径，不能推广全部岗位。11/30第三方春招传闻未找到当前官方具体岗。",
+        "promotion": 0
+      },
+      {
+        "org": "广西出版传媒集团有限公司",
+        "status": "已截止排除",
+        "source": "https://www.gxcbcmjt.com/rlzy/content_5371",
+        "sourceLevel": "单位官网公告",
+        "evidence": "2027校园招聘报名明确10/30至11/12，逾期不受理。未将第三方误写11/30作为延期。",
+        "promotion": 0
+      },
+      {
+        "org": "湖南出版/中南传媒",
+        "status": "已截止排除",
+        "source": "https://jdjyw.jlu.edu.cn/portal/recruit/details?id=e6a6a8d2317e479dac797c0daf31583e",
+        "sourceLevel": "高校就业网用人单位原简章",
+        "evidence": "虽名为2026秋招但接受至2027/7毕业；已明确10/31 24:00截止。活动策划运营不限专业、地理教辅编辑偏自然地理，均不新增。",
+        "promotion": 0
+      },
+      {
+        "org": "中建丝路建运公司",
+        "status": "发现官方城市运营74613，待核候选",
+        "source": "https://recruit.cscec.com/recruit#/common_board_view_anonymous?board_category=40&params=%7B%22id%22:74613,%22contract_unit%22:32048703,%22depart_id%22:32048703%7D&company_id=1873&contract_unit=32048703",
+        "sourceLevel": "中国建筑官方招聘平台，真实浏览器读取",
+        "evidence": "2027届，西安，若干，专业接受人文地理；企业性质已核。",
+        "unknowns": "实际职责、KPI、驻场、用工法人和最低学历未说明。官网未列截止。官方招聘指南确认一测，按岗二测或AI面试，但最终人工面试形式未说明。",
+        "competitiveness": "中弱",
+        "promotion": 0
+      },
+      {
+        "org": "中建丝路建运公司",
+        "status": "城市更新74611待核，不加入候选数组",
+        "source": "https://recruit.cscec.com/recruit#/common_board_view_anonymous?board_category=40&params=%7B%22id%22:74611,%22contract_unit%22:32048703,%22depart_id%22:32048703%7D&company_id=1873&contract_unit=32048703",
+        "sourceLevel": "中国建筑官方招聘平台，真实浏览器读取",
+        "evidence": "官网专业写人文地理与城乡规划相关专业可投；不等同明确接受硕士人文地理学。",
+        "unknowns": "同样未列职责、KPI、驻场、具体合同等，且无规划作品与相关实习。",
+        "competitiveness": "中弱",
+        "promotion": 0
+      },
+      {
+        "org": "平潭区属国企2027公开招聘",
+        "status": "待核，不晋级",
+        "source": "https://career.gdut.edu.cn/campus/view/id/1021345",
+        "officialApplication": "https://www.qgsydw.com/xxywzlzt/bmzt/2492",
+        "sourceLevel": "官方党群工作部在高校就业网发布总简章",
+        "evidence": "区属国企6名，2027可报，总简章12/10 09:00截止；广州12/12可能笔试、12/13面试；不采用第三方21:00。",
+        "unknowns": "全国事业单位招聘网无法读取具体6岗原表。合同、专业、职责均未核清，不据文旅名称直接匹配。",
+        "promotion": 0
+      },
+      {
+        "org": "招商证券",
+        "status": "产业研究助理岗位仅排除性核验，不作财会画像检索",
+        "source": "https://wecruit.hotjob.cn/SU629dbc0c0dcad452299bc0f7/pb/posDetail.html?postId=6add51c5b6fae46f6799453d&postType=campus",
+        "sourceLevel": "单位官方招聘平台",
+        "evidence": "研究岗要求对应产业或经济金融复合背景，且明确频繁出差、高强度；本画像暂无相关强实习或研究成果，不作高匹配。",
+        "promotion": 0
+      }
+    ],
+    "limits": [
+      "未更新云端lead状态、未提交GitHub、未编辑旧文件。",
+      "update_running_summary工具未暴露于本子任务工具目录，无法调用。",
+      "未下载或读取PDF/XLSX附件；PDF技能已完整阅读但未实际使用附件。",
+      "未说明截止不等于已截止；第三方汇总只作线索。"
+    ]
+  },
+  "publicAudit": {
+    "checkedAt": "2026-12-02",
+    "scope": "地理画像：公务员、事业单位、科研助理、文博科技馆科普教育、高校非专任、自然资源与区域发展研究；本轮为限时增量检索，非全国穷尽式覆盖。",
+    "profileGate": "2027年7月毕业，人文地理硕士、地理师范本科、共青团员、高中地理教资、山西阳城户籍；不将博士、党员、北京生源、医学等硬条件自动放宽。",
+    "dedup": {
+      "repository": "peggie1/job-radar",
+      "ref": "main",
+      "path": "jobs.json",
+      "sha": "6d47793aff7f8c4f17d83d8873762f3073e27650",
+      "count": 120,
+      "method": "个人GitHub只读获取完整jobs.json，核对120条、34字段及4种travelAdvice枚举；无GitHub写入。中国地图出版社科普少儿分社不在旧120条，但2027适用性和开放状态不清，仍不晋级。"
+    },
+    "counts": {
+      "newCandidates": 0,
+      "cloudLeadsReviewed": 3,
+      "cloudPromoted": 0,
+      "cloudExcluded": 3,
+      "cloudPending": 0,
+      "cloudOriginalNoticesRead": 3,
+      "cloudAttachmentsRead": 3,
+      "cloudAttachmentRowsActuallyRead": 57,
+      "cloudRelatedManagementResearchRows": 6,
+      "additionalOfficialNoticeExcluded": 3,
+      "additionalOfficialPositionExcluded": 1,
+      "countingRule": "医院3线索=3份原公告排除；57是附件真实读取行数，不是57个地理目标岗位。关联管理3行和研究3行分别审计，不将其余临床医护工程行冒充地理岗位排除总量。其他通知级与岗位级排除另列，第三方未追到原文的不计官方岗位排除。"
+    },
+    "cloudDispositions": [
+      {
+        "leadId": "lead-d3322b75d47c13db",
+        "title": "首都医科大学附属北京积水潭医院面向2027年应届毕业生（含社会人员）公开招聘公告",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961794.html",
+        "publishedAt": "2026-12-01",
+        "deadline": "2026-12-16 20:00",
+        "evidenceLevel": "官方原公告正文完整读取+官方XLSX typed-reader全行读取",
+        "attachmentUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261201588641328263.xlsx",
+        "sheet": "hzgwxxb",
+        "rowsRead": 52,
+        "notificationScope": "正文明确2026/2027毕业生，通知本身届别可适用，但不等于具体岗位匹配。",
+        "disposition": "排除",
+        "managementPositionExclusions": [
+          {
+            "serial": 1,
+            "excelRow": 3,
+            "title": "教育处管理",
+            "reason": "仅公共卫生1053、公共卫生与预防医学1004、社会医学与卫生事业管理120402、临床医学1051/1002、护理学1054/1011；不含地理学/人文地理。另须中共党员，硕士须北京生源。团员和阳城生源同时不符。"
+          },
+          {
+            "serial": 2,
+            "excelRow": 4,
+            "title": "医务部管理",
+            "reason": "仅公共卫生1053、公共卫生与预防医学1004、社会医学与卫生事业管理120402、临床医学1051/1002；不含地理。政治不限，但硕士仍须北京生源。"
+          },
+          {
+            "serial": 3,
+            "excelRow": 5,
+            "title": "人力资源处管理",
+            "reason": "专业为社会医学与卫生事业管理120402、流行病与卫生统计学100401、公共卫生与预防医学1004、卫生事业管理学1004Z1、企业管理120202、行政管理120401、人力资源管理1202Z1，不含地理；企业管理还限人力资源方向。须中共党员，硕士须北京生源。"
+          }
+        ],
+        "researchPositionExclusions": [
+          {
+            "serial": 4,
+            "excelRow": 6,
+            "title": "研究所研究",
+            "reason": "仅限博士；专业限生物医学工程083100、临床医学1051/1002、基础医学1001；社会人员仅2027出站博士后。"
+          },
+          {
+            "serial": 5,
+            "excelRow": 7,
+            "title": "研究所研究",
+            "reason": "仅限博士；电子科学与技术、电子信息、信息与通信工程、力学、机械工程、计算机科学与技术、智能科学与技术，不含地理。"
+          },
+          {
+            "serial": 49,
+            "excelRow": 51,
+            "title": "研究所研究",
+            "reason": "仅限博士；临床医学1002/1051、公共卫生与预防医学1004、公共卫生1053、统计学0714、临床研究方法学100235，不含人文地理；Stata学习经历不能替代统计学学位。"
+          }
+        ],
+        "remainingRowsConclusion": "52行已逐行读专业、学历、政治、其他条件和招聘范围。其余46行均为临床医师、医技、药学、工程等对应专业，未出现地理学或专业不限的可承接岗位。",
+        "majorSimilarityCaution": "正文允许类同专业材料审核，并不构成任意跨医学/管理学/工学专业报名许可；存在北京生源、党员、博士等独立硬门槛，不据此晋级。",
+        "travelAdvice": "不建议专程去",
+        "travelReason": "明确存在专业及生源/政治/学历门槛，无相符岗位，不为此次公告安排赴京。"
+      },
+      {
+        "leadId": "lead-cf91f9a61dc1b55e",
+        "title": "首都医科大学附属北京儿童医院2026年公开招聘公告（第五批）",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261201_4961802.html",
+        "publishedAt": "2026-12-01",
+        "deadline": "2026-12-10",
+        "evidenceLevel": "官方原公告正文完整读取+官方XLSX typed-reader全3行读取",
+        "attachmentUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261201591876193397.xlsx",
+        "sheet": "hzgwxxb",
+        "rowsRead": 3,
+        "disposition": "排除",
+        "noticeReason": "对象为2026出站博士后及符合北京常住户口/人事关系或引进条件的社会人员，不是2027应届硕士招聘。",
+        "positionEvidence": [
+          "序1产前诊断医师：仅博士、临床医学、主任医师、博士生导师资格、三甲20年以上相关工作。",
+          "序2病理科医师：仅博士、病理学与病理生理学、副主任医师及以上、硕导资格、三甲10年以上工作。",
+          "序3麻醉科医师：仅博士、麻醉学/生物学，本科必须麻醉学、执业医师，社会人员仅2026出站博士后。"
+        ],
+        "managementResearchRows": 0,
+        "travelAdvice": "不建议专程去",
+        "travelReason": "全3岗医师、博士及从业资格硬门槛，不为本批招聘赴京。"
+      },
+      {
+        "leadId": "lead-bed9d5219cc69437",
+        "title": "首都医科大学附属北京积水潭医院2026年公开招聘公告（第五批）",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261130_4960101.html",
+        "publishedAt": "2026-11-30",
+        "deadline": "2026-12-14 20:00",
+        "evidenceLevel": "官方原公告正文完整读取+官方XLSX typed-reader全2行读取",
+        "attachmentUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/P020261130344176549100.xlsx",
+        "sheet": "hzgwxxb",
+        "rowsRead": 2,
+        "disposition": "排除",
+        "noticeReason": "正文仅招眼科副主任医师1人、急诊科副主任医师1人，对象为社会人员。无管理、研究、科普岗位。",
+        "positionEvidence": [
+          "序1眼科副主任医师：眼科学100212/105116，执业医师、副主任医师及以上、三级医院眼科工作5年以上、北京常住户口。表中学历硕士及以上且学位博士。",
+          "序2急诊科副主任医师：外科学/临床医学，执业医师、副主任医师及以上、三级医院手显微外科临床10年以上。"
+        ],
+        "managementResearchRows": 0,
+        "travelAdvice": "不建议专程去",
+        "travelReason": "专业与临床年资、职称均不符，不为本批招聘赴京。"
+      }
+    ],
+    "additionalNoticeExclusions": [
+      {
+        "title": "防城港市科技馆科技实践实习生招募公告",
+        "url": "https://fcgskjg.org.cn/bggg/6845.jhtml",
+        "publishedAt": "2026-11-25",
+        "deadline": "2026-11-29",
+        "evidenceLevel": "官方站完整正文已由搜索索引读取，直接open超时；截止日/届别/职责/期限均可核。",
+        "reason": "确实2027毕业生、专业不限、科普助理10名；但是报名11月29日已截止，3个月实习、预计12月中旬到岗。不因2027适用而收已截止通知。",
+        "travelAdvice": "不建议专程去"
+      },
+      {
+        "title": "北京市文物局局属事业单位面向2027年应届毕业生和社会人员公开招聘工作人员公告",
+        "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202611/t20261102_4927968.html",
+        "publishedAt": "2026-11-02",
+        "deadline": "2026-11-11 16:00",
+        "evidenceLevel": "官方正文完整读取，附件未读取（在时间门槛已明确排除后未扩读）",
+        "reason": "虽然明确2027且事业编制，报名11月5日9时至11月11日16时，已经截止。仅作1通知排除，不根据14人计划推断地理岗位数。",
+        "travelAdvice": "不建议专程去"
+      },
+      {
+        "title": "国家林业和草原局直属单位2027年度公开招聘应届毕业生公告",
+        "url": "https://www.forestry.gov.cn/lyj/1/gsgg/20261023/693126.html",
+        "publishedAt": "2026-10-23",
+        "deadline": "2026-11-05 17:00",
+        "evidenceLevel": "官方正文完整读取，附件未读取（报名截止已明确）",
+        "reason": "检索出现林业科技信息研究所1137人文地理学专业线索，但原公告报名10月23日至11月5日17时，已截止。1137为第三方索引线索，未核原附件，不能作当前新岗位晋级。",
+        "travelAdvice": "不建议专程去"
+      }
+    ],
+    "additionalPositionExclusions": [
+      {
+        "title": "陆地水循环及地表过程重点实验室劳务派遣制科研助理",
+        "org": "中国科学院地理科学与资源研究所",
+        "url": "https://igsnrr.cas.cn/news/zp/202611/t20261119_8311818.html",
+        "publishedAt": "2026-11-19",
+        "deadline": null,
+        "evidenceLevel": "单位官方正文完整读取，无岗位表附件",
+        "reason": "虽接受地理相关硕士、招1人且招满为止，但硬技能明确熟练Python/PyTorch、Transformer/注意力机制、STGNN或长序列模型、多目标优化算法；画像仅GIS/Stata基础，不能视作满足。另需毕业证/学位证，2027延迟到岗未获明确认可。",
+        "nature": "非事业编制，劳务派遣，不解决北京户口",
+        "travelAdvice": "不建议专程去"
+      }
+    ],
+    "pendingNotPromoted": [
+      {
+        "title": "科普和少儿出版分社地理编辑",
+        "org": "中国地图出版社集团有限公司",
+        "url": "https://www.sinomaps.com/xwdt/gsgg/202609/23/1662676311596902373.html",
+        "publishedAt": "2026-09-23",
+        "evidenceLevel": "官方原公告正文完整读取，无附件",
+        "officialVerified": "社招地理编辑1人；地理学相关硕士以上；选题策划、编辑加工、新媒体；税前月收入1万—1.5万元；rsczp@sinomaps.com，齐老师010-83543820；中央文化企业待遇表述。",
+        "notVerified": "正文未明确2027应届、最晚入职时间、报名截止或12月2日仍接收新申请。",
+        "reason": "与昨日pending相同，旧120未收录不代表今日新增合格岗位；不将第三方自动生成的应届可报问答作为官方依据。",
+        "nextStep": "先电话或邮件核实是否接受2027年7月毕业再到岗及目前是否仍招，不发送私密材料，不代投。",
+        "travelAdvice": "拿到正式面试再去",
+        "travelReason": "先取得2027届适用与仍开放的明确回复，再决定是否赴京；仅为询问或宣讲不跨城。"
+      },
+      {
+        "title": "天津市事业单位2027年度第一批集中公开招聘及地质调查研究院相关线索",
+        "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html",
+        "evidenceLevel": "官方原链接open为403；本轮未读到原附件。第三方/高校可定位线索，不能替代原附件审查。",
+        "reason": "地质调查研究院需求地理等学科、第二地质勘探大队高层次地理信息岗等均须原表核。第三方显示后者博士或硕士+GIS副高级，不据此晋级；不把硕士展示标签当作无职称门槛。",
+        "potentialDeadline": "2026-12-07 16:00（第三方/高校转述；待原表复核）",
+        "travelAdvice": "不建议专程去"
+      },
+      {
+        "title": "深圳科技馆2027届讲解及运维实习生",
+        "url": "https://cddc.nfu.edu.cn/web/index/notice-detail?id=1197",
+        "evidenceLevel": "高校线索正文，未核用人单位当前原公告",
+        "reason": "9月14日高校信息确有2027实习，未核当前开放状态、正式用工主体和到岗安排，仅作科普方向线索。",
+        "travelAdvice": "不建议专程去"
+      }
+    ],
+    "sevenDayDeadlineReview": {
+      "window": "2026-12-02至2026-12-09",
+      "eligibleNewCandidates": [],
+      "pending": "天津12月7日截止线索须优先原表核实；不当作已确认可报岗。",
+      "excludedOrOutsideWindow": "医院三批12月10/14/16截止均在7日窗外且已明确不匹配；防城港11月29日、文物局11月11日、林草11月5日均已截止。"
+    },
+    "methodLimitations": [
+      "三份XLSX网页工具不支持文件类型，改从观察到的官方附件链接下载至当日目录，用捆绑Python/openpyxl只读typed提取全部57岗位行；读取前已完整读取Spreadsheets技能及只读指引。",
+      "官网正文读取与第三方线索等级分开；未知截止不填虚构日期，不能把研究方向数当岗位数。",
+      "公务员/其他事业编/科普/高校非专任/区域研究检索未获得符合全部门槛且尚开放的新增官方具体岗位，本轮输出空候选，不意味着这些类别全国均无岗位。",
+      "未访问私人邮箱、浏览器、私密材料；未发邮件、未提交申请、未改GitHub。"
+    ]
+  },
+  "oldReview": {
+    "expiredExplicit": 0,
+    "unknownDeadlineRetained": 52,
+    "remaining115Preserved": true,
+    "near7DaysCount": 46,
+    "near7Grouped": {
+      "2026-12-02": 1,
+      "2026-12-03": 4,
+      "2026-12-04": 8,
+      "2026-12-07": 33
+    },
+    "bodyChecks": [
+      {
+        "url": "https://jybzp.chsi.com.cn/home/bul/announcement/ox46z75cse945nsd",
+        "fact": "教科社12/2 24时截止，12/5 9—12/6 24查审核并确认；正文再次读，未再读旧附件，无变更"
+      },
+      {
+        "url": "https://www.tjxqjy.cn/show.jsp?classid=200908121006430835&id=202611241035534427",
+        "fact": "西青12/3 16报名止、12/5 16缴费止，12/13笔试；正文再次读，未重读旧附件，无变更"
+      }
+    ],
+    "limits": "未重新逐项读完120岗全部原附件；无明确关闭证据不因检索未命中删除，未知截止不等于保证当期缺额。既有部分转载源仍追原，不能把少量新核岗位称全国全量。"
+  },
+  "travel": {
+    "todayNewInPerson": 0,
+    "existingInPerson": "南开/河东12/27 9—11同场择一；先审核缴费、拿准考证，再为正式笔试赴津。后续本人复审/试讲另通知。西青另轮12/13、衢州12/13有冲突需择定，不把网申或宣讲等同到场。",
+    "reason": "师范地理本科、人文地理硕士及高中地理教资匹配；天津优先城市的正式招考试讲可值得去，但工资、学校分配及路费仍须核实，未获面试不虚构邀请。"
+  },
+  "validation": {
+    "passed": true,
+    "total": 120,
+    "all34CoreFields": true,
+    "fourTravelEnums": true,
+    "uniqueIDs": true,
+    "only5ExpectedRowsChanged": true
+  },
+  "privacy": "仅处理公开招聘与公共岗位库；未操作用户个人报名、证件、家庭、密码或未发表研究，不代投。",
+  "commitMessage": "Daily job update 2026-12-02"
+}

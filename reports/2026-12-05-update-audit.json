@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-05",
+  "repo": "peggie1/job-radar",
+  "baseline": {
+    "jobs": 130,
+    "sha": "431f701e51af90bb97beb2f6eb1114ce43923b2f"
+  },
+  "result": {
+    "added": 8,
+    "changed": 6,
+    "removed": 0,
+    "total": 138,
+    "newCampusJobs": 0,
+    "newUnifiedRecruitSchoolGroupRecords": 8,
+    "actualSelectableGroups": 2,
+    "headcount": 11,
+    "nearSevenDays": 33,
+    "unknownDeadlines": 54
+  },
+  "cloud": {
+    "totalLeads": 248,
+    "successfulSources": 10,
+    "configuredSources": 96,
+    "newLeadIdsAgainstYesterday": 0,
+    "cloudPromoted": 0,
+    "newCloudExcluded": 0,
+    "preserved": true,
+    "notes": "75为采集器新或见到口径，不作新增岗位；人工嘉兴8条不算云端晋级。云端比昨日减少4线索不等于已核验岗位下架。"
+  },
+  "teacher": {
+    "date": "2026-12-05",
+    "scope": "地理教师分支；优先核验12月4日遗留嘉兴官方待核线索。本分支未声称完成全部城市或全国检索。",
+    "manualVerified": {
+      "notices": 1,
+      "schoolSupplement": 1,
+      "officialWorkbookRowsRead": 35,
+      "matchedSelectableGroups": 2,
+      "schoolGroupRecords": 8,
+      "headcount": 11,
+      "newCloudPromotions": 0
+    },
+    "sources": [
+      {
+        "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html",
+        "type": "嘉兴市教育局原始公告",
+        "httpStatus": 200,
+        "publishedAt": "2026-12-03",
+        "fullBodyRead": true
+      },
+      {
+        "url": "http://www.jxxzzx.com/art/2026/12/4/art_1538_1093583.html",
+        "type": "公办秀州中学原始补充",
+        "httpStatus": 200,
+        "publishedAt": "2026-12-04",
+        "fullBodyRead": true
+      },
+      {
+        "path": "C:/Users/HUAWEI/AppData/Local/Temp/dec5-jiaxing-official-plan.xlsx",
+        "type": "从市教育局原页面原下载链接取得的官方岗位表",
+        "httpStatus": 200,
+        "bytes": 20311,
+        "sheet": "详表（市属统招）",
+        "range": "A14:J15",
+        "notes": "全表35岗位及A39:J39脚注均已阅读；J14:J15为合并参考方向，地理2与地理1共享地理学科笔试方向。"
+      }
+    ],
+    "groups": [
+      {
+        "row": 14,
+        "sequence": 12,
+        "name": "高中地理教师1",
+        "headcount": 8,
+        "schools": [
+          {
+            "school": "嘉兴市秀州中学",
+            "headcount": 1
+          },
+          {
+            "school": "嘉兴高级中学",
+            "headcount": 2
+          },
+          {
+            "school": "清华附中嘉兴实验高级中学",
+            "headcount": 1
+          },
+          {
+            "school": "嘉兴市第三中学",
+            "headcount": 1
+          },
+          {
+            "school": "嘉兴市第四高级中学",
+            "headcount": 2
+          },
+          {
+            "school": "嘉兴市第五高级中学",
+            "headcount": 1
+          }
+        ],
+        "major": "研究生：学科教学（地理）、地理学、课程与教学论（地理方向）",
+        "assessment": "笔试+面试",
+        "skillsTest": false
+      },
+      {
+        "row": 15,
+        "sequence": 13,
+        "name": "高中地理教师2",
+        "headcount": 3,
+        "schools": [
+          {
+            "school": "嘉兴高级中学",
+            "headcount": 1
+          },
+          {
+            "school": "嘉兴市第四高级中学",
+            "headcount": 2
+          }
+        ],
+        "major": "本科：地理科学类",
+        "assessment": "笔试+面试",
+        "skillsTest": false
+      }
+    ],
+    "decision": "晋级8条学校×组名额展示记录，实际仅2个可选报名组，非8个独立可投岗位；两组共11名额。原表明确各校人数，不重复分配组总人数。",
+    "constraints": [
+      "每人本次限报1岗；统一招考后择岗",
+      "地理1本硕相同或相近（已核对前端枚举：地理1要求本硕一致，但原文允许相近；地理2明确不要求一致）",
+      "12月22—23日现场复审早于12月26日笔试；拟12月28日面试",
+      "两组均笔试+面试，不含技能测试；笔面各50%",
+      "最低服务5年",
+      "38周岁及以下，2027年8月31日前取证",
+      "此前已报天津南开12月27日，嘉兴26/28日往返衔接紧张；不代用户报名或订行程"
+    ],
+    "exclusions": {
+      "newSpecificNoticesExcluded": 0,
+      "unrelatedSubjectRows": 33,
+      "note": "33个非地理行仅用于完整核读范围，不伪装为33条新增线索排除。"
+    },
+    "pending": [],
+    "patches": [],
+    "validation": {
+      "expectedFields": 34,
+      "records": 8,
+      "uniqueIds": 8,
+      "totalHeadcount": 11,
+      "allFields34": true,
+      "noPrivateMaterials": true,
+      "noGithubWrite": true
+    }
+  },
+  "enterprise": {
+    "date": "2026-12-05",
+    "result": {
+      "newCandidates": 0,
+      "patches": 0,
+      "cloudPromoted": 0,
+      "newOfficialSpecificPositionExclusions": 0,
+      "historicalOfficialNoticeRechecks": 1,
+      "pendingEmployerGroups": 2
+    },
+    "pending": [
+      {
+        "org": "人民邮电出版社",
+        "url": "https://ryzhaopin.zhiye.com/campus/jobs",
+        "read": "官方门户正常HTTPS200仅JS框架，未取具体职位专业学历人数期限；北语海报来源网络、NCSS不限专业4人不是具体岗位证明，不晋级。",
+        "other": "https://www.ptpress.com.cn/recruit"
+      },
+      {
+        "org": "清华同衡",
+        "url": "https://thupdi.zhiye.com/campus/jobs",
+        "read": "门户无可读具体岗位，第三方混校招/社招/实习及多种截止，不能凭专业标签和估算身份晋级。"
+      }
+    ],
+    "historicalRechecks": [
+      {
+        "org": "广西出版传媒",
+        "url": "https://www.gxcbcmjt.com/tzgg/content_5370",
+        "deadline": "2026-11-12",
+        "read": "官方完整正文明确截止已过；历史是否已计不明，今天只历史复查，不计新排除或114个适配岗位。"
+      }
+    ],
+    "coverage": [
+      "天津/浙江/地图出版社",
+      "苏州产业研究国企",
+      "NCSS及高校就业网"
+    ],
+    "noPrivateActions": true
+  },
+  "public": {
+    "date": "2026-12-05",
+    "new": 0,
+    "patches": 0,
+    "newOfficialSpecificExclusions": [
+      {
+        "org": "宁波市自然资源和规划大数据中心",
+        "title": "技术研发",
+        "headcount": 1,
+        "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_a32cb263437143c49f3d445e85476369.html",
+        "reason": "博士学位硬要求且所列专业非人文地理；2027届和截止2026-12-16符合不作为排除原因。",
+        "fullBodyRead": true
+      }
+    ],
+    "pending": [
+      {
+        "org": "成都市规划设计研究院",
+        "reason": "主管原入口仅JS框架，学校简章与附件需追溯；未晋级。",
+        "url": "https://jgsybw.cdrchr.cn/soe-job/portal/special?activeTab=1&bgep11=843853185932998&bgep31=876777906317254"
+      },
+      {
+        "org": "中国科学院地理科学与资源研究所",
+        "url": "https://igsnrr.cas.cn/news/zp/202612/t20261201_8318694.html",
+        "reason": "劳务派遣行政助理，无明确2027届毕业后到岗窗口；保留线索。"
+      }
+    ]
+  },
+  "changed": [
+    {
+      "id": "yanan-campus-2027-geography-27055",
+      "reason": "12月5日上午现场首场已过，保留12月18日原公告后场并标余缺及受理条件待确认"
+    },
+    {
+      "id": "yanan-campus-2027-geography-27097",
+      "reason": "12月5日上午现场首场已过，保留12月18日原公告后场并标余缺及受理条件待确认"
+    },
+    {
+      "id": "yanan-campus-2027-geography-27116",
+      "reason": "12月5日上午现场首场已过，保留12月18日原公告后场并标余缺及受理条件待确认"
+    },
+    {
+      "id": "yanan-campus-2027-geography-27139",
+      "reason": "12月5日上午现场首场已过，保留12月18日原公告后场并标余缺及受理条件待确认"
+    },
+    {
+      "id": "yanan-campus-2027-geography-27152",
+      "reason": "12月5日上午现场首场已过，保留12月18日原公告后场并标余缺及受理条件待确认"
+    },
+    {
+      "id": "yanan-campus-2027-geography-27156",
+      "reason": "12月5日上午现场首场已过，保留12月18日原公告后场并标余缺及受理条件待确认"
+    }
+  ],
+  "nearSevenDays": [
+    {
+      "id": "tianjin-first-2027-geography-20",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-21",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-50",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-56",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-64",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-74",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-77",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-93",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-109",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-113",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-128",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-135",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-142",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-149",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-231",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-235",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-247",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-279",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-288",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-314",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-398",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-399",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-508",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-509",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-536",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-537",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-639",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-640",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-650",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-714",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-715",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-783",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-864",
+      "deadline": "2026-12-07"
+    }
+  ],
+  "scopeLimit": "新增少于10条。本次优先处理嘉兴直属教师原公告及完整岗位表，同时复查天津/南京教招、延安现场阶段、出版、区域研究、科普和科研助理线索；不声称穷尽全国。新增具体官方排除1条（博士与专业），广西历史已截止复查不重复计排除；33个非地理岗位表行不充当新排除。",
+  "noPrivateMaterialsOrApplications": true
+}

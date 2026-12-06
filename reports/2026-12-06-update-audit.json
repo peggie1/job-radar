@@ -1,0 +1,910 @@
+{
+  "date": "2026-12-06",
+  "repository": "peggie1/job-radar",
+  "scope": "人工核验与云端采集分层保存；仅改本仓库岗位与本报告，不混入财会条件或报名资料。",
+  "baseline": {
+    "sha": "6073ded49cac67d32a924aa1d003834f035cff15",
+    "updatedAt": "北京时间 2026-12-05",
+    "jobs": 138
+  },
+  "result": {
+    "added": [
+      {
+        "id": "lishui-lsxyfz-geo-260507-2027",
+        "org": "丽水学院附属高级中学",
+        "title": "高中地理教师（260507）",
+        "headcount": "1"
+      },
+      {
+        "id": "lishui-2high-geo-260513-2027",
+        "org": "丽水第二高级中学",
+        "title": "高中地理教师（260513）",
+        "headcount": "1"
+      },
+      {
+        "id": "lishui-experimental-geo-260518-2027",
+        "org": "丽水市实验学校",
+        "title": "初中地理教师（260518）",
+        "headcount": "1"
+      },
+      {
+        "id": "lishui-bnuexp-junior-geo-260527-2027",
+        "org": "北京师范大学丽水实验学校",
+        "title": "初中地理教师（260527）",
+        "headcount": "1"
+      },
+      {
+        "id": "lishui-bnuexp-senior-geo-260532-2027",
+        "org": "北京师范大学丽水实验学校",
+        "title": "高中地理教师（260532）",
+        "headcount": "1"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "total": 143,
+    "newCampusJobs": 0,
+    "newUnifiedExamJobs": 5,
+    "actualPositions": 5,
+    "actualHeadcount": 5,
+    "selectionLimit": "丽水同一公告每人限报1岗，5条记录不是5次可同时报名的机会。"
+  },
+  "cloud": {
+    "updatedAt": "北京时间 2026-12-05 14:26",
+    "total": 248,
+    "successfulSources": 10,
+    "totalSources": 96,
+    "connectedSources": 70,
+    "partialOrManualSources": 60,
+    "newOrSeen": 75,
+    "blobUnchangedAgainstDec5": true,
+    "newIds": 0,
+    "cloudPromoted": 0,
+    "reviewedOldLeads": {
+      "supplyGroupConcreteJobs": 24,
+      "hardExclusions": 10,
+      "relatedMajorPending": 14,
+      "jinyuanMajorExclusions": 1
+    },
+    "note": "采集文件仍为12月5日14:26版本，与昨日blob相同；248条线索不是248条已核验岗位，75为newOrSeen不是今日新增。今日人工新增5岗不是云端晋级。"
+  },
+  "coverage": {
+    "teacher": "检索天津、苏州、无锡、常州、杭州、湖州、嘉兴、太原、晋城、长治及南京、南通、镇江、扬州、宁波等教育/人社和学校来源；本轮新增实核在丽水。",
+    "enterprise": "重点闭环云端供销、金圆旧线索及人邮/同衡pending；交叉检索教育出版、地图、科普、区域产业、国有文旅研学。未逐单位穷尽目标地区，不称全国总量或所有岗位均无。",
+    "public": "自然资源土地、产业海洋研究、科普及科研助理官方/高校交叉检索，具体证据及未闭环限制见分支。",
+    "limitation": "非全国全量普查；未完成具体岗位正文和附件核验的只保留线索，未重新搜到旧岗位不删除。"
+  },
+  "exclusions": {
+    "count": 14,
+    "definition": "本轮复核明确不符的具体岗位数，含旧云端公告展开复核；不称今日新发布14岗。",
+    "breakdown": {
+      "supplyGroup": 10,
+      "jinyuan": 1,
+      "deepSeaEngineering": 2,
+      "tianjinNaturalResources": 1
+    },
+    "tianjin": {
+      "title": "天津市地质调查研究院—自然资源调查岗",
+      "source": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html",
+      "attachment": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/W020261125514037054541.xlsx",
+      "sheet": "计划表",
+      "row": 884,
+      "major": "地质资源与地质工程（0818）、地图学与地理信息系统（070503）、自然地理学（070501）、地球探测与信息技术（081802）、环境科学与工程（0830）",
+      "reason": "不含人文地理学070502，不能把第三方缺失专业字段当不限专业；还要求长期野外工作。",
+      "sourceVerification": "当前官方附件sha256 ba3ec8e3cd3aa77f288970ef75eb1b331fe496bddfe637ec3170ae862a6ded27，与已保存原附件一致；岗位表表头、该行及备注已核。"
+    }
+  },
+  "deadlinesNext7Days": [
+    {
+      "id": "tianjin-first-2027-geography-20",
+      "org": "天津市滨海新区塘沽第一中学",
+      "title": "中学地理教师1（2027统招，序号20）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-21",
+      "org": "天津市滨海新区塘沽第一中学",
+      "title": "中学地理教师2（2027统招，序号21）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-50",
+      "org": "天津市滨海新区塘沽第二中学",
+      "title": "中学地理教师（2027统招，序号50）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-56",
+      "org": "天津市滨海新区塘沽第三中学",
+      "title": "中学地理教师（2027统招，序号56）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-64",
+      "org": "天津市滨海新区塘沽渤海石油第一中学",
+      "title": "中学地理教师（2027统招，序号64）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-74",
+      "org": "天津市滨海新区远洋城中学",
+      "title": "中学地理教师（2027统招，序号74）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-77",
+      "org": "天津市滨海新区汉沽第一中学",
+      "title": "中学地理教师（2027统招，序号77）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-93",
+      "org": "天津市滨海新区大港第八中学",
+      "title": "中学地理教师（2027统招，序号93）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-109",
+      "org": "天津市滨海新区大港油田第一中学",
+      "title": "中学地理教师（2027统招，序号109）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-113",
+      "org": "天津市滨海新区大港油田第二中学",
+      "title": "中学地理教师（2027统招，序号113）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-128",
+      "org": "天津市滨海新区云山道学校",
+      "title": "中学地理教师（2027统招，序号128）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-135",
+      "org": "天津市滨海新区塘沽洞庭学校",
+      "title": "中学地理教师（2027统招，序号135）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-142",
+      "org": "天津市滨海新区塘沽第五中学",
+      "title": "中学地理教师（2027统招，序号142）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-149",
+      "org": "天津市滨海新区大港第六中学",
+      "title": "中学地理教师（2027统招，序号149）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-231",
+      "org": "天津市第二十中学",
+      "title": "中学地理教师（2027统招，序号231）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-235",
+      "org": "天津市第二南开学校",
+      "title": "九年一贯制中小学、高中，地理教师（2027统招，序号235）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-247",
+      "org": "天津市第十一中学",
+      "title": "中学地理教师（2027统招，序号247）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-279",
+      "org": "天津市第二十一中学",
+      "title": "中学地理教师（2027统招，序号279）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-288",
+      "org": "天津市第五十五中学",
+      "title": "中学地理教师（2027统招，序号288）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-314",
+      "org": "天津市汉阳道中学",
+      "title": "中学地理教师（2027统招，序号314）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-398",
+      "org": "天津市河东区教育局所属事业单位",
+      "title": "中学地理教师1（2027统招，序号398）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-399",
+      "org": "天津市河东区教育局所属事业单位",
+      "title": "中学地理教师2（2027统招，序号399）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-508",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "中学地理教师1（2027统招，序号508）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-509",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "中学地理教师2（2027统招，序号509）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-536",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "九年一贯制或十二年制学校地理教师1（2027统招，序号536）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-537",
+      "org": "天津市河西区教育系统所属学校",
+      "title": "九年一贯制或十二年制学校地理教师2（2027统招，序号537）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-639",
+      "org": "天津市南开区教育局所属中学",
+      "title": "中学地理教师1（2027统招，序号639）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-640",
+      "org": "天津市南开区教育局所属中学",
+      "title": "中学地理教师2（2027统招，序号640）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-650",
+      "org": "天津市南开区职业中等专业学校",
+      "title": "中学地理教师（2027统招，序号650）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-714",
+      "org": "天津市河北区教育局所属中学",
+      "title": "中学地理教师1（2027统招，序号714）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-715",
+      "org": "天津市河北区教育局所属中学",
+      "title": "中学地理教师2（2027统招，序号715）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-783",
+      "org": "天津市红桥区教育局所属中学",
+      "title": "中学地理教师1（2027统招，序号783）",
+      "deadline": "2026-12-07"
+    },
+    {
+      "id": "tianjin-first-2027-geography-864",
+      "org": "天津市实验中学",
+      "title": "中学地理教师（2027统招，序号864）",
+      "deadline": "2026-12-07"
+    }
+  ],
+  "nearDeadlineNote": "33条天津第一批记录12月7日16:00报名截止；审核、缴费期限另行按各公告，不把12月9日缴费期限当报名截止。",
+  "newCampusJobs": [],
+  "onsite": {
+    "newJobs": 5,
+    "announcement": "丽水12月26日9:00—11:00笔试；2027年1月8日9:00—12:00本人复审、1月9日模拟上课。至少两趟往返，不为网申或宣讲先赴当地。"
+  },
+  "travel": {
+    "recommendation": "新丽水岗位专业教资强匹配、事业编，但非优先城市、待遇未写、最低服务5年且多次到场，标不建议专程去；可先线上保留后再比较实际成本。不保证录用概率。",
+    "newWorthSpecialTrip": 0
+  },
+  "teacher": {
+    "date": "2026-12-06",
+    "candidateCount": 5,
+    "travelNote": "统一招考；地理专业和高中地理教资匹配，但至少两轮丽水到场、待遇未披露、5年服务期，建议先网申，审慎决定跨城赴考。",
+    "headcount": 5,
+    "patches": [],
+    "source": "https://rsj.lishui.gov.cn/col/col1229574716/art/2026/art_6e9aa901472d4f749c28cb6629ffe41b.html",
+    "readMethod": "普通公开GET，HTTP 200；官方正文全文、附件1原xls全部32个岗位、附件3目录均完整读取；xls使用xlrd 2.0.2，xlsx使用openpyxl，保留合并单元格语义。",
+    "attachments": [
+      {
+        "sheet": "Sheet1",
+        "rows": [
+          9,
+          15,
+          20,
+          29,
+          34
+        ],
+        "notes": "共5个具体地理岗，各1人。北京师大丽水实验初中地理I29处于I26:I29高中相应学科教资合并备注内；已核merges。合计41人是公告总量，不分配给地理。"
+      },
+      {
+        "sheet": "参考目录",
+        "row": 9,
+        "notes": "中学地理相关专业。研究生0705地理学；本科0705地理科学类等。"
+      }
+    ],
+    "supplements": "已交叉检索公告全名+补充/更正，未检出新增补充公告；未据此断言不存在补充。后续仍须关注丽水教育网。",
+    "pending": [
+      {
+        "title": "昆山中学、震川高级中学2027高层次17人",
+        "source": "https://jq.jrzp.com/shiyezhaopin/4CEAC319D76E551F.shtml",
+        "reason": "第三方完整正文显示A类硬奖项/B类高中奥赛资格，用户未确认符合；原始岗位表尚未读到，不晋级不统计为具体排除。",
+        "deadline": "2026-12-12"
+      },
+      {
+        "title": "江苏省邗江中学2026年12月招聘12人",
+        "source": "https://www.hj.gov.cn/zfxxgk/bmzfxxgk/jyj/fdzdgknr/tzgg/art/2026/art_08f3830a4ef6461d8ddbbf0af838724c.html",
+        "reason": "岗位表尚未完整核；疑无地理，但不将疑似当排除。"
+      }
+    ],
+    "newVerifiedExclusions": [],
+    "oldRechecks": [
+      {
+        "title": "苏州中学校高层次教师地理",
+        "reason": "既有排除线索：博士要求且12月1日已截止；本轮未重算新排除。"
+      }
+    ],
+    "scopeNote": "本分支检索优先城市及江苏浙江补充地区，实际完成晋级核验来自丽水；不代表全国全部招聘已穷尽，不将宣讲/第三方线索当岗位。",
+    "recruitChannel": "统一招考"
+  },
+  "enterprise": {
+    "auditDate": "2026-12-06",
+    "repository": "peggie1/job-radar",
+    "baseline": {
+      "jobs": 138,
+      "leads": 248,
+      "leadsNewVsDec5": 0
+    },
+    "result": {
+      "newCandidates": 0,
+      "patches": 0,
+      "remove": 0,
+      "newCampusJobs": 0,
+      "newCloudPromotions": 0,
+      "newCloudLeads": 0
+    },
+    "candidates": [],
+    "patches": [],
+    "remove": [],
+    "supplyGroup": {
+      "cloudUrls": [
+        "https://career.nankai.edu.cn/correcruit/content/id/120874.html"
+      ],
+      "source": "https://zggxjt.iguopin.com/",
+      "sourceLevel": "单位公告指定国聘招聘项目的实际公开API，非高校顶层标签",
+      "infoApi": "https://gp-api.iguopin.com/api/activity/exclusive/v1/info?domain=zggxjt",
+      "jobsApi": "https://gp-api.iguopin.com/api/jobs/v1/project-job",
+      "request": {
+        "method": "POST（公开职位只读查询）",
+        "body": {
+          "project_id": [
+            "224723567793668239"
+          ],
+          "company_id": [
+            "10685307902723919"
+          ],
+          "page": 1,
+          "page_size": 100
+        },
+        "headers": {
+          "Device": "pc",
+          "Version": "5.0.0",
+          "Subsite": "iguopin",
+          "Content-Type": "application/json",
+          "Referer": "https://zggxjt.iguopin.com/"
+        }
+      },
+      "response": {
+        "code": 200,
+        "total": 24,
+        "actualRows": 24
+      },
+      "noticeFacts": "官方当前项目标题2027年度应届高校毕业生招聘，公告11/12—12/6；2027年应届及初次就业留学人员，应于2027年7月前取得学历学位；笔试+面试、考察体检、三方协议，近亲属回避。供销总社全资企业；不等于事业编，不把集团平台发布等同各岗位劳动合同均与集团本部签。",
+      "counting": "24个是旧云端供销公告的一次具体岗位展开复核，不是24条今日云端新增，也不是公告所写27人。0晋级；10个有明确硬门槛不符，14个因人文地理专业认可未闭环不晋级，不擅自断言单位已判不符。",
+      "closeFitDuties": "产业帮扶市场经理包含项目拓展、回款、电商及线下活动；业务经理明确销售渠道拓展及业务指标。区域服务为832平台供应商入驻、辅导、培训、活动、投诉和舆情，不是区域经济研究。品牌管理要求设计及视频软件技能，成熟作品优先。即使后续单位认可专业，也应标备选，不能冒充研究岗位或建议专程跨城。",
+      "rows": [
+        {
+          "jobId": "226756135279921307",
+          "title": "法务岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756135279921307",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，法学相关专业，通过法律职业资格考试者优先；\n2.具有法务工作实习经验，熟悉业务流程；\n3.掌握基本法律法规知识，具备良好的法律文书写作能力；\n4.熟练使用Office等各类常用的办公软件，熟练使用法律数据库；\n5.工作细致、责任心强，具备良好的学习能力与团队协作精神。",
+          "decision": "排除（专业不符）",
+          "reason": "明确法学相关专业，部分要求法律职业资格A证；人文地理不符合该专业门槛。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756134743050395",
+          "title": "法务岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756134743050395",
+          "city": "上海-静安区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，法学相关专业，取得法律职业资格证（A证）；\n2.遵纪守法，诚实守信，品行端正，恪守职业道德，无不良记录，认同公司企业文化；\n3.学习能力强，有良好的创新能力、沟通协调能力和较强的文字功底；\n4.工作积极主动、认真细致，责任心、承压能力和团队协作意识强；\n5.中共党员、学生干部或拥有相关岗位实习经历者优先。",
+          "decision": "排除（专业不符）",
+          "reason": "明确法学相关专业，部分要求法律职业资格A证；人文地理不符合该专业门槛。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756134139070619",
+          "title": "信息管理岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756134139070619",
+          "city": "上海-静安区",
+          "degree": "硕士",
+          "headcount": 2,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，计算机类、计算机科学与技术类、软件工程类、网络空间安全类、信息与通信工程类、电子信息类、管理科学与工程类、控制科学与工程类、自动化类、数学类等相关专业；\n2.遵纪守法，诚实守信，品行端正，恪守职业道德，无不良记录，认同公司企业文化；\n3.学习能力强，有良好的创新能力、沟通协调能力和较强的文字功底；\n4.工作积极主动、认真细致，责任心、承压能力和团队协作意识强；\n5.中共党员、学生干部或拥有相关岗位实习经历者优先。",
+          "decision": "排除（专业/技术门槛不符）",
+          "reason": "原文限定计算机、电子信息、自动化、数学等相关技术专业，未列地理；GIS一般不等同相应计算机开发/系统运维资格。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756133551868059",
+          "title": "项目管理岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756133551868059",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、法学等相关专业；\n2.品行端正，具备较好的沟通协调能力和抗压能力；\n3.具备良好的数据分析能力，熟练使用Office等各类常用的办公软件。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756132897556635",
+          "title": "后端开发岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756132897556635",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "岗位要求：\n1.硕士研究生及以上学历，计算机类、计算机科学与技术类、软件工程类、网络空间安全类、信息与通信工程类、电子信息类、控制科学与工程类、自动化类、数学类等相关专业；\n2.Java基础扎实，熟悉集合、IO、多线程、网络等基础知识；\n3.了解Spring Boot、Spring Cloud、MyBatis、MySQL、Redis、消息队列、Git、Linux等常用技术；\n4.具备良好的沟通能力和较强的责任心，关注前沿发展，热爱技术、善于思考，能独立分析和解决问题。",
+          "decision": "排除（专业/技术门槛不符）",
+          "reason": "原文限定计算机、电子信息、自动化、数学等相关技术专业，未列地理；GIS一般不等同相应计算机开发/系统运维资格。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756132243245211",
+          "title": "业务结算岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756132243245211",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类、统计学类等相关专业；\n2.掌握基础财会知识，熟练使用办公软件、Excel函数、数据透视表等数据处理工具。\n3.对数字敏感，工作严谨细致，责任心强，具备良好逻辑思维与数据核查能力。\n4.认同国企文化，严守保密纪律；具备良好学习能力、沟通协调及团队协作能力。\n5.有财务、结算相关实习经历，持有初级会计证书者优先。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756131689597083",
+          "title": "区域服务岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756131689597083",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、农学、法学、食品科学与工程类、物流类等相关专业；\n2.具备较强的应变能力、语言表达能力、沟通协调能力，有独立处理客诉问题经验者优先；\n3.责任心强，热爱乡村振兴事业，具有良好的团队合作精神和创新意识，有较强的抗压能力；\n4.具有良好的文字功底，熟练使用Office等各类常用的办公软件。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756131135948955",
+          "title": "产业帮扶市场经理岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756131135948955",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、农学、法学、食品科学与工程类、新闻传播类、物流类等相关专业；\n2.对互联网、农业产业、品牌及电子商务有一定认识及见解，熟练使用Office等各类常用的办公软件；\n3.对品牌建设与农产品、区域特色文化表达有热情与理解，有品牌视觉识别体系搭建、产品包装设计或电商视觉设计相关实习或项目经历者优先；\n4.具有良好的文字写作能力、组织协调能力、应变能力和社会活动能力，形象气质佳，亲和力强；\n5.沟通能力强，能高效理解业务需求并清晰表达设计理念，有责任心，抗压能力强。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756130531969179",
+          "title": "业务经理岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756130531969179",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、农学、法学、食品科学与工程类、物流类等相关专业；\n2.熟练使用Office等各类常用的办公软件；\n3.具有良好的沟通表达能力和文字功底；\n4.具有较强的责任心和团队意识，工作主动性强。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756129927989403",
+          "title": "法务岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756129927989403",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，法学相关专业；\n2.具有较强的逻辑思维能力，较强的分析、处理、解决法律问题的工作能力和语言文字表达能力；\n3.具有较强的责任心，细致严谨，善于学习；\n4.具有良好的沟通能力和团队合作精神，能承受一定工作压力。",
+          "decision": "排除（专业不符）",
+          "reason": "明确法学相关专业，部分要求法律职业资格A证；人文地理不符合该专业门槛。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756129307232411",
+          "title": "文字岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756129307232411",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，文学、法学类等相关专业；\n2.具有较强的文字写作能力和综合协调能力，有相关实习经历者优先；\n3.工作积极主动，具备较强的责任心。",
+          "decision": "排除（专业不符）",
+          "reason": "原文限定文学、法学类等相关专业，未列地理；文字能力不能替代专业门槛。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756128753584283",
+          "title": "投资运营岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756128753584283",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、土木类、土木工程类、物流类、建设工程管理类等相关专业；\n2.熟练使用Office等各类常用的办公软件，具备较强的数据分析能力、信息收集分析能力和报告撰写能力；\n3.具有良好的职业道德、敬业精神和团队协作能力。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756128216713371",
+          "title": "财务会计岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756128216713371",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类等相关专业；\n2.熟悉会计法、税法、企业会计准则等财经法规，具备扎实的财会专业基础知识；\n3.熟练使用Office等各类常用的办公软件，了解常用财务软件、报表系统及司库等财务信息系统；\n4.具有良好的职业道德、敬业精神和团队协作能力。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756127663065243",
+          "title": "审计岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756127663065243",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类等相关专业；\n2.熟悉税收基础理论、宏观和财税经济逻辑，逻辑清晰、细心缜密，数据敏感度强；\n3.具有良好沟通协调和团队协作能力，熟练使用Office等各类常用的办公软件；\n4.具备较强的抗压能力和良好的心理素质；\n5.具有事务所审计实习经历、“四大”实习经历者优先。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756127109417115",
+          "title": "风控法务岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756127109417115",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 2,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，法学相关专业，取得法律职业资格证（A证）；\n2.熟悉再生资源行业业务模式与监管政策，精通民商事、风控、内控相关专业知识，具备突出的风险研判、逻辑分析及书面文稿撰写能力；\n3.恪守法律职业操守，工作审慎严谨、责任心强，执行力强，严格落实公司制度及各项决策部署；\n4.身体健康，能够胜任岗位工作要求；\n5.有律所、公检法实习经历者优先，中共党员优先。",
+          "decision": "排除（专业不符）",
+          "reason": "明确法学相关专业，部分要求法律职业资格A证；人文地理不符合该专业门槛。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756126488660123",
+          "title": "投资管理岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756126488660123",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 2,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类等相关专业；\n2.具有财务分析、投融资、法律等相关专业知识，了解上市规则及监管要求；\n3.具备良好的计划与执行能力、思考分析解决能力、沟通协调能力和文字综合能力；\n4.对项目管理、投资管理、股权投资、财务分析、投资项目可研、项目评审和后评价等相关工作规则和流程有一定了解；\n5.具有资本运营或投资管理相关实习经历者优先；了解再生资源行业，有相关实习经验者优先。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756125867903131",
+          "title": "纪检监察岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756125867903131",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，中共党员，管理学、法学、财经商贸大类等相关专业；\n2.具有良好的沟通协调能力和写作能力，熟练使用Office等各类常用的办公软件；\n3.为人正直，党性强，原则性和保密意识强；\n4.具有良好的心理素质，身体健康；\n5.具有法律职业资格证书（A证）、注册会计师证书者优先。",
+          "decision": "排除（党员硬限制）",
+          "reason": "明确要求中共党员，用户为共青团员；同时专业并未列地理。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756125263923355",
+          "title": "市场营销岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756125263923355",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类等相关专业；\n2.熟悉市场营销及大宗商品贸易领域专业知识，熟悉棉花贸易操作流程及相关法律法规；\n3.认真细致，有高度工作责任心及较强工作执行能力，具备抗压能力；\n4.具有较强的语言表达能力、逻辑思维能力、沟通协调能力和良好的团队合作精神；\n5.熟练使用Office等各类常用的办公软件，对大宗商品贸易有一定了解者优先。\n6.工作积极主动，学习能力强，健康状况良好。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756124576057499",
+          "title": "国际贸易岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756124576057499",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类等相关专业；\n2.熟悉市场营销及国际贸易领域专业知识，熟悉棉花贸易操作流程及相关法律法规，具备较强的商务英文读写能力；                   \n3.具有较强的语言表达能力、逻辑思维能力、沟通协调能力和良好的团队合作精神；                           \n4.熟练使用Office等各类常用的办公软件；\n5.性格开朗，为人正直，勤奋谦虚，学习能力强，健康状况良好。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756123904968859",
+          "title": "IT项目岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756123904968859",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，计算机类、计算机科学与技术类、软件工程类、网络空间安全类、信息与通信工程类、电子信息类、管理科学与工程类、控制科学与工程类、自动化类、数学类等相关专业；\n2.具备良好逻辑思维与分析能力，熟悉AI基础理论或网络安全相关知识；\n3.具备较强的服务意识、责任感及良好的团队合作精神。",
+          "decision": "排除（专业/技术门槛不符）",
+          "reason": "原文限定计算机、电子信息、自动化、数学等相关技术专业，未列地理；GIS一般不等同相应计算机开发/系统运维资格。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756123334543515",
+          "title": "投资分析岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756123334543515",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类等相关专业；\n2.具备较好的文字撰写、信息整理能力，细心严谨，学习能力强，责任心强。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756122730563739",
+          "title": "品牌管理岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756122730563739",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、财经商贸大类、新闻传播大类、电子信息类、计算机类、计算机科学与技术类、信息与通信工程类等相关专业；\n2.文字功底扎实，可独立撰写新闻稿、产品稿、宣传文稿等多类型稿件；\n3.能够运用PS、AI、CDR等设计软件，剪映、PR等视频编辑软件，有成熟作品者优先；\n4.具备良好的执行力、沟通协调能力，工作责任心强，富有团队协作意识；\n5.有较强的抗压能力。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756122176915611",
+          "title": "国际贸易岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756122176915611",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，管理学、经济学、农学、财经商贸大类、外国语言文学类等相关专业；\n2.英语听说读写流利，能独立开展英文商务谈判、客户对接，清晰表达业务需求与合同方案；\n3.具有较好的分析判断能力、执行能力及沟通协调能力，做事谨慎细致、责任心强；\n4.能适应因工作需要的与时差国家客户实时对接业务，有较强的抗压能力。",
+          "decision": "不晋级（专业边界待确认）",
+          "reason": "原文仅列经管等相关专业，未列地理/人文地理或不限专业；不得仅凭产业研究经历或学科门类推定符合，需用人单位明确认可。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        },
+        {
+          "jobId": "226756121505826971",
+          "title": "数智化管理岗",
+          "url": "https://www.iguopin.com/job/detail?id=226756121505826971",
+          "city": "北京-西城区",
+          "degree": "硕士",
+          "headcount": 1,
+          "deadline": "2026-12-06 23:59:59",
+          "qualification": "任职条件：\n1.硕士研究生及以上学历，计算机类、计算机科学与技术类、软件工程类、网络空间安全类、信息与通信工程类、电子信息类、控制科学与工程类、自动化类、数学类等相关专业；\n2.对数智化工作有兴趣，具备良好的学习、分析、文字表达和沟通协调能力；\n3.工作主动、认真负责，具有团队合作精神。",
+          "decision": "排除（专业/技术门槛不符）",
+          "reason": "原文限定计算机、电子信息、自动化、数学等相关技术专业，未列地理；GIS一般不等同相应计算机开发/系统运维资格。",
+          "officialStatus": 1,
+          "isApplyFlag": true
+        }
+      ]
+    },
+    "jinyuan": {
+      "cloudUrl": "https://career.nankai.edu.cn/correcruit/content/id/120881.html",
+      "sourceLevel": "高校就业网完整企业原始简章；公司官网核验单位属性/HR邮箱，不称已找到官网本轮招聘全文",
+      "identitySources": [
+        "https://www.xmjyjt.com/",
+        "https://www.xmjyjt.com/col7/list.html"
+      ],
+      "title": "2027届管理培训生",
+      "headcount": 10,
+      "city": "厦门",
+      "deadline": "2027-01-10",
+      "result": "不晋级（专业不符的高校企业原简章证据，非单位官网原文排除）",
+      "evidence": "普通HTTP200完整读：各阶段主修须经济贸易、财政金融、法学、会计审计、统计、生物工程、材料、电子信息、能源动力、计算机软硬件等相关专业；并非不限专业。师范地理本科+人文地理硕士不在列，不因顶部理学门类推定覆盖。",
+      "extra": "2026年9月至2027年8月毕业的硕士及以上，初定2027年1月中下旬线上笔试，后续面试形式未说明。官网明确市政府组建的国有企业，官方HR邮箱与简章一致。合同主体和定岗单位未明确；不保证集团本部直签。"
+    },
+    "pending": [
+      {
+        "org": "人民邮电出版社有限公司",
+        "url": "https://ryzhaopin.zhiye.com/campus/jobs",
+        "other": "https://www.ptpress.com.cn/recruit",
+        "result": "官方ZhiyeHTTPS200有配置/公开脚本但未取得具体岗位完整正文，主官网招聘页不可达。NCSS北大来源知识产品策划编辑4人不限专业只是线索；第三方同岗位专业/博士分支和日期相互矛盾，不作官方条件，不晋级。",
+        "clue": "https://www.ncss.cn/student/jobs/99FBpGzam6mJszBYJFyAVu/detail.html"
+      },
+      {
+        "org": "北京清华同衡规划设计研究院有限公司",
+        "url": "https://thupdi.zhiye.com/campus/jobs",
+        "result": "普通NodeHTTPS200仅单位名称和JS壳；网页工具也无可读正文。第三方把专业名拆岗位并混社招/实习/劳务，未完成2027具体岗位、专业、期限、实际合同核验，不晋级。"
+      }
+    ],
+    "counts": {
+      "officialConcretePositionsScreened": 24,
+      "officialConcreteHardExclusions": 10,
+      "officialRelatedMajorPendingNotPromoted": 14,
+      "universityEmployerOriginalMajorExclusions": 1,
+      "pendingEmployerPortals": 2,
+      "newCandidates": 0,
+      "changed": 0,
+      "removed": 0
+    },
+    "historyNotRecounted": [
+      "中建三局三公司专业不符",
+      "广西出版已截止",
+      "广州出版社编辑/校对2条已在基线",
+      "中国地图社9月社会招聘地理编辑2027应届与入职未确认，不作为新校招"
+    ],
+    "coverage": "重点闭环云端供销、金圆旧线索及人邮/同衡pending；交叉检索教育出版、地图、科普、区域产业、国有文旅研学。未逐单位穷尽目标地区，不称全国总量或所有岗位均无。",
+    "travel": "本分支无新已核岗位，不新增旅行建议；现有证据不支持仅为宣讲或泛管培专程跨城。",
+    "safety": {
+      "remoteWrites": false,
+      "applicationActions": false,
+      "privateMaterialRead": false
+    }
+  },
+  "publicResearch": {
+    "date": "2026-12-06",
+    "branch": "geography-public-research-science-education",
+    "jobs": [],
+    "patches": [],
+    "counts": {
+      "promoted": 0,
+      "existingJobChanges": 0,
+      "newSpecificExclusions": 2,
+      "oldPendingRechecks": 3
+    },
+    "newSpecificExclusions": [
+      {
+        "org": "中国科学院深海科学与工程研究所",
+        "title": "控制系统研发工程师（运动控制方向）",
+        "source": "https://idsse.cas.cn/rcdw/rczp/202611/t20261112_8308698.html",
+        "publishedAt": "2026-11-12",
+        "deadline": "2026-12-20",
+        "reason": "官方全文列控制科学与工程、自动化、机器人工程、机械电子、机电、电子信息、计算机等专业，并要求机器人控制、C++/Python、Linux及ROS2等能力；人文地理学与海水养殖产业链研究不能替代工程专业和技能资格。"
+      },
+      {
+        "org": "中国科学院深海科学与工程研究所",
+        "title": "机械设计工程师",
+        "source": "https://idsse.cas.cn/rcdw/rczp/202611/t20261112_8308698.html",
+        "publishedAt": "2026-11-12",
+        "deadline": "2026-12-20",
+        "reason": "官方全文要求机械设计、机电一体化、机械工程等专业背景，能独立机械装备设计并熟练使用三维设计及有限元软件；用户专业与能力不符。不以研究院的海洋/科普单位标签认定专业匹配。"
+      }
+    ],
+    "oldPendingRechecks": [
+      {
+        "org": "成都市规划设计研究院",
+        "title": "区域及产业规划技术岗（编外）",
+        "officialSource": "https://jgsybw.cdrchr.cn/soe-job/portal/special?activeTab=1&bgep11=843853185932998&bgep31=876777906317254",
+        "corroboratingSource": "https://yan.sicau.edu.cn/info/1038/20939.htm",
+        "status": "仍待核，不晋级",
+        "evidence": "今日官方公开页面直接GET返回200但只有6368字节前端JS壳，无可读公告/岗位附件。学校转载全文可读，仍列12月16日17:00截止、2027年7月31日前双证、院签劳动合同编外、拟12月24日人文地理及产业知识笔试，五城考点可选；原岗位DOCX未完成核读，不能仅学校转载晋级。未绕过附件验证码。"
+      },
+      {
+        "org": "中国科学院地理科学与资源研究所交通地理与产业地理课题组",
+        "title": "行政助理（劳务派遣）",
+        "officialSource": "https://igsnrr.cas.cn/news/zp/202612/t20261201_8318694.html",
+        "status": "仍待核，无实质变化",
+        "evidence": "今日复读官方全文：本科及以上，人文地理等背景优先，40岁及以下，中英文写作及Office要求；非事业编、与人才派遣公司签合同、不解决北京户口，招满即止。仍未说明接收2027在读及延后至毕业入职，先确认届别和当前缺额。"
+      },
+      {
+        "org": "中国科学院地理科学与资源研究所自然灾害研究课题组",
+        "title": "行政财务助理（劳务派遣）",
+        "officialSource": "https://igsnrr.cas.cn/news/zp/202612/t20261203_8319670.html",
+        "status": "仍待核，无实质变化",
+        "evidence": "今日复读官方全文：本科及以上，财会法律管理背景优先，35岁及以下，行政及科研报销、预算合同和会务；非事业编、派遣公司劳动合同、不解决北京户口，招满即止。未说明2027届接收及毕业入职时间，专业也不是人文地理优先，不晋级。"
+      }
+    ],
+    "additionalPending": [
+      {
+        "org": "中国科学院深圳先进技术研究院合成生物学研究所",
+        "title": "科普办公室专员",
+        "officialSource": "https://medimaging.siat.ac.cn/siat/isb/rczp/ygzp/2026091710015478642/index.html",
+        "status": "新人工线索，待确认2027窗口，不晋级",
+        "evidence": "9月17日官方全文：全职1人、硕士、经验不限，生物传媒科学教育传播背景优先；科普活动、文章、课程与实验包研发、项目统筹，劳动合同，深圳光明区永创路108号。没有截止日、2027届或延后入职安排，也未明确合同主体及事业编；不能将未限工作经验当成允许2027毕业。专业和录用竞争力均须另评。"
+      },
+      {
+        "org": "中国科学院沈阳应用生态研究所北方生态屏障创新组群",
+        "title": "科研助理",
+        "leadSource": "https://www.gaoxiaojob.com/job/detail/2313830.html",
+        "announcementLead": "https://www.gaoxiaojob.com/announcement/detail/426274.html",
+        "status": "仅第三方，待核原始公告及2027窗口，不晋级",
+        "evidence": "第三方职位页写硕士及以上、含人文地理学、截止2027年2月26日，并要求毕业双证论文等材料；不能把第三方截止日期或自动FAQ的应届生可报当成2027毕业生资格。原始公告未追闭环，第三方整篇公告403。"
+      },
+      {
+        "org": "广州市地质调查院（广州市海洋发展促进中心）",
+        "title": "2027路演所列海洋经济岗等",
+        "leadSource": "https://jy.scu.edu.cn/index/index/employdetail.html?data=MDAwMDAwMDAwMJG6n3_Ed6imi4qQtLh5iZiKutSuyGHRp7ugzc-GnZ2skMx9ZMN4gtKLipCwxKF0lZC5sq-0gqJv",
+        "status": "历史路演/岗位需求线索，不计岗位",
+        "evidence": "学校就业网为11月11日专场路演，说明录用还须正式事业单位统一招聘；海洋经济等具体专业、人数、正式报名窗口没有原公告岗位表闭环。不能仅凭2027路演、地理学大类或海洋产业研究经历写入在招岗位。"
+      },
+      {
+        "org": "武汉大学陈奕云团队",
+        "title": "科研助理",
+        "leadSource": "https://jszy.whu.edu.cn/chenyy/zh_CN/index.htm",
+        "status": "导师主页线索，未完成岗位核验",
+        "evidence": "搜索索引称另招聘科研助理1人，但2027文字属于硕博招生；未获得科研助理学历、专业、合同、期限及2027入职安排的具体公告。不能把招生专业清单套到助理招聘。"
+      }
+    ],
+    "notes": [
+      "宁波自然资源规划大数据中心博士技术研发岗属于昨日已排除，不重计。",
+      "深圳同页两条在校生岗位明确为科普运营事务/科普数字媒体实习；仅作实践线索，本次未计正式就业岗位，也未把它们冒充新增事业编。",
+      "既有广州地理所2027科研助理及规划助理已在基线，不重复新增。",
+      "未操作GitHub、报名、私人文件或上传任何材料；未对未发表论文、研究数据或地图成果作公开处理。"
+    ]
+  },
+  "validation": {
+    "date": "2026-12-06",
+    "schema": true,
+    "enums": true,
+    "idsUnique": true,
+    "identitiesUnique": true,
+    "expired": 0,
+    "oldObjectsPreserved": 138,
+    "newObjects34Fields": true,
+    "preservedExistingExtensions": [
+      "verificationStatus",
+      "sourceLevel"
+    ],
+    "privacy": "新增岗位及公开报告不含个人报名状态、身份联系方式或未公开研究资料。"
+  }
+}

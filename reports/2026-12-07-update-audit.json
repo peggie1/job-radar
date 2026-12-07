@@ -1,0 +1,1332 @@
+{
+  "date": "2026-12-07",
+  "checkedAtBeijing": "2026-12-07 22:00:04",
+  "repository": "peggie1/job-radar",
+  "baseline": {
+    "sha": "63cad6cbb3d2173ad311a43c39742e5947d342bb",
+    "total": 143,
+    "updatedAt": "北京时间 2026-12-06"
+  },
+  "result": {
+    "added": [
+      {
+        "id": "ptpress-151278038-campus-2027",
+        "org": "人民邮电出版社有限公司",
+        "title": "科教类知识产品策划编辑（27届研究生）",
+        "url": "https://ryzhaopin.zhiye.com/campus/detail?jobAdId=151278038",
+        "match": "可尝试"
+      },
+      {
+        "id": "ptpress-151278037-campus-2027",
+        "org": "人民邮电出版社有限公司",
+        "title": "大众类知识产品策划编辑（27届研究生）",
+        "url": "https://ryzhaopin.zhiye.com/campus/detail?jobAdId=151278037",
+        "match": "可尝试"
+      },
+      {
+        "id": "ptpress-151278040-campus-2027",
+        "org": "人民邮电出版社有限公司",
+        "title": "知识产品运营（27届研究生）",
+        "url": "https://ryzhaopin.zhiye.com/campus/detail?jobAdId=151278040",
+        "match": "备选"
+      }
+    ],
+    "changed": [],
+    "removed": [
+      {
+        "id": "tianjin-first-2027-geography-20",
+        "org": "天津市滨海新区塘沽第一中学",
+        "title": "中学地理教师1（2027统招，序号20）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-21",
+        "org": "天津市滨海新区塘沽第一中学",
+        "title": "中学地理教师2（2027统招，序号21）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-50",
+        "org": "天津市滨海新区塘沽第二中学",
+        "title": "中学地理教师（2027统招，序号50）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-56",
+        "org": "天津市滨海新区塘沽第三中学",
+        "title": "中学地理教师（2027统招，序号56）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-64",
+        "org": "天津市滨海新区塘沽渤海石油第一中学",
+        "title": "中学地理教师（2027统招，序号64）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-74",
+        "org": "天津市滨海新区远洋城中学",
+        "title": "中学地理教师（2027统招，序号74）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-77",
+        "org": "天津市滨海新区汉沽第一中学",
+        "title": "中学地理教师（2027统招，序号77）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-93",
+        "org": "天津市滨海新区大港第八中学",
+        "title": "中学地理教师（2027统招，序号93）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-109",
+        "org": "天津市滨海新区大港油田第一中学",
+        "title": "中学地理教师（2027统招，序号109）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-113",
+        "org": "天津市滨海新区大港油田第二中学",
+        "title": "中学地理教师（2027统招，序号113）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-128",
+        "org": "天津市滨海新区云山道学校",
+        "title": "中学地理教师（2027统招，序号128）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-135",
+        "org": "天津市滨海新区塘沽洞庭学校",
+        "title": "中学地理教师（2027统招，序号135）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-142",
+        "org": "天津市滨海新区塘沽第五中学",
+        "title": "中学地理教师（2027统招，序号142）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-149",
+        "org": "天津市滨海新区大港第六中学",
+        "title": "中学地理教师（2027统招，序号149）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-231",
+        "org": "天津市第二十中学",
+        "title": "中学地理教师（2027统招，序号231）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-235",
+        "org": "天津市第二南开学校",
+        "title": "九年一贯制中小学、高中，地理教师（2027统招，序号235）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-247",
+        "org": "天津市第十一中学",
+        "title": "中学地理教师（2027统招，序号247）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-279",
+        "org": "天津市第二十一中学",
+        "title": "中学地理教师（2027统招，序号279）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-288",
+        "org": "天津市第五十五中学",
+        "title": "中学地理教师（2027统招，序号288）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-314",
+        "org": "天津市汉阳道中学",
+        "title": "中学地理教师（2027统招，序号314）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-398",
+        "org": "天津市河东区教育局所属事业单位",
+        "title": "中学地理教师1（2027统招，序号398）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-399",
+        "org": "天津市河东区教育局所属事业单位",
+        "title": "中学地理教师2（2027统招，序号399）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-508",
+        "org": "天津市河西区教育系统所属学校",
+        "title": "中学地理教师1（2027统招，序号508）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-509",
+        "org": "天津市河西区教育系统所属学校",
+        "title": "中学地理教师2（2027统招，序号509）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-536",
+        "org": "天津市河西区教育系统所属学校",
+        "title": "九年一贯制或十二年制学校地理教师1（2027统招，序号536）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-537",
+        "org": "天津市河西区教育系统所属学校",
+        "title": "九年一贯制或十二年制学校地理教师2（2027统招，序号537）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-639",
+        "org": "天津市南开区教育局所属中学",
+        "title": "中学地理教师1（2027统招，序号639）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-640",
+        "org": "天津市南开区教育局所属中学",
+        "title": "中学地理教师2（2027统招，序号640）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-650",
+        "org": "天津市南开区职业中等专业学校",
+        "title": "中学地理教师（2027统招，序号650）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-714",
+        "org": "天津市河北区教育局所属中学",
+        "title": "中学地理教师1（2027统招，序号714）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-715",
+        "org": "天津市河北区教育局所属中学",
+        "title": "中学地理教师2（2027统招，序号715）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-783",
+        "org": "天津市红桥区教育局所属中学",
+        "title": "中学地理教师1（2027统招，序号783）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      },
+      {
+        "id": "tianjin-first-2027-geography-864",
+        "org": "天津市实验中学",
+        "title": "中学地理教师（2027统招，序号864）",
+        "deadline": "2026-12-07",
+        "reason": "天津2027第一批报名于2026-12-07 16:00结束；当前已过截止，不再属于可新报名岗位。"
+      }
+    ],
+    "total": 113,
+    "newCampusJobs": 3,
+    "newUnifiedExamJobs": 0
+  },
+  "cloud": {
+    "updatedAt": "北京时间 2026-12-07 14:40",
+    "successfulSources": 10,
+    "totalSources": 96,
+    "connectedSources": 70,
+    "partialOrManualSources": 60,
+    "newOrSeen": 73,
+    "total": 243,
+    "newIds": 2,
+    "previousTotal": 248,
+    "promotedAnnouncements": 0,
+    "promotedJobs": 0,
+    "excludedAnnouncements": 2,
+    "excludedPositionRows": 51,
+    "rawHeadcountSum": 61,
+    "doctoralDegreeRows": 30,
+    "reason": "2条新增线索同院双牌，两个原公告和XLSX所有岗位行已核：均医学相关专业不符；30行另要求博士，政治面貌全部不限。51为岗位表行数而非51个可报岗。",
+    "newLeadIds": [
+      "lead-ba41d6bcb618b936",
+      "lead-279047ff3b27717f"
+    ],
+    "note": "云端243条线索与人工已核验113条分层并存；本轮3个人工新增不是云端晋级，73 newOrSeen不是今日新岗位数量。未改leads.json或collector-status.json。"
+  },
+  "cutoffVerification": {
+    "source": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html",
+    "currentOfficialHttp": 200,
+    "pdf": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/attached/file/20261125/20261125145755763de4d3216449b08d1c14bc9fc06d97.pdf",
+    "read": "现行官方报名公告PDF11页文字核读，报名截止12/7 16:00、初审12/8 16:00、缴费12/9 16:00；补充检索未发现33条统招统一延期，不将没有搜索到当所有下级单位绝无补充。",
+    "important": "仅从开放岗位池移除，不取消已提交的报名；初审、缴费和后续考试仍按原公告进行。华苑独立批次延至12/8，不是统招33条普遍延期。"
+  },
+  "coverage": {
+    "layers": [
+      "优先城市教师/公务员事业/央国企交叉检索",
+      "补充城市及全国其他友好地区",
+      "教育出版、科普、土地资产、区域产业、交通海洋及公办高校科研管理"
+    ],
+    "teacher": {
+      "priorityQueries": [
+        "天津",
+        "苏州",
+        "无锡",
+        "常州",
+        "杭州",
+        "湖州",
+        "嘉兴"
+      ],
+      "supplementary": [
+        "宁波"
+      ],
+      "notes": "有界检索，实际完成本轮官方正文+附件闭环为天津一中华苑独立批次；天津总批次截止及主管列表已复核；宁波新公告附件未闭环。并非全部目标城市教育局已穷尽。未用民办、博士岗位或历史公告凑数。"
+    },
+    "enterprise": "本分支重点突破人邮/同衡官方JS具体岗位，并交叉检索教育出版地图、科普、区域产业、研学研发；其他搜索未闭环不作为岗位新增。未穷尽全国。",
+    "public": "优先核验新增2条北京人社云线索，完整官方正文与两附件所有表行；未再次深挖昨日旧pending，不声称其今日复核。",
+    "crossChecks": [
+      {
+        "url": "https://www.ncss.cn/student/jobs/S8TdZtx7swuwoZ46EbAfvV/detail.html",
+        "finding": "国家大学生就业服务平台的人邮知识产品旧记录为2026届且已下线，不将不限专业/4人/北京及历史薪资福利套用于当前2027具体岗位。"
+      },
+      {
+        "url": "https://lsdjyw.lnnu.edu.cn/job/search",
+        "finding": "高校就业网作为发现渠道；私校地理教师、博士和宣讲等不能仅凭标题算可报岗位。"
+      },
+      {
+        "url": "https://rsc.nankai.edu.cn/2026/1112/c13662a606582/page.htm",
+        "finding": "高校人事2027总公告其他专技批次12/7中午已截止，仅作时效线索，未读具体岗位附件不计算本轮具体排除。"
+      }
+    ],
+    "limitation": "有界检索，未穷尽全部目标城市所有单位；没有具体原文或附件资格闭环的不入已核验池。"
+  },
+  "exclusions": {
+    "screenedIneligiblePositionRows": 62,
+    "breakdown": {
+      "cloudMedicalRows": 51,
+      "huayuanTeacherRows": 10,
+      "ptpressSportsEditor": 1
+    },
+    "definition": "本轮新完成资格闭环的排除岗位行数，含此前已存在的独立公告；不是62条今日新发布。另33条已知截止下架单独计，不混入资格排除。"
+  },
+  "newCampusJobs": [
+    {
+      "id": "ptpress-151278038-campus-2027",
+      "title": "科教类知识产品策划编辑（27届研究生）",
+      "org": "人民邮电出版社有限公司"
+    },
+    {
+      "id": "ptpress-151278037-campus-2027",
+      "title": "大众类知识产品策划编辑（27届研究生）",
+      "org": "人民邮电出版社有限公司"
+    },
+    {
+      "id": "ptpress-151278040-campus-2027",
+      "title": "知识产品运营（27届研究生）",
+      "org": "人民邮电出版社有限公司"
+    }
+  ],
+  "onsite": {
+    "newJobs": "3个新增岗位均未明确面试形式，没有现阶段赴线下的依据；不为网申或招聘宣传到场。",
+    "retainedExample": "丽水原公告仍要求12/26笔试、2027/1/8本人复审和1/9试讲，至少两次丽水往返；本轮未改其原有提醒。"
+  },
+  "travel": {
+    "editors": "两项编辑专业边界、城市及待遇待确认，师范与研究训练有内容表达基础但非出版经验，标拿到正式面试再去。",
+    "operations": "含销售渠道开拓、用户与销售运营，列备选且不建议专程去；销售指标与出差强度待确认。",
+    "newWorthSpecialTrip": 0,
+    "principle": "专业匹配与录用竞争力分开；不虚构面试邀请，不以总部地址认定岗位工作城市。"
+  },
+  "deadlinesNext7Days": [],
+  "teacher": {
+    "date": "2026-12-07",
+    "candidateCount": 0,
+    "candidates": [],
+    "patches": [],
+    "baselineCount": 143,
+    "newSpecificJobExclusionCount": 10,
+    "exclusionCountingNote": "本轮实质新闭环排除为天津一中华苑独立批次10个具体岗位；不把天津33个截止下架当新发现排除，不把嘉兴既有组重复作新增。是否历史已有排除请根审计去重。",
+    "closedRechecks": [
+      {
+        "scope": "天津2027第一批集中公开招聘33条地理岗",
+        "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261125_7663417.html",
+        "listing": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/",
+        "result": "基线均12月7日16点截止；主管部门原文、当前事业招聘列表HTTP200复核，未检出统一延期。12月8日是初审、12月9日是缴费，不是可新报名时间。33条可按精确时点下架；不据搜不到断言不存在任何下级补充。"
+      }
+    ],
+    "newVerifiedExclusions": [
+      {
+        "title": "天津市第一中学（华苑校区）独立2027招聘10个岗位",
+        "url": "https://jy.tj.gov.cn/ZWGK_52172/ZPXX/GKZPFA6214/202611/t20261124_7661997.html",
+        "supplement": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202611/t20261127_7664717.html",
+        "attachment": "https://jy.tj.gov.cn/ZWGK_52172/ZPXX/GKZPFA6214/202611/W020261127332957388204.xlsx",
+        "sourceRange": "计划表!A1:O15；合并单元格已检查",
+        "roles": [
+          "中学语文教师1",
+          "中学语文教师2",
+          "中学数学教师1",
+          "中学数学教师2",
+          "中学英语教师1",
+          "中学英语教师2",
+          "中学音乐教师",
+          "中学体育教师1",
+          "中学体育教师2",
+          "中学美术教师"
+        ],
+        "headcount": 10,
+        "reason": "10岗无地理；其他条件每岗均硬性要求中共党员（含预备党员）、本科和研究生阶段均符合相应专业；本画像专业和团员条件均不符。不能因12月8日延期误当本画像可报。",
+        "deadline": "2026-12-08 16:00",
+        "assessment": "12月13日笔试，学科80%+综合20%；两阶段面试。仅作排除核验，不入库。"
+      }
+    ],
+    "duplicates": [
+      {
+        "title": "清华附中嘉兴学校高中部12人招聘",
+        "lead": "https://www.fenbi.com/page/fenxiaozhaokaodetail/1/3818/470888617636864",
+        "result": "转载正文岗位12高中地理教师1，明示由市局统一招聘自主择岗，报名进2027嘉兴市直属第一批系统；不是学校单独新增志愿。与已入嘉兴地理1组及学校计划重复，不重复新增。仅第三方转载补核，不冒充新官方闭环。"
+      }
+    ],
+    "pending": [
+      {
+        "title": "宁波前湾新区2027事业编教师第一批69人",
+        "url": "http://www.qianwan.gov.cn/col/col1229023676/art/2026/art_5a2fe1fd63b748d9b363ff88b0590eda.html",
+        "read": "官网HTTP200正文完整读取",
+        "officialAttachment": "http://www.qianwan.gov.cn/cms_files/filemanager/1571071/attach/202612/3278ec4a25a14eb3b1afa47a4b7581a8.xls",
+        "status": "原岗位表下载12秒超时；未核具体社政岗位专业、人数和教师资格种类，不写入已核验jobs。",
+        "known": "2027含2025/26；可本科或研究生专业报考。12/9 9:00—12/15 16:00网申、12/20 8:30—17:00社政学科本人现场审核、12/21—22缴费、12/27上午暂定笔试。笔试40%+试讲60%；须在分配学校3年、前湾新区8年（含试用期1年）；网上通过不等于报名成功，须现场审核再缴费。官方原文未在通用条件设硬党员限制。",
+        "next": "后续读取原xls全部岗位及合并备注，明确社会/地理是否接受人文地理与高中地理教资后再晋级；不得把总69人当可报人数。"
+      }
+    ],
+    "searchCoverage": {
+      "priorityQueries": [
+        "天津",
+        "苏州",
+        "无锡",
+        "常州",
+        "杭州",
+        "湖州",
+        "嘉兴"
+      ],
+      "supplementary": [
+        "宁波"
+      ],
+      "notes": "有界检索，实际完成本轮官方正文+附件闭环为天津一中华苑独立批次；天津总批次截止及主管列表已复核；宁波新公告附件未闭环。并非全部目标城市教育局已穷尽。未用民办、博士岗位或历史公告凑数。"
+    },
+    "privacy": "本审计与候选未写入用户实际已报单位、考试行程、私人材料或未公开研究。"
+  },
+  "enterprise": {
+    "api": {
+      "source": "官方招聘网站当前前端已公开的匿名JobAd接口，非第三方转载",
+      "endpoint": "https://ryzhaopin.zhiye.com/api/Jobad/GetJobAdPageList",
+      "request": {
+        "method": "POST只读查询",
+        "body": {
+          "PageIndex": 0,
+          "PageSize": 200,
+          "CategoryId": 2
+        }
+      },
+      "detailIds": [
+        151278038,
+        151278037,
+        151278040
+      ],
+      "publicFrontend": "https://acdn.bstatics.com/ux/ux-recruitment-portal-2022/release/dist/1993-40abacdf4f41dafb768d.chk.js",
+      "result": "Code200，Count6，完整6记录；CategoryId未保证服务端过滤，按返回每条类别和明确27届名称自行区分4校招/2实习；不把6条都算校招。"
+    },
+    "officialJobRows": [
+      {
+        "id": 151278038,
+        "title": "科教类知识产品策划编辑（27届研究生）",
+        "category": "2",
+        "lastChanged": "2026-11-25T09:18:55",
+        "rawEndTime": "0001-01-01T00:00:00",
+        "workLocations": [],
+        "completeDutyAndRequirementRead": true
+      },
+      {
+        "id": 151278037,
+        "title": "大众类知识产品策划编辑（27届研究生）",
+        "category": "2",
+        "lastChanged": "2026-11-25T09:18:55",
+        "rawEndTime": "0001-01-01T00:00:00",
+        "workLocations": [],
+        "completeDutyAndRequirementRead": true
+      },
+      {
+        "id": 151278036,
+        "title": "大众类知识产品策划编辑（27届研究生）（运动人体科学等体育学专业方向）",
+        "category": "2",
+        "lastChanged": "2026-11-25T09:18:55",
+        "rawEndTime": "0001-01-01T00:00:00",
+        "workLocations": [],
+        "completeDutyAndRequirementRead": true
+      },
+      {
+        "id": 151278040,
+        "title": "知识产品运营（27届研究生）",
+        "category": "2",
+        "lastChanged": "2026-11-25T09:19:19",
+        "rawEndTime": "0001-01-01T00:00:00",
+        "workLocations": [],
+        "completeDutyAndRequirementRead": true
+      },
+      {
+        "id": 150283628,
+        "title": "知识产品策划编辑-实习生",
+        "category": "3",
+        "lastChanged": "2020-03-05T17:46:13",
+        "rawEndTime": "0001-01-01T00:00:00",
+        "workLocations": [],
+        "completeDutyAndRequirementRead": true
+      },
+      {
+        "id": 150283634,
+        "title": "知识产品运营-实习生",
+        "category": "3",
+        "lastChanged": "2020-03-05T17:57:39",
+        "rawEndTime": "0001-01-01T00:00:00",
+        "workLocations": [],
+        "completeDutyAndRequirementRead": true
+      }
+    ],
+    "identitySources": [
+      "https://www.ptpress.com.cn/about/summary/",
+      "https://www.ciitp.com.cn/p/z/1503474552885.html"
+    ],
+    "identityEvidence": "出版社官方简介确认工信部主管、隶属工信出版传媒集团；集团官方简介确认中央文化企业和邮电社为全资子企业。具体岗位劳动合同主体未写，不声称事业编或保证本部直签。",
+    "exclusions": [
+      {
+        "url": "https://ryzhaopin.zhiye.com/campus/detail?jobAdId=151278036",
+        "title": "大众类知识产品策划编辑（运动人体科学等体育学专业方向）",
+        "reason": "官方任职专业明确体育学相关，人文地理不符，未因普通大众编辑理学相关兜底错误套给体育分支。",
+        "count": 1
+      }
+    ],
+    "internshipsNotCounted": [
+      {
+        "title": "人邮知识产品策划编辑/运营实习生",
+        "count": 2,
+        "reason": "官方CategoryId3，岗位标题实习生；原理学具体仅数学统计等，不把在校生实习冒充2027正式校招。"
+      }
+    ],
+    "thupdi": {
+      "identitySource": "https://www.thupdi.com/about/?tag=intro",
+      "identityEvidence": "本日官网简介全文HTTPS200，明确清华大学下属全资国企、2012有限责任公司；不是事业单位，招聘合同主体未说明。",
+      "counting": "119为社招、实习、校招混合池，不是119个新增校招；本轮筛出19个标题明确2027校招的具体记录。",
+      "closestPending": [
+        {
+          "id": 311184723,
+          "name": "城市更新与治理分院（2027）(J10960)",
+          "url": "https://thupdi.zhiye.com/campus/detail?jobAdId=311184723",
+          "verified": "官方具体记录专业明列人文地理学，硕士7人/博士1人（不能将整岗说成博士），建议实习1-3个月。",
+          "reason": "当前该记录Duty只有专业及人数，Require只有建议实习期，没有详细具体工作职责、工作地点、技能门槛/合同及期限；官网计划图未完成阅读，不将2026同部门实习JD套给2027岗位，交主代理决定补核后晋级。"
+        },
+        {
+          "id": 311184734,
+          "name": "战略拓展中心（2027校招）(J10963)",
+          "reason": "明确经济地理而未列人文地理，专业边界和职责/城市待确认，暂不晋级。"
+        },
+        {
+          "id": 311184690,
+          "name": "总体发展研究和规划分院（2027校招）(J10954)",
+          "reason": "明确经济地理而未列人文地理，专业边界和职责/城市待确认，暂不晋级。"
+        }
+      ]
+    },
+    "counts": {
+      "newCandidates": 3,
+      "newCampusCandidates": 3,
+      "patches": 0,
+      "removed": 0,
+      "newCloudPromotions": 0,
+      "newOfficialConcreteExclusions": 1,
+      "notCampusInternshipRecords": 2,
+      "pendingThupdiClosest": 3
+    }
+  },
+  "publicResearch": {
+    "date": "2026-12-07",
+    "branch": "geography-public",
+    "jobs": [],
+    "patches": [],
+    "counts": {
+      "cloudAnnouncementsReviewed": 2,
+      "cloudAnnouncementsPromoted": 0,
+      "cloudAnnouncementsExcluded": 2,
+      "excludedPositionRows": 51,
+      "rawHeadcountSum": 61,
+      "doctoralDegreeRows": 30
+    },
+    "announcements": [
+      {
+        "org": "北京市结核病胸部肿瘤研究所",
+        "announcementUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+        "attachmentUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+        "sheet": "hzgwxxb",
+        "status": 200,
+        "attachmentBytes": 13014,
+        "jobRows": 11,
+        "rawHeadcountSum": 15,
+        "doctoralDegreeRows": 7,
+        "politicsValues": [
+          "不限"
+        ],
+        "rows": [
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 3,
+            "title": "公共卫生高层次人才",
+            "major": "公共卫生与预防医学（0779、1004）、公共卫生（1053）、临床医学（1002、1051）、基础医学（0778、1001）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 4,
+            "title": "核医学科学科骨干",
+            "major": "影像医学与核医学（核医学方向）（100207）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 5,
+            "title": "急诊医学科骨干",
+            "major": "临床医学（1002、1051）、内科学（100201，105101）、急诊医学（100218、100218）、重症医学（105108）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 6,
+            "title": "心血管内科骨干",
+            "major": "临床医学（1002、1051）、内科学（100201、105101）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 7,
+            "title": "病理科高层次人才/学科骨干",
+            "major": "病理学与病理生理学（077804、100104）、临床病理学（1002Z1，1002Z4，1002Z5）、临床病理（105119）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 8,
+            "title": "呼吸内镜中心医师",
+            "major": "内科学（100201、105101）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 9,
+            "title": "麻醉与围术期医学科医师",
+            "major": "麻醉学（100217、105118）、重症医学（105108）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 10,
+            "title": "放疗科医师",
+            "major": "放射肿瘤学（105122）、肿瘤学（100214、105121）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 11,
+            "title": "肿瘤中心医师",
+            "major": "肿瘤学（100214、105121）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 12,
+            "title": "临床药师",
+            "major": "药学（078000）、临床药学（1007Z2）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207504997377148.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 13,
+            "title": "呼吸/感染内科医师",
+            "major": "临床医学（1002、1051）、内科学（100201、105101）、基础医学（0778、1001）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          }
+        ]
+      },
+      {
+        "org": "北京胸科医院",
+        "announcementUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+        "attachmentUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+        "sheet": "hzgwxxb",
+        "status": 200,
+        "attachmentBytes": 16693,
+        "jobRows": 40,
+        "rawHeadcountSum": 46,
+        "doctoralDegreeRows": 23,
+        "politicsValues": [
+          "不限"
+        ],
+        "rows": [
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 3,
+            "title": "检验科高层次人才",
+            "major": "临床医学（1002、1051）、临床检验诊断学（100208，105120）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 4,
+            "title": "呼吸科高层次人才",
+            "major": "临床医学（1002、1051）、内科学（100201、105101）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 5,
+            "title": "普外科高层次人才",
+            "major": "外科学（100210、105111）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 6,
+            "title": "神经内科高层次人才",
+            "major": "神经病学（105104、100204）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 7,
+            "title": "心内科高层次人才",
+            "major": "内科学（心内科方向）（100201，105101）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 8,
+            "title": "重症医学科高层次人才",
+            "major": "临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 9,
+            "title": "护理高层次人才",
+            "major": "本科：护理学类（1011）、临床医学类（1002）；\n研究生：护理学类（1011、1054）、临床医学（1002、1051）",
+            "degree": "本科及以上",
+            "academicDegree": "学士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 10,
+            "title": "肾内科学科骨干",
+            "major": "内科学（100201、105101）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 11,
+            "title": "血管外科学科骨干",
+            "major": "外科学-血管外科相关方向（100210、105111）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 12,
+            "title": "乳甲外科高层次人才/学科骨干",
+            "major": "临床医学（1002、1051）、外科学（100210，105111）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 13,
+            "title": "骨科学科骨干",
+            "major": "骨科学（105113）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 14,
+            "title": "消化内科骨干",
+            "major": "内科学（100201、105101）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 15,
+            "title": "内分泌科骨干",
+            "major": "内科学（100201、105101）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 16,
+            "title": "普外科高层次人才/学科骨干",
+            "major": "外科学-肝胆胰、胃肠、肛肠外科相关方向（100210、105111）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 17,
+            "title": "普外科学科骨干",
+            "major": "外科学（100210、105111）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 18,
+            "title": "胸外科骨干",
+            "major": "临床医学、外科学（胸外科方向）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 19,
+            "title": "中医科学科骨干",
+            "major": "中医学（100500）、针灸（105900）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 20,
+            "title": "医学影像科学科骨干",
+            "major": "放射影像学（105123），影像医学与核医学（100207）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 21,
+            "title": "神经内科学科骨干",
+            "major": "神经病学（105104、100204）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 22,
+            "title": "介入医学科学科骨干",
+            "major": "临床医学（1002、1051）、放射影像学（105123）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 23,
+            "title": "疼痛科高层次人才/学科骨干",
+            "major": "临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 24,
+            "title": "皮肤美容科高层次人才/学科骨干",
+            "major": "外科学-皮肤美容科相关方向（100210、105111）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 25,
+            "title": "泌尿外科高层次人才/学科骨干",
+            "major": "外科学-泌尿外科相关方向（100210、105111）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 26,
+            "title": "超声科学科骨干",
+            "major": "超声医学（105124）、影像医学与核医学（100207）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 27,
+            "title": "胸外科医师",
+            "major": "外科学（100210、105111）、肿瘤学（100214、105121）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 28,
+            "title": "普外科医师",
+            "major": "外科学（100210、105111）、临床医学（1002、1051）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 29,
+            "title": "乳腺甲状腺外科医师",
+            "major": "临床医学（1002、1051）、肿瘤学（100214、105121）、外科学（100210、105111）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 30,
+            "title": "呼吸科医师",
+            "major": "内科学（100201、105101）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 31,
+            "title": "重症医学科医师",
+            "major": "临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 32,
+            "title": "呼吸治疗师",
+            "major": "临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 33,
+            "title": "消化内科医师",
+            "major": "内科学（100201、105101）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 34,
+            "title": "介入医学科医师",
+            "major": "临床医学（1002、1051）、放射影像学（105123）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 35,
+            "title": "超声科医师",
+            "major": "超声医学（105124）、影像医学与核医学（100207）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 36,
+            "title": "影像诊断医师",
+            "major": "影像医学与核医学（100207）、放射影像学（105123）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 37,
+            "title": "检验技师/医师",
+            "major": "临床医学（1002、1051）、临床检验诊断学（100208，105120）、基础医学（0778、1001）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 38,
+            "title": "神经内科医师",
+            "major": "神经病学（105104、100204）、临床医学（1002、1051）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 39,
+            "title": "肾内科医师",
+            "major": "内科学（100201、105101）、临床医学（1002、1051）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 40,
+            "title": "血管外科医师",
+            "major": "外科学（100210、105111）、临床医学（1002、1051）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 41,
+            "title": "内分泌科医师",
+            "major": "内科学（100201、105101）、临床医学（1002、1051）",
+            "degree": "硕士研究生及以上",
+            "academicDegree": "硕士及以上",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。"
+          },
+          {
+            "source": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html",
+            "attachment": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/P020261207498325680104.xlsx",
+            "sheet": "hzgwxxb",
+            "excelRow": 42,
+            "title": "骨科医师",
+            "major": "临床医学（1002、1051），骨科学（105113）",
+            "degree": "仅限博士研究生",
+            "academicDegree": "博士",
+            "politics": "不限",
+            "result": "不晋级",
+            "reason": "所列医学、临床、护理或药学专业与人文地理学不符。另学位栏明确博士，用户硕士不符。"
+          }
+        ]
+      }
+    ],
+    "crossAnnouncementExactTitleOverlap": [],
+    "deduplicationNote": "官方正文明确北京胸科医院与北京市结核病胸部肿瘤研究所为同院双牌，不能称2家独立医院。两附件序号各自重起，非全国唯一岗位代码；逐行职位名未发现跨表完全同名，但只报告51岗位行与61原表人数，不宣称51独立可报岗或承诺名额完全无重复。",
+    "commonOfficialConditions": {
+      "sourceUrls": [
+        "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973423.html",
+        "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261207_4973399.html"
+      ],
+      "typeCorrection": "市属医院/研究所事业单位公开招聘，不是公务员。",
+      "graduateYear": "一般专技明确2026、2027毕业，不含定向委培；应按时毕业、无补考记录，非北京生源还需符合引进毕业生政策。",
+      "politics": "附件51行政治面貌均不限，不以党员排除。",
+      "applyDeadline": "2026-12-21",
+      "applyEntry": "https://www.bjxkyy.cn/Hospitals/Jobs/List",
+      "nature": "按北京市事业单位规定聘用待遇，具体合同身份按录用文件，不从研究所名称猜公务员编制。"
+    },
+    "oldPending": {
+      "status": "本分支未重读旧成都及地理所待核，继续沿用既有待核，不声称今日复核或据此晋级。"
+    },
+    "notes": [
+      "官方正文及两附件完整读取，附件每表仅hzgwxxb一工作表，所有岗位行已核。",
+      "未自动修改leads.json；仅提供逐行审计供根汇总。",
+      "未操作GitHub、报名或私人材料。"
+    ]
+  },
+  "validation": {
+    "schema": true,
+    "enums": true,
+    "uniqueIds": true,
+    "uniqueIdentities": true,
+    "remainingExpiredAtCheck": 0,
+    "preservedUnchangedOldJobs": 110,
+    "newObjects34Fields": true,
+    "preservedExistingExtensions": [
+      "verificationStatus",
+      "sourceLevel"
+    ],
+    "privacy": "不含个人已报岗位、行程、证件联系方式或未公开研究文件；无报名、联系单位或私材上传。"
+  }
+}

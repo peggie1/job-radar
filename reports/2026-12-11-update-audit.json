@@ -1,0 +1,807 @@
+{
+  "date": "2026-12-11",
+  "repository": "peggie1/job-radar",
+  "baseline": {
+    "count": 117,
+    "jobsBlobSha": "f8e0e663d130b0f9878620379536f5fbf71db5c5"
+  },
+  "result": {
+    "added": 12,
+    "changed": 0,
+    "removed": 0,
+    "total": 129,
+    "newCampusRecruitment": 3,
+    "newUnifiedExamPositions": 9,
+    "newHeadcount": 23,
+    "nearSevenDayDeadline": 48,
+    "all117PriorObjectsPreserved": true
+  },
+  "cloud": {
+    "snapshotUpdatedAt": "北京时间 2026-12-10 21:23",
+    "totalLeads": 235,
+    "successfulSources": 10,
+    "configuredSources": 96,
+    "connectedSources": 70,
+    "partialOrManualSources": 60,
+    "newOrSeen": 77,
+    "newLeadIds": 0,
+    "removedLeadIds": 12,
+    "promotedNewCloudLeads": 0,
+    "excludedNewCloudLeads": 0,
+    "note": "新增ID0，不把newOrSeen77称新增或已核验；12个线索消失不等于下架jobs，235为线索池非全国可报岗位总量。未改云端层；本次12个新增岗位来自人工追原文与既有待核晋级。",
+    "removedLeadIdsList": [
+      "nanjing-renmin-geography-intent-2027",
+      "lead-da30de34f417f450",
+      "lead-cbabe609c1b18809",
+      "lead-87dcbd0aa16f7c6a",
+      "lead-5c31fabb2339abc9",
+      "lead-0c9aff601a2f1850",
+      "jinhua1-geography-resume-campus-2027",
+      "hzzdfz-geography-resume-2026-autumn",
+      "hangzhou9-geography-resume-2026-autumn",
+      "changzhou1-geography-campus-2027",
+      "lead-baae8d2902f3dccb",
+      "lead-9a0be72cb267c74b"
+    ]
+  },
+  "added": [
+    {
+      "id": "jiaxing-nanhu-2027-social-2610",
+      "title": "初中社会（2610，高中地理教资认可待确认）",
+      "org": "清华附中嘉兴实验学校",
+      "headcount": "2人（岗位编码2610）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2612",
+      "title": "初中社会（2612，高中地理教资认可待确认）",
+      "org": "嘉兴南湖高新区实验学校",
+      "headcount": "1人（岗位编码2612）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2622",
+      "title": "初中社会1（2622，高中地理教资认可待确认）",
+      "org": "嘉兴南湖实验学校",
+      "headcount": "1人（岗位编码2622）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2623",
+      "title": "初中社会2（2623，高中地理教资认可待确认）",
+      "org": "嘉兴南湖实验学校",
+      "headcount": "1人（岗位编码2623）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2632",
+      "title": "初中社会1（2632，高中地理教资认可待确认）",
+      "org": "嘉兴市实验初级中学教育集团",
+      "headcount": "3人（岗位编码2632）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2633",
+      "title": "初中社会2（2633，高中地理教资认可待确认）",
+      "org": "嘉兴市实验初级中学教育集团",
+      "headcount": "1人（岗位编码2633）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2639",
+      "title": "初中社会（2639，高中地理教资认可待确认）",
+      "org": "嘉兴市南湖区新丰镇中学",
+      "headcount": "1人（岗位编码2639）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2640",
+      "title": "初中社会（2640，高中地理教资认可待确认）",
+      "org": "嘉兴市南湖区大桥镇中学",
+      "headcount": "1人（岗位编码2640）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "jiaxing-nanhu-2027-social-2645",
+      "title": "初中社会（2645，高中地理教资认可待确认）",
+      "org": "嘉兴市南湖区七星中学",
+      "headcount": "1人（岗位编码2645）",
+      "deadline": "2026-12-14",
+      "match": "可尝试",
+      "recruitChannel": "统一招考",
+      "interviewMode": "需线下面试",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "人文地理硕士与师范本科符合专业学历范围，但初中社会对高中地理教资的认可须先确认，且待遇未披露、最低服务5年。本批须先参加12月19日笔试，入围后12月27日还需赴南湖面试，复审可委托代审；在教资未获确认前不建议专程去，先网报咨询并权衡两次跨城路费。",
+      "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html"
+    },
+    {
+      "id": "ccgmb-fujian-wuyishan-technical-campus-2027",
+      "title": "武夷山办事处技术岗（2027届，地理学类方向待确认）",
+      "org": "中化地质矿山总局福建地质勘查院（中化明达〔福建〕地质勘测有限公司）",
+      "headcount": "3人",
+      "deadline": "2027-05-30",
+      "match": "备选",
+      "recruitChannel": "校园招聘",
+      "interviewMode": "未说明",
+      "travelAdvice": "拿到正式面试再去",
+      "travelReason": "地理学大类和2027届有报名依据，但农业地质与测绘实作和你的研究方向存在差距，竞争力中等偏弱，武夷山属县级市且野外工作强度、待遇和合同尚待确认。先网申及线上笔试，获得正式面试通知并核实专业认可与现场必要性后，再衡量跨省路费。",
+      "url": "https://www.fjhgdky.com/portal/article/index/id/1371.html"
+    },
+    {
+      "id": "ccgmb-fujian-ecological-field-campus-2027",
+      "title": "生态环境事业部野外技术岗（2027届，地理学类方向待确认）",
+      "org": "中化地质矿山总局福建地质勘查院（中化明达〔福建〕地质勘测有限公司）",
+      "headcount": "2人",
+      "deadline": "2027-05-30",
+      "match": "备选",
+      "recruitChannel": "校园招聘",
+      "interviewMode": "未说明",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "专业大类有依据，但岗位侧重岩土评价和一线勘察，与你人文地理研究及一般GIS基础的技能差距较大；仅明确福建，待遇、驻场和合同未说明。不建议为宣讲或未确认的机会专程跨省，先书面确认专业认可、技术培训与实际工作条件。",
+      "url": "https://www.fjhgdky.com/portal/article/index/id/1371.html"
+    },
+    {
+      "id": "ccgmb-fujian-marine-geology-campus-2027",
+      "title": "海洋地质工作总站技术岗（2027届，地理学类方向待确认）",
+      "org": "中化地质矿山总局福建地质勘查院（中化明达〔福建〕地质勘测有限公司）",
+      "headcount": "6人",
+      "deadline": "2027-05-30",
+      "match": "备选",
+      "recruitChannel": "校园招聘",
+      "interviewMode": "未说明",
+      "travelAdvice": "不建议专程去",
+      "travelReason": "海洋产业链研究可展示调研和写作能力，但不能替代海洋地质、勘查和出海技术训练，实际岗位竞争力偏弱；地点、待遇及合同尚未明确。不建议仅因海洋名称或机构高薪表专程赴闽，先确认人文地理方向、培训安排与现场工作强度。",
+      "url": "https://www.fjhgdky.com/portal/article/index/id/1371.html"
+    }
+  ],
+  "teacher": {
+    "date": "2026-12-11",
+    "branch": "geography-teachers",
+    "baselineCount": 117,
+    "counts": {
+      "addedCandidates": 9,
+      "addedHeadcount": 12,
+      "changed": 0,
+      "removed": 0,
+      "newCampusRecruitment": 0,
+      "newUnifiedExamPositions": 9,
+      "newOfficialExclusions": 1
+    },
+    "verified": [
+      {
+        "url": "https://www.nanhu.gov.cn/col/col1229282431/art/2026/art_b6d06548f8264401a5026a7bb7ae56be.html",
+        "publishedAt": "2026-12-04",
+        "retrieval": "正常公开GET200，官方正文完整读取；官网附件1的全部51行9列、唯一工作表、全部合并范围已用openpyxl typed读取，附件2/3/4的全部段落含表格原XML文本已提取读取，未声称渲染了Word模板。",
+        "attachmentSheet": "岗位要求表",
+        "rows": [
+          {
+            "row": 13,
+            "code": 2610,
+            "org": "清华附中嘉兴实验学校",
+            "title": "初中社会",
+            "headcount": 2,
+            "degree": "仅研究生"
+          },
+          {
+            "row": 15,
+            "code": 2612,
+            "org": "嘉兴南湖高新区实验学校",
+            "title": "初中社会",
+            "headcount": 1,
+            "degree": "仅研究生"
+          },
+          {
+            "row": 25,
+            "code": 2622,
+            "org": "嘉兴南湖实验学校",
+            "title": "初中社会1",
+            "headcount": 1,
+            "degree": "本科及以上"
+          },
+          {
+            "row": 26,
+            "code": 2623,
+            "org": "嘉兴南湖实验学校",
+            "title": "初中社会2",
+            "headcount": 1,
+            "degree": "仅研究生"
+          },
+          {
+            "row": 35,
+            "code": 2632,
+            "org": "嘉兴市实验初级中学教育集团",
+            "title": "初中社会1",
+            "headcount": 3,
+            "degree": "本科及以上"
+          },
+          {
+            "row": 36,
+            "code": 2633,
+            "org": "嘉兴市实验初级中学教育集团",
+            "title": "初中社会2",
+            "headcount": 1,
+            "degree": "仅研究生"
+          },
+          {
+            "row": 42,
+            "code": 2639,
+            "org": "嘉兴市南湖区新丰镇中学",
+            "title": "初中社会",
+            "headcount": 1,
+            "degree": "仅研究生"
+          },
+          {
+            "row": 43,
+            "code": 2640,
+            "org": "嘉兴市南湖区大桥镇中学",
+            "title": "初中社会",
+            "headcount": 1,
+            "degree": "仅研究生"
+          },
+          {
+            "row": 48,
+            "code": 2645,
+            "org": "嘉兴市南湖区七星中学",
+            "title": "初中社会",
+            "headcount": 1,
+            "degree": "仅研究生"
+          }
+        ],
+        "headcount": 12,
+        "criteria": "2027届硕士+师范类本科学历学位；地理学一级学科，2027年8月31日前取得学历学位教资；普通话非语文二乙；年龄1987-12-04及后；无院校层次/英语/荣誉/党员硬限制。教资仅“相应”，初中社会接受高中地理待确认，均可尝试非强匹配。",
+        "schedule": "12/14 15:00网报止，每人1岗；12/15 9—15复审可委托；12/19 9—11笔试；12/27南湖区线下面试，5年服务。",
+        "attachmentUrls": [
+          {
+            "url": "https://www.nanhu.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6DORzPQsDEd4%2BPfmfHjT5VMO2hjmU9%2FUylO6RHIxjP4etzSboITfm7EXIYWhZvS2x4J66GIXNwoJU0H7qrOcpSIxykeosdtDu3RB0wB9WFLq1PZP3CfhPmStb44rQWOh%2Bnb22WYpci%2Fzo%2F50KQiHFag%3D&fileName=%E9%99%84%E4%BB%B61%EF%BC%9A2027%E5%B9%B4%E5%98%89%E5%85%B4%E5%B8%82%E5%8D%97%E6%B9%96%E5%8C%BA%E9%83%A8%E5%88%86%E5%AD%A6%E6%A0%A1%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E6%99%AE%E9%80%9A%E9%AB%98%E6%A0%A1%E4%BC%98%E7%A7%80%E5%BA%94%E5%B1%8A%E6%AF%95%E4%B8%9A%E7%94%9F%E8%AE%A1%E5%88%92%E5%8F%8A%E5%B2%97%E4%BD%8D%E8%A6%81%E6%B1%82%E8%A1%A8.xlsx",
+            "title": "附件1：2027年嘉兴市南湖区部分学校公开招聘普通高校优秀应届毕业生计划及岗位要求表.xlsx"
+          },
+          {
+            "url": "https://www.nanhu.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6DORzPQsDEd4%2BPfmfHjT5VPtG9MZpC46D41VFw8%2BWB4zUvic3sujm2FhPklLAYxJ%2FbYE%2Bn6JDHMJuJgKcKjYHlcXfYm8phTXAazjY7rnN3At1PZP3CfhPmStb44rQWOh%2Bnb22WYpci%2Fzo%2F50KQiHFag%3D&fileName=%E9%99%84%E4%BB%B62%EF%BC%9A2027%E5%B9%B4%E5%8D%97%E6%B9%96%E5%8C%BA%E9%83%A8%E5%88%86%E5%AD%A6%E6%A0%A1%E5%85%AC%E5%BC%80%E6%8B%9B%E8%81%98%E4%BC%98%E7%A7%80%E5%BA%94%E5%B1%8A%E6%AF%95%E4%B8%9A%E7%94%9F%E6%8A%A5%E5%90%8D%E7%99%BB%E8%AE%B0%E8%A1%A8.docx",
+            "title": "附件2：2027年南湖区部分学校公开招聘优秀应届毕业生报名登记表.docx"
+          },
+          {
+            "url": "https://www.nanhu.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6DORzPQsDEd4%2BPfmfHjT5VP%2FqJMfLuuQMEdp0nromC0bTUekWUgzPBdwmNVJA8tHaDHjn24FlNdAIkW7kg6RkVsXfYm8phTXAazjY7rnN3At1PZP3CfhPmStb44rQWOh%2Bnb22WYpci%2Fzo%2F50KQiHFag%3D&fileName=%E9%99%84%E4%BB%B63%EF%BC%9A2027%E5%B9%B4%E6%99%AE%E9%80%9A%E9%AB%98%E6%A0%A1%E6%AF%95%E4%B8%9A%E7%94%9F%E8%AF%81%E6%98%8E%EF%BC%88%E6%A0%B7%E5%BC%A0%EF%BC%89.docx",
+            "title": "附件3：2027年普通高校毕业生证明（样张）.docx"
+          },
+          {
+            "url": "https://www.nanhu.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6DORzPQsDEd4%2BPfmfHjT5VNI5xcp%2F%2BwQtPyHr%2BbDNiZZcqzezv9ChifhIvcUFx%2FeK4zyZAljTrVkLlY%2B8kqp4NEXfYm8phTXAazjY7rnN3At1PZP3CfhPmStb44rQWOh%2Bnb22WYpci%2Fzo%2F50KQiHFag%3D&fileName=%E9%99%84%E4%BB%B64%EF%BC%9A%E6%9C%AA%E5%B0%B1%E4%B8%9A%E6%89%BF%E8%AF%BA%E4%B9%A6%EF%BC%88%E6%A0%B7%E5%BC%A0%EF%BC%89.docx",
+            "title": "附件4：未就业承诺书（样张）.docx"
+          }
+        ],
+        "correctionSearch": "关键词交叉未检到已改变本批条件的更正，未将无搜索命中称作全站无补充。"
+      }
+    ],
+    "excluded": [
+      {
+        "url": "https://www.sipac.gov.cn/yqjyj/jszp/202612/2f55898413d94c2ea54a23a36ecdd311.shtml",
+        "org": "苏州工业园区开放大学附属综合高中",
+        "title": "地理教师",
+        "count": 1,
+        "publishedAt": "2026-12-10",
+        "reason": "园区教育局原文明确民办非营利高级中学、合同聘任，不在地理教师编/公办招聘/央国企范围；不能信第三方公立国有标签。不将全12学科计为12个地理排除。",
+        "fullOfficialBodyRead": true
+      }
+    ],
+    "pending": [
+      {
+        "title": "江苏省昆山中学、昆山震川高级中学公开招聘2027年高层次优秀毕业生",
+        "url": "http://www.ks.gov.cn/kss/c113150/202612/aa4d00c422734b1898cae98c17771279.shtml",
+        "note": "官方正文正常公开GET可读，岗位附件PDF本分支未完整读取；索引未见地理不能据此确定整公告排除，不晋级。"
+      },
+      {
+        "title": "扬州大学附属中学地理教师3人",
+        "url": "https://jyj.yangzhou.gov.cn/zfxxgk/fdzdgknr/tzgg/art/2026/art_e2bfa00bbb1e41b8a359656e38be2f8d.html",
+        "note": "延续昨日奖项五选一未确认及旧doc指南未完整解析的待核，不擅认用户奖项，不计今日新增或新排除。"
+      }
+    ],
+    "searchCoverage": {
+      "priority": [
+        "天津",
+        "苏州",
+        "无锡",
+        "常州",
+        "杭州",
+        "湖州",
+        "嘉兴",
+        "太原",
+        "晋城",
+        "长治"
+      ],
+      "supplement": [
+        "南京",
+        "宁波",
+        "扬州"
+      ],
+      "sourceLayers": [
+        "政府教育人社公开栏目",
+        "公办学校",
+        "高校就业线索",
+        "第三方仅发现线索"
+      ],
+      "limitations": "有界城市/学科/日期关键词交叉，并非逐家全站穷尽。南湖公告从第三方回溯到政府正文及4官方附件，其他未闭环不凑数；既有南京嘉兴市直属义乌等不重复新增。"
+    },
+    "cloud": {
+      "newLeadIds": 0,
+      "promotedFromNewCloudLeads": 0,
+      "excludedNewCloudLeads": 0,
+      "note": "南湖来自本轮人工检索，不冒称云端新增；12条云线索消失不是已核岗位下架。"
+    },
+    "patches": [],
+    "historicalExclusionsRecounted": 0
+  },
+  "enterprise": {
+    "date": "2026-12-11",
+    "branch": "geography-enterprise-campus",
+    "baselineCount": 117,
+    "counts": {
+      "added": 0,
+      "changed": 0,
+      "removed": 0,
+      "newCandidates": 0,
+      "newOfficialSpecificPostExclusions": 0,
+      "newConfirmedClosedAnnouncementGroups": 1,
+      "historicalExclusionsRecounted": 0
+    },
+    "patches": [],
+    "priorityInvestigations": [
+      {
+        "org": "中国冶金地质总局",
+        "notice": "https://www.cmgb.com.cn/content/2026/09-25/7509048960149884928.html",
+        "poster": "https://www.cmgb.com.cn/upload/2026/09-25/08-39-290805-1339035691.jpg",
+        "posterRead": "正常下载并view_image完整查看。原图仅2027校园招聘宣传和国聘入口，无具体岗位、专业、名额、薪酬或招满日期。不能把海报视完整具体岗位公告。",
+        "officialEntry": "https://cmgb.iguopin.com/",
+        "publicApiChecks": [
+          {
+            "url": "https://gp-api.iguopin.com/api/activity/exclusive/v1/info?domain=cmgb",
+            "method": "公开GET",
+            "status": 200,
+            "apiCode": 200,
+            "result": "确认中国冶金地质总局招聘平台，官方关联company_id10685371887083812，校招projectId219373076767310338及jobCampus入口。配置宣传siderTitle141/146不是当前已核可报数。"
+          },
+          {
+            "url": "https://gp-api.iguopin.com/api/jobs/v1/project-job",
+            "method": "按公开前端API定义POST只读查询，project_id数组；无关键字及地理/规划各1次",
+            "status": 200,
+            "apiCode": 200,
+            "result": "三次total0/listnull；不得推断全集团没有岗位，可能页面范围或项目过滤不同，未获取具体JD。首次字符串项目参数400后按前端数组修正，不绕登录或访问控制。"
+          }
+        ],
+        "decision": "继续待核，不认定人文地理可报或全部不符；不采用机构硕士17—26万元或北京落户承诺。"
+      },
+      {
+        "org": "紫金矿业集团股份有限公司",
+        "officialEntry": "https://join.zjky.cn/",
+        "todayResult": "正常公开Node请求两次fetch failed，没有读到今日具体JD。昨日公开初始化曾确认行政文秘类MJ001981 open，但专业、地点、截止、合同主体仍缺官方详情，不能用第三方专业不限/作品案例条件晋级。",
+        "decision": "旧待核，不把昨日open状态冒称今天完整重验；不默认央企，也不凭股份名称判控制性质。"
+      },
+      {
+        "org": "中国能源建设集团有限公司",
+        "officialEntry": "https://ceec.iguopin.com/",
+        "httpStatus": 200,
+        "todayResult": "官网仅JS启用壳，没有取得集团所属具体人文地理JD。中国能建华东院官方检索命中2027原文，但直接GET失败；索引新能源资源工程师偏GIS等，不能当人文地理符合或作正式具体排除。",
+        "secondaryOfficialUrl": "https://www.ecepdi.ceec.net.cn/art/2026/8/27/art_14300_2518515.html",
+        "decision": "保留待核。"
+      },
+      {
+        "org": "中国电建集团成都勘测设计研究院有限公司",
+        "officialEntry": "https://www.hotjob.cn/wt/chidi/web/index/campus",
+        "httpStatus": 200,
+        "htmlLength": 125246,
+        "todayResult": "正常GET完整读取页面但岗位表为item.postName等占位模板，未取得真实JD；昨日10/15与机构12/31截止冲突仍未闭环，无新延期证据。",
+        "decision": "未新增，不把模板或首页成功当岗位核验。"
+      }
+    ],
+    "officialClosedAnnouncement": {
+      "org": "江苏省规划设计集团有限公司",
+      "url": "https://www.jspdg.com/article.php?id=1106",
+      "officialIndex": "https://www.jspdg.com/article_category.php?id=26",
+      "publishedAt": "2026-10-12",
+      "deadline": "2026-10-31",
+      "read": "官方正文和全部正文岗位表完整读取，招聘栏目最新仍该2027简章，未见后续延期公告（仅本次栏目可读范围，不穷尽全站）。",
+      "qualification": "2027年10月以前取得学历学位，本硕普通高等教育；省属国企体系，集团及各子公司岗位需区分。",
+      "relevantRows": [
+        {
+          "org": "江苏省城镇与乡村规划设计院有限公司",
+          "title": "城乡规划与设计（城市更新、城市设计）",
+          "city": "南京",
+          "channel": "校园招聘",
+          "major": "明确人文地理，硕士及以上",
+          "row": "3.2"
+        },
+        {
+          "org": "江苏省城镇与乡村规划设计院有限公司",
+          "title": "城乡规划与设计（智慧城市规划与设计方向）",
+          "city": "南京",
+          "channel": "校园招聘",
+          "major": "明确人文地理，硕士及以上",
+          "row": "3.3"
+        },
+        {
+          "org": "苏州城乡治理科技有限公司",
+          "title": "策划设计",
+          "city": "苏州",
+          "channel": "校园招聘",
+          "major": "本科及以上、专业不限，人文地理等优先；熟练本专业辅助绘图及办公软件，策划设计实习优先",
+          "row": "9.5"
+        }
+      ],
+      "decision": "3个相关行均在已截止公告内，不入jobs；按1个过期公告组计，不把全集团招聘总数或全部社招行当今日新排除，也不与第三方所谓仍开放自动同步。"
+    },
+    "otherClues": [
+      {
+        "org": "广东省建筑设计研究院集团股份有限公司",
+        "url": "https://job.tju.edu.cn/recruitment/content/type/2/id/6728.html",
+        "sourceLayer": "天津大学就业网雇主2027简章",
+        "read": "今日完整正文读取，2027最高学历毕业窗口，专业总池含人文地理与城乡规划，长期邮箱及官方网投https://gdadri.zhiye.com/。",
+        "gap": "仍是多单位多方向综合简章，没有拆到接受人文地理硕士的具体岗及实际劳动主体、地点；不得把高达35万的优才计划当一般岗月薪或本人保底薪资，不因10/28宣讲曾举行要求到场。",
+        "decision": "只线索，无新增。"
+      },
+      {
+        "org": "陕西文化产业投资控股（集团）有限公司",
+        "url": "https://scc.hnu.edu.cn/detail/company?company_id=326104",
+        "sourceLayer": "湖南大学就业网公司主页",
+        "read": "今日实际打开可读为公司简介及2025/2024历史招聘，搜索索引27年17人专业池未在当前详情展开。",
+        "gap": "未读到当前27具体岗、专业与期限，不以搜索缓存或公司标签生成新岗位。",
+        "decision": "待核。"
+      },
+      {
+        "org": "中国能建湖南院",
+        "url": "https://www.hepdi.ceec.net.cn/",
+        "read": "官方搜索索引可见2027招聘，但直接打开不可读；高校人才429006仅作线索。",
+        "gap": "14岗位集团/全专业池地理标签不能证明某个具体岗接受人文地理。",
+        "decision": "待核。"
+      },
+      {
+        "org": "天津市水务规划勘测设计有限公司",
+        "url": "https://www.ccthr.com/ccthr/jyfw/zpgg/index.shtml",
+        "read": "公开检索发现12/7原发布栏目及附件1线索，附件索引显示水工、水文、农田水利规划和高年资测量等。",
+        "gap": "本分支未完整阅读原公告及PDF所有页，未将索引当全表资格闭环，未计具体排除；工程规划名称不是人文地理当然可报。",
+        "decision": "待核，非新增。"
+      }
+    ],
+    "existingHandling": "广州出版社编辑及校对2岗已在117基线，不重复新增；未声称今日全文重验。中化福建院由根代理核，不重复工作和计数。未因今天没检索到而删除任何旧岗，不追加日更important。",
+    "coverage": {
+      "directions": [
+        "出版地图教育内容",
+        "区域产业与土地",
+        "能源工程",
+        "海洋研究",
+        "集团截图补核"
+      ],
+      "channels": [
+        "官方单位公告/招聘平台/公开前端只读API",
+        "天津大学及湖南大学就业网",
+        "国家大学生就业服务平台与国聘检索",
+        "第三方只作线索"
+      ],
+      "limits": "有界检索约7分钟，不称逐家全部地区/全国穷尽；云端新增ID0，不重复昨天排除；当前具体岗未闭环则不凑数。"
+    },
+    "safety": "不写GitHub或jobs，不登录、申请、联系单位、上传私人材料；仅公开访问及本地研究记录。"
+  },
+  "publicInstitutions": {
+    "date": "2026-12-11",
+    "branch": "geography-public-research-science",
+    "baselineCount": 117,
+    "counts": {
+      "added": 0,
+      "changed": 0,
+      "removed": 0,
+      "newConfirmedExcludedPositionRows": 6,
+      "newConfirmedExcludedHeadcount": 7
+    },
+    "jobs": [],
+    "patches": [],
+    "newConfirmedExclusions": [
+      {
+        "org": "中国科学院文献情报中心／中国科学院项目管理中心",
+        "title": "项目管理岗",
+        "headcount": 2,
+        "url": "https://las.cas.cn/edu/rczp/202612/t20261210_8323541.html",
+        "publishedAt": "2026-12-10",
+        "deadline": "2026-12-18",
+        "officialBodyRead": true,
+        "readMethod": "官方HTTPS检索正文+正常HTTP GET200全文",
+        "reason": "面向院属事业单位岗位聘用；要求北京常住户口、中共党员、近三年考核合格且1年以上重大科技项目管理经验。党员硬限已足以排除地理用户，不能将新事业编公告当2027校招。",
+        "nature": "事业编制，合同管理",
+        "attachmentNote": "附件为岗位应聘申请表，本轮未打开；未将该表当资格证据。排除仅依据明确的官方正文硬限制。"
+      },
+      {
+        "org": "中国科学院文献情报中心／中国科学院项目管理中心",
+        "title": "综合管理岗",
+        "headcount": 1,
+        "url": "https://las.cas.cn/edu/rczp/202612/t20261210_8323541.html",
+        "publishedAt": "2026-12-10",
+        "deadline": "2026-12-18",
+        "officialBodyRead": true,
+        "reason": "同公告面向院属事业单位，要求北京常住户口、中共党员、近三年考核合格且1年以上相关管理工作经验。不能因为综合管理名称不限具体专业就忽略党员硬限。",
+        "nature": "事业编制，合同管理"
+      },
+      {
+        "org": "中国科学院文献情报中心",
+        "title": "情报研究部：生物科技战略情报研究",
+        "headcount": 1,
+        "url": "https://www.las.cas.cn/edu/rczp/202612/t20261204_8321547.html",
+        "publishedAt": "2026-12-04",
+        "deadline": "2026-12-21",
+        "officialBodyRead": true,
+        "reason": "硬性博士研究生，生物技术、生物工程、情报学等相关专业。硕士人文地理不符合，产业链研究经历不等于生物技术专业。",
+        "nature": "项目聘用，非在编"
+      },
+      {
+        "org": "中国科学院文献情报中心",
+        "title": "情报研究部：战略前沿科技战略情报研究岗",
+        "headcount": 1,
+        "url": "https://www.las.cas.cn/edu/rczp/202612/t20261204_8321547.html",
+        "publishedAt": "2026-12-04",
+        "deadline": "2026-12-21",
+        "officialBodyRead": true,
+        "reason": "硬性博士，计算机科学技术、电子信息、信息管理及AI/大数据等相关方向，不符合硕士地理条件。",
+        "nature": "项目聘用，非在编"
+      },
+      {
+        "org": "中国科学院文献情报中心",
+        "title": "知识产权研究部：知识产权情报分析",
+        "headcount": 1,
+        "url": "https://www.las.cas.cn/edu/rczp/202612/t20261204_8321547.html",
+        "publishedAt": "2026-12-04",
+        "deadline": "2026-12-21",
+        "officialBodyRead": true,
+        "reason": "硬性博士及理工相关背景，并有3年以上专利导航工作经验等要求；不把普通科研文献检索或未公开成果替代岗位资格。",
+        "nature": "项目聘用，非在编"
+      },
+      {
+        "org": "中国科学院文献情报中心",
+        "title": "计量与评价部：文献数据治理与增值研发岗",
+        "headcount": 1,
+        "url": "https://www.las.cas.cn/edu/rczp/202612/t20261204_8321547.html",
+        "publishedAt": "2026-12-04",
+        "deadline": "2026-12-21",
+        "officialBodyRead": true,
+        "reason": "硬性博士，计算机、电子信息、图书情报档案类且3年以上经历；硕士学历不符合。",
+        "nature": "项目聘用，非在编"
+      }
+    ],
+    "otherRowsReviewed": [
+      {
+        "url": "https://www.las.cas.cn/edu/rczp/202612/t20261204_8321547.html",
+        "rows": "（一）至（五）",
+        "positions": 5,
+        "headcount": 8,
+        "result": "官方全文全部读到。均博士、特别优秀者可放宽硕士，重点计算机/软件/AI/数据/情报算法工程与Python开发，不把硕士例外当人文地理自动认可。未声明2027受理/延迟到岗，保持不晋级；不与后4个硬博士排除重复计数。"
+      }
+    ],
+    "pending": [
+      {
+        "org": "中国科学院地理科学与资源研究所",
+        "title": "自然灾害研究课题组行政财务助理",
+        "headcount": 1,
+        "url": "https://igsnrr.cas.cn/news/zp/202612/t20261203_8319670.html",
+        "publishedAt": "2026-12-03",
+        "officialBodyRead": true,
+        "httpStatus": 200,
+        "degree": "本科及以上",
+        "major": "财会、法律、管理等相关背景优先，非排他专业要求",
+        "age": "不超过35周岁",
+        "nature": "非事业编，劳务派遣公司签合同，不解决北京户口",
+        "duties": "行政财务报销、项目合同预算档案、学术会务科学考察、成果整理及对外联络",
+        "salary": "面议",
+        "deadline": null,
+        "result": "至招到合适者止，未写2027毕业生受理或2027年7月到岗窗口。不能因不限届别就认定能等待毕业，不晋级；专业优先和过往工作经历均不是硬性党员限制。"
+      },
+      {
+        "org": "天津市测绘院有限公司（天津海河设计集团体系，具体主体待原文）",
+        "title": "2027技术开发／测绘生产／金宇技术开发线索",
+        "officialPortal": "https://tjch.hotjob.cn/",
+        "officialWebsite": "http://www.tjch.com.cn/",
+        "portalStatus": "正常GET200，3520字节招聘官网壳；公司官网16秒超时。",
+        "leads": [
+          "https://m.fenbi.com/page/exam-information-detail/468848958528512",
+          "https://career.csu.edu.cn/job/view/id/1202981",
+          "https://www.tjrszp.com/job/detail-287343.html"
+        ],
+        "reportedEvidence": "转载列地理学一级、最高学历2027年1月1日—12月31日毕业；第三方又有10年以上经历占位、截止11/8、2027/10/21等互相冲突，不采用。",
+        "result": "未取得具体官方JD、当前截止和劳动主体闭环，不能计入岗位；不把7月社会招聘11/30截止借给2027岗位，也不只因GIS一般预先排掉全部岗位。该企业方向已转根，防重复。"
+      }
+    ],
+    "officialSourcesRead": [
+      {
+        "url": "http://las.cas.cn/edu/rczp/",
+        "httpStatus": 200,
+        "finding": "完整人才招聘栏目及12/10岗位聘用、12/4项目聘用原文；HTTPS www站请求失败后正常HTTP可读，未绕权限。"
+      },
+      {
+        "url": "https://igsnrr.cas.cn/news/zp/",
+        "httpStatus": 200,
+        "finding": "完整官方招聘栏目，最新12/3行政财务助理、12/1交通产业行政助理及11月科研/博后。12/3原文全文已读；12/1为历史待核不重复新增。"
+      }
+    ],
+    "searchScope": {
+      "priorityKeywords": [
+        "天津",
+        "苏州",
+        "无锡",
+        "常州",
+        "杭州",
+        "湖州",
+        "嘉兴",
+        "太原",
+        "晋城",
+        "长治"
+      ],
+      "supplementalKeywords": [
+        "北京",
+        "南京",
+        "扬州",
+        "全国其他"
+      ],
+      "directions": [
+        "自然资源土地资产",
+        "区域产业研究",
+        "公办博物馆科普",
+        "高校科研行政助理"
+      ],
+      "limits": "有界关键词和官方栏目交叉核验，不称逐一覆盖全部地区或全国机构。"
+    },
+    "unresolvedLeadHandoff": {
+      "org": "江苏省规划设计集团",
+      "leadUrl": "https://hera-webapp.fenbi.com/api/article/detail?app=web&id=469725217575936",
+      "finding": "2027校招转载出现南京城乡规划与设计、苏州策划设计且列人文地理，已转根追原文；本公共分支未闭环不计新增。"
+    },
+    "countingNote": "仅本轮明确官方硬条件6个具体岗位7人计排除；12/4整公告9岗12人未整包计排除。旧北京医院127、延安4、厦大2026、广西过期不重复计数。云新增ID0，本分支没有云端晋级或新云排除；截止未知旧岗位均保留。无仓库、报名、私材或外部联系操作。"
+  },
+  "rootFujian": {
+    "date": "2026-12-11",
+    "source": "https://www.fjhgdky.com/portal/article/index/id/1371.html",
+    "officialRead": {
+      "status": 200,
+      "bodyAndEmbeddedFourRowTable": true,
+      "independentAttachment": "无独立岗位附件，表内对应国聘链接"
+    },
+    "natureSource": "https://www.ccgmb.com/Unit_Overview/2672.html",
+    "natureRead": {
+      "status": 200,
+      "fullBodyRead": true,
+      "decision": "中化明达为央企体系平台，本院和其全资公司联合公告；type仅体系分类，未承诺事业编制或国企直签。"
+    },
+    "candidates": [
+      {
+        "id": "ccgmb-fujian-wuyishan-technical-campus-2027",
+        "title": "武夷山办事处技术岗（2027届，地理学类方向待确认）",
+        "headcount": "3人",
+        "major": "地理科学类，以及遥感科学与技术、测绘工程、地理信息科学、农业地质方向、地质与水文、海洋及资源环境地质方向等相关专业；国聘结构化曾列地理学类，人文地理学认可需确认",
+        "degree": "本科及以上",
+        "match": "备选",
+        "deadline": "2027-05-30",
+        "travelAdvice": "拿到正式面试再去"
+      },
+      {
+        "id": "ccgmb-fujian-ecological-field-campus-2027",
+        "title": "生态环境事业部野外技术岗（2027届，地理学类方向待确认）",
+        "headcount": "2人",
+        "major": "岩土工程、地质与水文、地球化学及地球物理、资源勘查、地理科学类、遥感、测绘、地理信息及海洋等相关专业；国聘结构化曾列地理学类，人文地理学认可需确认",
+        "degree": "仅研究生",
+        "match": "备选",
+        "deadline": "2027-05-30",
+        "travelAdvice": "不建议专程去"
+      },
+      {
+        "id": "ccgmb-fujian-marine-geology-campus-2027",
+        "title": "海洋地质工作总站技术岗（2027届，地理学类方向待确认）",
+        "headcount": "6人",
+        "major": "海洋地质、海洋科学、地质与勘查、水文、地球化学及地球物理、地理科学类、遥感、测绘及地理信息等相关专业；国聘结构化曾列地理学类，人文地理学认可需确认",
+        "degree": "仅研究生",
+        "match": "备选",
+        "deadline": "2027-05-30",
+        "travelAdvice": "不建议专程去"
+      }
+    ],
+    "priorEvidence": {
+      "date": "2026-12-10",
+      "description": "上次用户截图核验已读取国聘单位发布的三条具体岗公开索引，结构化地理学类；岗位原表地理科学类与最高学历专业认定边界明确提示。未以第三方摘要或图片薪资当官方资格。"
+    },
+    "todayDetailRead": {
+      "status": 200,
+      "result": "3个国聘具体页正常GET均只有1203字符JS壳，未冒称今日读到详情全文；官方本院正文和岗位表可读，当前官网报名区间内。"
+    },
+    "deadlineConflict": "本院原文及国聘详情正文至5/30，国聘结构化曾5/31，按较早5/30入库，重要项保留差异；非机构截图6/30。",
+    "counts": {
+      "newCampusPositions": 3,
+      "headcount": 11,
+      "cloudPromotions": 0,
+      "manualPriorPendingPromotions": 3
+    },
+    "restriction": "人文方向认可需确认；院与全资公司的合同主体和编制未明；野外/勘察/岩土/海洋地质技能中偏弱，未将养殖产业链研究等同技术资格；未替用户网申、联系或上传。"
+  },
+  "rootIndependentNanhu": {
+    "officialBodyRead": {
+      "status": 200,
+      "fullBody": true
+    },
+    "attachmentRead": "根独立typed检查唯一工作表51行9列、全部合并范围、9社会岗专业/学历/人数及末行；分支完整读取所有51行并展开学校合并及3份表单正文。",
+    "rows": [
+      13,
+      15,
+      25,
+      26,
+      35,
+      36,
+      42,
+      43,
+      48
+    ],
+    "result": "9岗12人，均列地理学一级；七个仅研究生、两个本科及以上，初中社会不等同纯地理教资认可。"
+  },
+  "exclusionCounting": {
+    "newConfirmedSpecificPostRows": 7,
+    "newConfirmedSpecificPostHeadcount": 8,
+    "newClosedAnnouncementGroups": 1,
+    "closedGroupRelevantRows": 3,
+    "cloudNewExclusions": 0,
+    "note": "CAS6行7人硬党员/博士，加园区民办学校地理1行1人；江苏规划按1个10/31过期公告组、相关3行单列，不累加全集团或与行人数混算。旧医疗127/延安/厦大/广西等不重计。"
+  },
+  "rootNcssCheck": {
+    "url": "https://ncss.cn/student/jobs/96HW28mUrnRqRneZutyHQV/detail.html",
+    "result": "完整可读为中国电子信息产业发展研究院2026校园招聘且职位已下线；地理学类相关岗位只作历史发现单位线索，不误套2027当前窗口，不入库或凑新增。"
+  },
+  "publicExamSchedule": {
+    "org": "教育科学出版社有限公司",
+    "url": "https://jybzp.chsi.com.cn/home/bul/notice/jgf6x2bprhr7ejcp",
+    "checkedAt": "2026-12-11",
+    "result": "官方完整GET200，12/12 13:30候考，14:00—15:30职业能力，15:40—17:40专业知识；双机位电脑Chrome及手机学信网App。预测试12/9—10已结束，未虚构补测或推定任何个人过审和确认状态。不是重新报名，不入jobs。"
+  },
+  "travelSummary": {
+    "newOnsiteTeacherPosts": 9,
+    "newWorthSpecialTrip": 0,
+    "nanhu": "需12/19笔试；12/15复审可委托；入围后12/27南湖面试。教资未确认前不建议专程出行；专业符合与竞争力、到场必要性分开。",
+    "fujian": "先网申和线上笔试，不承诺全线上；武夷山拿正式面试后再衡量，另2野外技术岗技能差距大不建议专程去。"
+  },
+  "preservation": "原117岗位对象完整保留。只更新本仓库jobs.json和本日审计；保留云端层，未混入财会个人条件，未联系单位或代投，未上传私人论文/数据/地图。"
+}

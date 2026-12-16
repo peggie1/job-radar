@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-16",
+  "repository": "peggie1/job-radar",
+  "baseline": {
+    "jobsBlobSha": "50b002d2dbcea7c04a606bac7aa1054a9d555a07",
+    "count": 127
+  },
+  "result": {
+    "added": 3,
+    "addedHeadcount": 17,
+    "changed": 2,
+    "removed": 28,
+    "total": 102,
+    "newCampusRecruitment": 0,
+    "newUnifiedExamPositions": 3,
+    "nearSevenDayDeadline": 18,
+    "unknownDeadline": 57
+  },
+  "cloud": {
+    "snapshotUpdatedAt": "北京时间 2026-12-16 19:13",
+    "totalLeads": 215,
+    "successfulSources": 10,
+    "configuredSources": 96,
+    "connectedSources": 70,
+    "partialOrManualSources": 60,
+    "newOrSeen": 75,
+    "comparisonSnapshot": "2026-12-14",
+    "newLeadAnnouncements": 1,
+    "removedLeadIds": 8,
+    "promotedNewCloudLeads": 0,
+    "excludedNewCloudLeads": 1,
+    "excludedSpecificPositionRows": 2,
+    "reason": "北京市中医药研究所新公告正文及全部2岗附件已核：均限博士，且仅接受医学相关专业；不因机构名称判断。没有地理、行政或科普可报岗位。",
+    "note": "215为云端待核线索池，不是全国可报岗位总量；75为newOrSeen，不是新增职位。云端采集层保持原样；线索消失不作为删除已核岗位依据。"
+  },
+  "added": [
+    {
+      "id": "jinhua-wucheng-2027-junior-social-studies-pool",
+      "org": "金华市婺城区教育局所属学校（初中社会统一学科池）",
+      "title": "初中社会教师（统一学科池，7人）",
+      "headcount": "7（同一初中社会学科池：金华九中1、婺城中学2、成美中学2、婺州外国语学校2）",
+      "deadline": "2026-12-24",
+      "url": "https://www.wuch.gov.cn/col/col1229567473/art/2026/art_95fbc9f274e542828f13c89374b9daca.html",
+      "recruitChannel": "统一招考",
+      "travelAdvice": "未评估"
+    },
+    {
+      "id": "jinhua-development-zone-2027-highschool-geography-1",
+      "org": "金华经济技术开发区九峰职校",
+      "title": "高中地理教师（九峰职校，1人）",
+      "headcount": "1",
+      "deadline": "2026-12-24",
+      "url": "https://rsj.jinhua.gov.cn/col/col1229708695/art/2026/art_70692432f3fb4815ac8fda528a391045.html",
+      "recruitChannel": "统一招考",
+      "travelAdvice": "未评估"
+    },
+    {
+      "id": "jinhua-development-zone-2027-junior-socialstudies-9",
+      "org": "金华经济技术开发区南苑中学、十五中学、丽泽中学",
+      "title": "初中社会教师（南苑中学、十五中学、丽泽中学，9人统一择岗）",
+      "headcount": "9（南苑3、十五3、丽泽3）",
+      "deadline": "2026-12-24",
+      "url": "https://rsj.jinhua.gov.cn/col/col1229708695/art/2026/art_70692432f3fb4815ac8fda528a391045.html",
+      "recruitChannel": "统一招考",
+      "travelAdvice": "未评估"
+    }
+  ],
+  "changed": [
+    {
+      "id": "gzpress-editor-campus-2027",
+      "org": "广州出版社有限公司（广州新华出版发行集团校招）",
+      "title": "编辑岗（广州出版社，2027届）",
+      "reason": "官网原岗位已完整可读，替换旧高校转载URL及公告日期，非新增岗位；其余有效信息和旅行建议不变。",
+      "url": "https://www.gzxhcbfx.com/news_detail/662.html"
+    },
+    {
+      "id": "gzpress-proofreader-campus-2027",
+      "org": "广州出版社有限公司（广州新华出版发行集团校招）",
+      "title": "校对岗（广州出版社，2027届）",
+      "reason": "官网原岗位已完整可读，替换旧高校转载URL及公告日期，非新增岗位；其余有效信息和旅行建议不变。",
+      "url": "https://www.gzxhcbfx.com/news_detail/663.html"
+    }
+  ],
+  "removed": [
+    {
+      "id": "hhpdi-urban-rural-planning-13-campus-2027",
+      "org": "湖南省水利水电勘测设计规划研究总院有限公司",
+      "title": "城乡规划设计岗（城乡水务和建筑设计院，序号13）",
+      "deadline": "2026-12-15",
+      "url": "https://www.hhpdi.com/gnxc/zpypy/content_13369"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-01",
+      "org": "南京市第一中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号1）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-04",
+      "org": "南京外国语学校",
+      "title": "高中地理教师（2027应届可报，岗位表序号4）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-05",
+      "org": "南京师范大学附属中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号5）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-07",
+      "org": "南京市玄武高级中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号7）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-10",
+      "org": "南京航空航天大学附属高级中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号10）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-11",
+      "org": "南京市第二十七高级中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号11）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-13",
+      "org": "南京市文枢高级中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号13）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-15",
+      "org": "南京田家炳高级中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号15）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-16",
+      "org": "南京市第二十九中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号16）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-17",
+      "org": "南京市宁海中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号17）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-19",
+      "org": "南京大学附属中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号19）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-20",
+      "org": "南京市第六十六中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号20）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-22",
+      "org": "南京市第一中学思益科学高级中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号22）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-23",
+      "org": "南京市栖霞中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号23）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "nanjing-2026dec-highschool-geography-26",
+      "org": "南京市梅山高级中学",
+      "title": "高中地理教师（2027应届可报，岗位表序号26）",
+      "deadline": "2026-12-15",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography1-xiuzhou",
+      "org": "嘉兴市秀州中学",
+      "title": "高中地理教师1（统一招聘后择岗：嘉兴市秀州中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography1-senior",
+      "org": "嘉兴高级中学",
+      "title": "高中地理教师1（统一招聘后择岗：嘉兴高级中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography1-tsinghua",
+      "org": "清华附中嘉兴实验高级中学",
+      "title": "高中地理教师1（统一招聘后择岗：清华附中嘉兴实验高级中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography1-no3",
+      "org": "嘉兴市第三中学",
+      "title": "高中地理教师1（统一招聘后择岗：嘉兴市第三中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography1-no4",
+      "org": "嘉兴市第四高级中学",
+      "title": "高中地理教师1（统一招聘后择岗：嘉兴市第四高级中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography1-no5",
+      "org": "嘉兴市第五高级中学",
+      "title": "高中地理教师1（统一招聘后择岗：嘉兴市第五高级中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography2-senior",
+      "org": "嘉兴高级中学",
+      "title": "高中地理教师2（统一招聘后择岗：嘉兴高级中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "jiaxing-municipal-2027-geography2-no4",
+      "org": "嘉兴市第四高级中学",
+      "title": "高中地理教师2（统一招聘后择岗：嘉兴市第四高级中学）",
+      "deadline": "2026-12-15",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html"
+    },
+    {
+      "id": "ningbo-qianwan-junior-shezheng1-2027-first",
+      "org": "宁波前湾新区教育文体和旅游局下属学校",
+      "title": "初中社政1（2027届，教资学科认定待确认）",
+      "deadline": "2026-12-15",
+      "url": "http://www.qianwan.gov.cn/col/col1229023676/art/2026/art_5a2fe1fd63b748d9b363ff88b0590eda.html"
+    },
+    {
+      "id": "ningbo-qianwan-junior-shezheng2-2027-first",
+      "org": "宁波前湾新区教育文体和旅游局下属学校",
+      "title": "初中社政2（2027届，教资学科认定待确认）",
+      "deadline": "2026-12-15",
+      "url": "http://www.qianwan.gov.cn/col/col1229023676/art/2026/art_5a2fe1fd63b748d9b363ff88b0590eda.html"
+    },
+    {
+      "id": "yiwu-2027-first-highschool-geography",
+      "org": "义乌市教育局所属公办学校（具体学校选岗时公布）",
+      "title": "高中地理教师（义乌第一批统一选岗，7人）",
+      "deadline": "2026-12-16",
+      "url": "https://www.yw.gov.cn/col/col1229129404/art/2026/art_67381d40c58545e0a4a86613a8a0a538.html"
+    },
+    {
+      "id": "yiwu-2027-first-junior-geography",
+      "org": "义乌市教育局所属公办学校（具体学校选岗时公布）",
+      "title": "初中地理教师（义乌第一批统一选岗，8人）",
+      "deadline": "2026-12-16",
+      "url": "https://www.yw.gov.cn/col/col1229129404/art/2026/art_67381d40c58545e0a4a86613a8a0a538.html"
+    }
+  ],
+  "expiredOfficialEvidence": [
+    {
+      "group": "南京15条",
+      "url": "https://edu.nanjing.gov.cn/bsfw/zpzk/202612/t20261203_6054501.html",
+      "exactApplicationDeadline": "2026-12-15 16:00",
+      "evidence": "本次403；沿用12月14日完整官方正文及附件核验，未因未重搜到删除。缴费另至12月16日20:00，触发时亦已过，不误当报名延长。"
+    },
+    {
+      "group": "嘉兴直属8条择岗展示",
+      "url": "https://jyj.jiaxing.gov.cn/col/col1569764/art/2026/art_cafd6c63716c72bdeb1f7de5c351b12f.html",
+      "exactApplicationDeadline": "2026-12-15 15:00",
+      "evidence": "本次原文GET200完整读取；择岗记录不等于8次独立报名。"
+    },
+    {
+      "group": "前湾初中社政2条",
+      "url": "http://www.qianwan.gov.cn/col/col1229023676/art/2026/art_5a2fe1fd63b748d9b363ff88b0590eda.html",
+      "exactApplicationDeadline": "2026-12-15 16:00",
+      "evidence": "本次原文GET200完整读取；后续12月21—22日缴费不能当作报名未截止。"
+    },
+    {
+      "group": "湖南水利城乡规划1条",
+      "url": "https://www.hhpdi.com/gnxc/zpypy/content_13369",
+      "exactApplicationDeadline": "2026-12-15 17:30",
+      "evidence": "本次官方正文完整读取，截止未变。"
+    },
+    {
+      "group": "义乌高中及初中地理2条",
+      "url": "https://www.yw.gov.cn/col/col1229129404/art/2026/art_67381d40c58545e0a4a86613a8a0a538.html",
+      "exactApplicationDeadline": "2026-12-16 17:00",
+      "evidence": "本次官方正文两处精确到17:00，22:20后运行已过期；不按日期模糊下架。"
+    }
+  ],
+  "campusReport": {
+    "newVerifiedCampusJobs": 0,
+    "sourceCorrection": "广州出版社编辑、校对2条改为集团官方原岗位，公告原始日期2026-11-25；高校12月2日为转载日期，不算新增。",
+    "pending": "中城规划2027助理产业分析师已找到原官微精确URL，但验证页不可阅读全文，暂不晋级；深圳规院经济研究和云南南方地勘仍缺原始岗位闭环。"
+  },
+  "offlineReport": {
+    "newRecord": "婺城和金华开发区均先网报，之后本人现场资格复审及试讲；三条新岗位笔试同为2027-01-10 09:00—11:30，不能兼考。",
+    "existing": "南山12月26日深圳笔试，后续现场复审/面试可能需另次赴深；海宁12月27日笔试，1月9日复审、1月10日面试。没有虚构正式邀请。"
+  },
+  "travelReport": {
+    "wucheng": "地理本硕专业表有依据，但初中社会并非纯地理课，高中地理证对应认可必须先电话确认；能接受5年服务期后再安排笔试行程。",
+    "nanshan": "地理教师专业证书较匹配，事业编价值较高，但深圳往返及后续多次出行成本较高，先网报并按准考证确认笔试；不为普通宣讲会到场。",
+    "publishing": "广州出版社地理专业明确，先投递、确认合同主体待遇及正式面试形式，拿到正式面试再决定跨城。",
+    "developmentZone": "九峰职校高中地理专业及教资直接匹配，正式试讲有岗位价值，但首次赴考仍是笔试，先按准考证确认地点并评估5年服务及工资；初中社会须先确认教资认可，不为报名或普通宣讲会专程出行。"
+  },
+  "notices": [
+    {
+      "item": "深圳南山5个地理岗合计7人",
+      "action": "12月17日09:00开始报名，12月23日18:00截止；12月24日还须笔试网上确认。",
+      "url": "https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_13110128.html"
+    },
+    {
+      "item": "延安及丽水11条记录",
+      "action": "12月18日截止，具体时点以各条公告为准。"
+    },
+    {
+      "item": "海宁高中地理2池13人",
+      "action": "12月21日17:00报名截止；合并择岗，不是13次独立申请。",
+      "url": "https://jrrp.jiarrc.com/sole/13203/project/18044"
+    }
+  ],
+  "fewerThan10": {
+    "newConfirmedSpecificExclusions": 21,
+    "composition": "北京中医药所2岗（博士/专业）+婺城其他8类学科23人（专业）+开发区其他11岗45人（学科/教资）；旧下架28条另计，不混作新排除。",
+    "sourceLevelExpiredAnnouncements": 2,
+    "pendingNotCountedAsJobs": true,
+    "coverage": "优先10城组合、补充北京上海南京广州深圳及全国线索，交叉公办教师/公务事业/国企官方正文、岗位附件、NCSS与高校就业网；扩展教育出版、科普、土地资产、产业区域研究、海洋及高校管理。有限补检非逐城穷尽，不以检索方向数或宣讲场次数冒充新增岗位数。",
+    "limitations": "部分官微验证、JS前端壳、南京403及未确认的届别/专业/用工信息保留待核，不把第三方当原始公告。"
+  },
+  "developmentZoneVerification": {
+    "date": "2026-12-16",
+    "officialUrl": "https://rsj.jinhua.gov.cn/col/col1229708695/art/2026/art_70692432f3fb4815ac8fda528a391045.html",
+    "officialPublishedAt": "2026-12-15",
+    "officialBodyRead": true,
+    "attachmentSources": [
+      {
+        "url": "https://rsj.jinhua.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6LD7yKk%2Bvgj%2BWhZhuNs2Jr%2BqDb4jHgj2U8j0i6sSXnfz9WekHprtFcBMEAXYcVmodlpA73MLlJ1I0jg22Fm%2BZEVHSXqwDK7kgIUkN4H03LF4yzAqA%2FQPxcv79MGk2MAGwd0Qr3SpWvYwd6we4JHfB8o%3D&fileName=%E9%99%84%E4%BB%B61-%E6%8B%9B%E8%81%98%E8%AE%A1%E5%88%92%E5%8F%8A%E5%B2%97%E4%BD%8D%E8%A6%81%E6%B1%82.docx",
+        "title": "附件1-招聘计划及岗位要求.docx"
+      },
+      {
+        "url": "https://rsj.jinhua.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6LD7yKk%2Bvgj%2BWhZhuNs2Jr8fGEYbrBT%2BzbWSJ6Km1vsfSuE5l0d9YkrZ8qDoNk5MfYO%2FZjSJ2SoDnFCGEaU60g1HSXqwDK7kgIUkN4H03LF4yzAqA%2FQPxcv79MGk2MAGwd0Qr3SpWvYwd6we4JHfB8o%3D&fileName=%E9%99%84%E4%BB%B62-%E8%B5%84%E6%A0%BC%E5%A4%8D%E5%AE%A1%E8%A1%A8.docx",
+        "title": "附件2-资格复审表.docx"
+      },
+      {
+        "url": "https://rsj.jinhua.gov.cn/api-gateway/jpaas-web-server/front/document/download?fileUrl=YW5UzzlvCwcM%2FNHHX%2FtT6LD7yKk%2Bvgj%2BWhZhuNs2Jr%2BcOla%2FdvZ0KBtSuFQ6OsRXK%2FElquikcPmXQ1b9aEzEIE0d%2BYZrRsNGGFEK%2FLgXVupHSXqwDK7kgIUkN4H03LF4yzAqA%2FQPxcv79MGk2MAGwd0Qr3SpWvYwd6we4JHfB8o%3D&fileName=%E9%99%84%E4%BB%B63-%E8%B5%84%E6%A0%BC%E5%A4%8D%E5%AE%A1%E6%9D%90%E6%96%99%E6%B8%85%E5%8D%95.docx",
+        "title": "附件3-资格复审材料清单.docx"
+      }
+    ],
+    "attachmentCoverage": [
+      {
+        "file": "附件1-招聘计划及岗位要求.docx",
+        "actualFormat": "Word 97-2003 CFB，网页扩展名误为docx",
+        "method": "既有read-doc.py只读提取WordDocument与0Table，mainCharacters=937/extractedCharacters=937",
+        "rows": 13,
+        "headcount": 55
+      },
+      {
+        "file": "附件2-资格复审表.docx",
+        "actualFormat": "DOCX",
+        "method": "python-docx全段落与表格",
+        "fact": "报名岗位须与附件1一致；简历从高中起连续填写；2027年7月31日前毕业及取得教资承诺本人签署"
+      },
+      {
+        "file": "附件3-资格复审材料清单.docx",
+        "actualFormat": "DOCX",
+        "method": "python-docx全段落",
+        "fact": "已读全文，2027国内生推荐表+学籍报告+就业协议/网签截图/学校盖章说明、身份证、教资考试合格证明和普通话；在编需单位同意，美术专有限定"
+      }
+    ],
+    "candidatePositions": 2,
+    "candidateHeadcount": 10,
+    "excludedOtherPositions": 11,
+    "excludedOtherHeadcount": 45,
+    "exclusions": "其余11岗语文/英语/政治/历史/数学/科学/心理/体育/美术均非用户专业与教资；初中美术另外仅限浙江生源国家公费师范生。没有把55人全部视为可报。",
+    "selectedPositionEvidence": [
+      {
+        "position": "高中地理",
+        "headcount": 1,
+        "employer": "九峰职校（附件原称，五个高中学科共5人）",
+        "major": "本科地理科学；研究生地理学、学科教学（地理）",
+        "teacherQualification": "高中（原表合并单元格）",
+        "decision": "候选，专业和用户高中地理教资强匹配；年龄仍核"
+      },
+      {
+        "position": "初中社会",
+        "headcount": 9,
+        "employer": "南苑中学3、十五中学3、丽泽中学3",
+        "major": "地理科学本科/地理学研究生明确接受",
+        "teacherQualification": "初中及以上；正文要求学科匹配",
+        "decision": "候选但高中地理教资是否认可社会学科需主管部门确认，不保证资格通过"
+      }
+    ],
+    "schedule": {
+      "registration": "2026-12-18 09:00—2026-12-24 17:00",
+      "payment": "2026-12-25 09:00—2026-12-26 17:00",
+      "writtenExam": "2027-01-10 09:00—11:30",
+      "writtenSubject": "学科专业知识",
+      "interview": "模拟上课，合格70；时间地点后告",
+      "score": "笔试50%+面试50%",
+      "minimumServiceYears": 5,
+      "conflict": "与婺城同日线索需对照，不保证可兼考"
+    },
+    "scope": "正文+全部岗位附件+复审表及清单完整核验；没有报名、外联或上传个人资料；未修改jobs.json"
+  }
+}

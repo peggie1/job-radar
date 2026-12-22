@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-22",
+  "repository": "peggie1/job-radar",
+  "beforeCount": 105,
+  "afterCount": 122,
+  "newVerifiedCount": 26,
+  "newKnownHeadcount": 40,
+  "changedCount": 5,
+  "removedCount": 9,
+  "cloud": {
+    "updatedAt": "北京时间 2026-12-21 12:21",
+    "discoveredPoolCount": 187,
+    "successfulSources": 12,
+    "connectedSources": 70,
+    "totalSources": 96,
+    "partialOrManualSources": 58,
+    "newOrSeen": 87,
+    "newComparedWithPreviousSnapshot": 5,
+    "promotedFromCloud": 0,
+    "excludedNewCloudAnnouncements": 2,
+    "excludedSpecificPostsInThoseAnnouncements": 17,
+    "pendingNewCloudLeads": 3,
+    "notes": "新增云线索5条中两医院公告17岗位专业或博士/党员等硬限排除；南京聚合页及昆仑、八局三公司3条仍待核。人工补检新增26已核岗位，不是云晋级、不是全国总量；31条移出云池未用于删除已核有效岗位。"
+  },
+  "additions": [
+    {
+      "id": "haiyan-2027-first-17",
+      "title": "高中地理教师（17，两校统一择岗）",
+      "org": "海盐高级中学、海盐第二高级中学",
+      "headcount": "4人（两校各2人，合并岗位17）",
+      "deadline": "2026-12-29",
+      "url": "https://www.haiyan.gov.cn/col/col1229436899/art/2026/art_12f96914cad54b6c9b6e9a3c546ce995.html",
+      "recruitChannel": "校园招聘",
+      "match": "强匹配"
+    },
+    {
+      "id": "haiyan-2027-first-21",
+      "title": "初中社会教师1（21，博才中学）",
+      "org": "海盐县博才中学教育集团",
+      "headcount": "1人",
+      "deadline": "2026-12-29",
+      "url": "https://www.haiyan.gov.cn/col/col1229436899/art/2026/art_12f96914cad54b6c9b6e9a3c546ce995.html",
+      "recruitChannel": "校园招聘",
+      "match": "可尝试"
+    },
+    {
+      "id": "haiyan-2027-first-22",
+      "title": "初中社会教师2（22，两校统一择岗）",
+      "org": "海盐县武原中学教育集团、实验中学教育集团",
+      "headcount": "2人（两校各1人，合并岗位22）",
+      "deadline": "2026-12-29",
+      "url": "https://www.haiyan.gov.cn/col/col1229436899/art/2026/art_12f96914cad54b6c9b6e9a3c546ce995.html",
+      "recruitChannel": "校园招聘",
+      "match": "可尝试"
+    },
+    {
+      "id": "jinhua-no1-2027-geography-1",
+      "title": "地理教师（2027届校招，1人）",
+      "org": "浙江金华第一中学",
+      "headcount": "1人",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.jinhua.gov.cn/col/col1229708695/art/2026/art_4ddb7e4e4acd49c4a6fe1b1d67aa6688.html",
+      "recruitChannel": "校园招聘",
+      "match": "强匹配"
+    },
+    {
+      "id": "guangzhou-liwan-2026-second-8-11",
+      "title": "高中地理教师（8-11，2027届）",
+      "org": "广州市第四中学",
+      "headcount": "2人",
+      "deadline": "2026-12-23",
+      "url": "https://www.lw.gov.cn/ywdt/lwzp/content/post_11149617.html",
+      "recruitChannel": "校园招聘",
+      "match": "强匹配"
+    },
+    {
+      "id": "guangzhou-liwan-2026-second-29-11",
+      "title": "高中地理教师（29-11，2027届）",
+      "org": "广州市南海中学",
+      "headcount": "1人",
+      "deadline": "2026-12-23",
+      "url": "https://www.lw.gov.cn/ywdt/lwzp/content/post_11149617.html",
+      "recruitChannel": "校园招聘",
+      "match": "强匹配"
+    },
+    {
+      "id": "guangzhou-liwan-2026-second-9-2",
+      "title": "小学科学教师（9-2，2027届）",
+      "org": "广州市第四中学附属耀华小学",
+      "headcount": "1人",
+      "deadline": "2026-12-23",
+      "url": "https://www.lw.gov.cn/ywdt/lwzp/content/post_11149617.html",
+      "recruitChannel": "校园招聘",
+      "match": "可尝试"
+    },
+    {
+      "id": "guangzhou-liwan-2026-second-14-3",
+      "title": "小学科学教师（14-3，2027届）",
+      "org": "广州市荔湾区华侨小学",
+      "headcount": "1人",
+      "deadline": "2026-12-23",
+      "url": "https://www.lw.gov.cn/ywdt/lwzp/content/post_11149617.html",
+      "recruitChannel": "校园招聘",
+      "match": "可尝试"
+    },
+    {
+      "id": "guangzhou-liwan-2026-second-19-1",
+      "title": "小学科学教师（19-1，2027届）",
+      "org": "广州市荔湾区西关实验小学海北学校",
+      "headcount": "1人",
+      "deadline": "2026-12-23",
+      "url": "https://www.lw.gov.cn/ywdt/lwzp/content/post_11149617.html",
+      "recruitChannel": "校园招聘",
+      "match": "可尝试"
+    },
+    {
+      "id": "guangzhou-liwan-2026-second-31-3",
+      "title": "小学科学教师（31-3，2027届）",
+      "org": "中国教育科学研究院荔湾实验学校",
+      "headcount": "2人",
+      "deadline": "2026-12-23",
+      "url": "https://www.lw.gov.cn/ywdt/lwzp/content/post_11149617.html",
+      "recruitChannel": "校园招聘",
+      "match": "可尝试"
+    },
+    {
+      "id": "baotou-kundulun-2026h2-sx-10-geography",
+      "title": "中学地理教师（陕西师范大学考点序10，高校毕业生岗位）",
+      "org": "包头市昆都仑区教育局",
+      "headcount": 1,
+      "deadline": "2026-12-22",
+      "url": "https://kdl.gov.cn/xwdt/tzgg/202612/t20261217_995566.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "baotou-kundulun-2026h2-sx-9-geography",
+      "title": "中学地理教师（陕西师范大学考点序9，普通岗位）",
+      "org": "包头市昆都仑区教育局",
+      "headcount": 1,
+      "deadline": "2026-12-29",
+      "url": "https://kdl.gov.cn/xwdt/tzgg/202612/t20261217_995566.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "baotou-kundulun-2026h2-sx-19-science",
+      "title": "小学科学教师（陕西师范大学考点序19，高校毕业生岗位）",
+      "org": "包头市昆都仑区教育局",
+      "headcount": 2,
+      "deadline": "2026-12-22",
+      "url": "https://kdl.gov.cn/xwdt/tzgg/202612/t20261217_995566.html",
+      "recruitChannel": "统一招考",
+      "match": "可尝试"
+    },
+    {
+      "id": "baotou-kundulun-2026h2-sx-18-science",
+      "title": "小学科学教师（陕西师范大学考点序18，普通岗位）",
+      "org": "包头市昆都仑区教育局",
+      "headcount": 2,
+      "deadline": "2026-12-29",
+      "url": "https://kdl.gov.cn/xwdt/tzgg/202612/t20261217_995566.html",
+      "recruitChannel": "统一招考",
+      "match": "可尝试"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row7",
+      "title": "高中地理教师（直属学校2026年12月批，原表第7行）",
+      "org": "宁波市第三中学",
+      "headcount": "1",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row16",
+      "title": "高中地理教师（直属学校2026年12月批，原表第16行）",
+      "org": "宁波市李惠利中学",
+      "headcount": "1",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row34",
+      "title": "高中地理教师（直属学校2026年12月批，原表第34行）",
+      "org": "宁波市正始中学",
+      "headcount": "1",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row40",
+      "title": "高中地理教师（直属学校2026年12月批，原表第40行）",
+      "org": "宁波市鄞江中学",
+      "headcount": "1",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row43",
+      "title": "高中地理教师（直属学校2026年12月批，原表第43行）",
+      "org": "宁波市同济中学",
+      "headcount": "1",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row58",
+      "title": "高中地理教师（直属学校2026年12月批，原表第58行）",
+      "org": "宁波科创中学",
+      "headcount": "2",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row63",
+      "title": "高中地理教师（直属学校2026年12月批，原表第63行）",
+      "org": "宁波外事学校",
+      "headcount": "1",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row66",
+      "title": "高中地理教师（直属学校2026年12月批，原表第66行）",
+      "org": "宁波市鄞州职业教育中心学校",
+      "headcount": "1",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row67",
+      "title": "高中地理教师（直属学校2026年12月批，原表第67行）",
+      "org": "宁波职业技术大学附属中学",
+      "headcount": "2",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "ningbo-direct-2027-geography-row87",
+      "title": "高中地理教师（直属学校2026年12月批，原表第87行）",
+      "org": "宁波市姜山中学、宁波市咸祥中学",
+      "headcount": "2",
+      "deadline": "2026-12-22",
+      "url": "https://rsj.ningbo.gov.cn/col/col1229676740/art/2026/art_ccd744d748064c78a94f65cfb72003d0.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "lanxi-2027-first-high-geography-5",
+      "title": "普通高中地理教师（第一批序号5）",
+      "org": "兰溪市教育局所属学校（具体学校待选岗）",
+      "headcount": "2",
+      "deadline": "2026-12-23",
+      "url": "https://www.lanxi.gov.cn/col/col1229790877/art/2026/art_d0f1d44b44a04ada9a41a1100bf6cbc8.html",
+      "recruitChannel": "统一招考",
+      "match": "强匹配"
+    },
+    {
+      "id": "lanxi-2027-first-junior-social-15",
+      "title": "初中历史与社会教师（第一批序号15）",
+      "org": "兰溪市教育局所属学校（具体学校待选岗）",
+      "headcount": "2",
+      "deadline": "2026-12-23",
+      "url": "https://www.lanxi.gov.cn/col/col1229790877/art/2026/art_d0f1d44b44a04ada9a41a1100bf6cbc8.html",
+      "recruitChannel": "统一招考",
+      "match": "可尝试"
+    }
+  ],
+  "changes": [
+    {
+      "id": "shenzhen-nanshan-2027-geography-ns2026004c0002",
+      "change": "仅将过时的“报名尚未开始”改为“报名时间”，报名条件日期未变；南山原页本日访问失败，沿用前次完整正文+附件核验。"
+    },
+    {
+      "id": "shenzhen-nanshan-2027-geography-ns2026004c0038",
+      "change": "仅将过时的“报名尚未开始”改为“报名时间”，报名条件日期未变；南山原页本日访问失败，沿用前次完整正文+附件核验。"
+    },
+    {
+      "id": "shenzhen-nanshan-2027-geography-ns2026004c0080",
+      "change": "仅将过时的“报名尚未开始”改为“报名时间”，报名条件日期未变；南山原页本日访问失败，沿用前次完整正文+附件核验。"
+    },
+    {
+      "id": "shenzhen-nanshan-2027-geography-ns2026004c0142",
+      "change": "仅将过时的“报名尚未开始”改为“报名时间”，报名条件日期未变；南山原页本日访问失败，沿用前次完整正文+附件核验。"
+    },
+    {
+      "id": "shenzhen-nanshan-2027-geography-ns2026004c0155",
+      "change": "仅将过时的“报名尚未开始”改为“报名时间”，报名条件日期未变；南山原页本日访问失败，沿用前次完整正文+附件核验。"
+    }
+  ],
+  "removals": [
+    {
+      "id": "yanan-campus-2027-geography-27152",
+      "org": "清华大学附属中学文安驿学校",
+      "title": "高中地理教师（2027校园招聘，27152）",
+      "deadline": "2026-12-18",
+      "url": "http://www.yanan.gov.cn/xw/gggs/2125848524839989249.html",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "yanan-campus-2027-geography-27156",
+      "org": "富县高级中学",
+      "title": "地理教师（2027校园招聘，27156）",
+      "deadline": "2026-12-18",
+      "url": "http://www.yanan.gov.cn/xw/gggs/2125848524839989249.html",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "lishui-lsxyfz-geo-260507-2027",
+      "org": "丽水学院附属高级中学",
+      "title": "高中地理教师（260507）",
+      "deadline": "2026-12-18",
+      "url": "https://rsj.lishui.gov.cn/col/col1229574716/art/2026/art_6e9aa901472d4f749c28cb6629ffe41b.html",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "lishui-2high-geo-260513-2027",
+      "org": "丽水第二高级中学",
+      "title": "高中地理教师（260513）",
+      "deadline": "2026-12-18",
+      "url": "https://rsj.lishui.gov.cn/col/col1229574716/art/2026/art_6e9aa901472d4f749c28cb6629ffe41b.html",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "lishui-experimental-geo-260518-2027",
+      "org": "丽水市实验学校",
+      "title": "初中地理教师（260518）",
+      "deadline": "2026-12-18",
+      "url": "https://rsj.lishui.gov.cn/col/col1229574716/art/2026/art_6e9aa901472d4f749c28cb6629ffe41b.html",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "lishui-bnuexp-junior-geo-260527-2027",
+      "org": "北京师范大学丽水实验学校",
+      "title": "初中地理教师（260527）",
+      "deadline": "2026-12-18",
+      "url": "https://rsj.lishui.gov.cn/col/col1229574716/art/2026/art_6e9aa901472d4f749c28cb6629ffe41b.html",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "lishui-bnuexp-senior-geo-260532-2027",
+      "org": "北京师范大学丽水实验学校",
+      "title": "高中地理教师（260532）",
+      "deadline": "2026-12-18",
+      "url": "https://rsj.lishui.gov.cn/col/col1229574716/art/2026/art_6e9aa901472d4f749c28cb6629ffe41b.html",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "haining-2027-highschool-geography-21",
+      "org": "海宁市静安高级中学、海宁市南苑高级中学、海宁市紫微高级中学、海宁中学",
+      "title": "高中地理1（岗位序号21，4校合并择岗）",
+      "deadline": "2026-12-21",
+      "url": "https://jrrp.jiarrc.com/sole/13203/project/18044",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    },
+    {
+      "id": "haining-2027-highschool-geography-22",
+      "org": "海宁市高级中学、海宁市第一中学、海宁市静安高级中学、海宁市南苑高级中学、海宁市紫微高级中学",
+      "title": "高中地理2（岗位序号22，5校合并择岗）",
+      "deadline": "2026-12-21",
+      "url": "https://jrrp.jiarrc.com/sole/13203/project/18044",
+      "reason": "原公告报名已截止，本次原文正常GET再次确认；未见证实延期的补充。不影响已报名人员继续参加后续考核。"
+    }
+  ],
+  "sourceAudits": [
+    "海盐原公告+官方XLSX25岗位，核17/21/22共7人，其他22学科排除",
+    "金华一中原公告+官方DOCX，地理1人，其他6学科不符",
+    "荔湾原公告+官方岗位XLSX/单位XLSX/复审DOC，2高中地理3人+4小学科学6人（科学教资认可/补证待确认）",
+    "宁波主管原公告+官方XLSX，10岗位池13人；姜山/咸祥按原统一池去重",
+    "兰溪主管原公告+官方XLS，2池4人；初中科学1岗专业不符",
+    "昆都仑原公告+两官方PDF目视核验，4岗位6人；另2项目定向岗排除",
+    "天津第二批东丽/西青/北辰3区原报名须知与金华两原公告复核，日期未见变化",
+    "云新3公共与2企业线索；教育出版、科普、高校科研管理、自然资源/产业研究等补检，本轮未获新的合格企业具体岗位闭环"
+  ],
+  "hardExcludedSpecificPosts": {
+    "total": 48,
+    "breakdown": {
+      "两医院": 17,
+      "昆都仑项目定向": 2,
+      "兰溪初中科学": 1,
+      "海盐其他学科": 22,
+      "金华一中其他学科": 6
+    },
+    "note": "计数为本轮阅读的具体岗位类别，不按人数/招聘会场次计，不含既往排除旧公告。"
+  },
+  "todayNewCampus": {
+    "count": 10,
+    "knownHeadcount": 17,
+    "note": "按recruitChannel校园招聘枚举统计：海盐3、金华一中1、荔湾6；统一招考16另列，不混称校招。"
+  },
+  "needsOnsite": [
+    "宁波12/25金华现场确认、初定12/26金华笔试，试讲另告",
+    "深圳南山12/26深圳笔试，12/24网上确认",
+    "海盐12/30–31资格确认可委托，1/9笔试、1/16试讲",
+    "兰溪及金华1/10笔试；昆都仑1/10西安笔试、入围后1/14复审",
+    "天津第二批6岗1/17 9–11笔试",
+    "荔湾、金华一中日期待通知，不可保证与其他考试不冲突"
+  ],
+  "travelAdvice": "教师地理专业及高中地理教资强匹配不等于录用概率；先网报，不为普通宣讲赴外地。先笔试的岗位按正式考试通知评估路费与时间；深圳12/26转天津12/27或金华12/26转天津属相邻日行程风险，不等于同日撞考或保证能兼考。科学/社会跨科教资须先确认，昆都仑编制未明确须核实。",
+  "limitations": "仍有效岗位全部保留；截止未知不作已截止删。12/22为报名日尚未过具体截止；宁波仅网报日未写小时且另有25日现场报名段，采用保守网报截止。云采集仅12/96成功，不声称全国已覆盖。未读取、上传或引用用户私人申请记录、论文、地图与身份证内容。JSON枚举/日期/去重校验122条0错误。"
+}

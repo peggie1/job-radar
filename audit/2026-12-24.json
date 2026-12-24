@@ -3,16 +3,16 @@
   "repository": "peggie1/job-radar",
   "baselineJobsSha": "edf2690ba18b152bb306e037bd5004a3103b1ca9",
   "before": 117,
-  "retained": 103,
+  "retained": 94,
   "added": 9,
-  "changed": 4,
-  "removed": 14,
-  "after": 112,
+  "changed": 0,
+  "removed": 23,
+  "after": 103,
   "addedHeadcount": 18,
   "addedRecruitChannels": {
     "校园招聘": 9
   },
-  "next7KnownDeadlines": 29,
+  "next7KnownDeadlines": 20,
   "cloud": {
     "rootProvided": true,
     "totalLeads": 167,
@@ -146,14 +146,81 @@
       "deadline": "2026-12-23",
       "reason": "原报名12月23日已截止，后续确认/审查不是新报名；未发现官方延期",
       "url": "https://www.lanxi.gov.cn/col/col1229790877/art/2026/art_d0f1d44b44a04ada9a41a1100bf6cbc8.html"
+    },
+    {
+      "id": "jinhua-wucheng-2027-junior-social-studies-pool",
+      "org": "金华市婺城区教育局所属学校（初中社会统一学科池）",
+      "title": "初中社会教师（统一学科池，7人）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://www.wuch.gov.cn/col/col1229567473/art/2026/art_95fbc9f274e542828f13c89374b9daca.html"
+    },
+    {
+      "id": "jinhua-development-zone-2027-highschool-geography-1",
+      "org": "金华经济技术开发区九峰职校",
+      "title": "高中地理教师（九峰职校，1人）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://rsj.jinhua.gov.cn/col/col1229708695/art/2026/art_70692432f3fb4815ac8fda528a391045.html"
+    },
+    {
+      "id": "jinhua-development-zone-2027-junior-socialstudies-9",
+      "org": "金华经济技术开发区南苑中学、十五中学、丽泽中学",
+      "title": "初中社会教师（南苑中学、十五中学、丽泽中学，9人统一择岗）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://rsj.jinhua.gov.cn/col/col1229708695/art/2026/art_70692432f3fb4815ac8fda528a391045.html"
+    },
+    {
+      "id": "tianjin-2027-second-dongli-geography-19",
+      "org": "天津市东丽区教育局所属中学段学校",
+      "title": "中学地理教师1（第二批序号19）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202612/t20261210_7685030.html"
+    },
+    {
+      "id": "tianjin-2027-second-dongli-geography-20",
+      "org": "天津市东丽区教育局所属中学段学校",
+      "title": "中学地理教师2（第二批序号20，应届）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202612/t20261210_7685030.html"
+    },
+    {
+      "id": "tianjin-2027-second-xiqing-xinghua-geography-83",
+      "org": "天津市西青区兴华中学",
+      "title": "中学地理教师（第二批序号83）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202612/t20261210_7685030.html"
+    },
+    {
+      "id": "tianjin-2027-second-xiqing-second-experimental-science-98",
+      "org": "天津市西青区第二实验小学",
+      "title": "小学科学教师（第二批序号98，地理教资学科认可待确认）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202612/t20261210_7685030.html"
+    },
+    {
+      "id": "tianjin-2027-second-beichen-geography-222",
+      "org": "天津市北辰区教育系统所属学校",
+      "title": "中学地理教师1（第二批序号222，应届）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202612/t20261210_7685030.html"
+    },
+    {
+      "id": "tianjin-2027-second-beichen-geography-223",
+      "org": "天津市北辰区教育系统所属学校",
+      "title": "中学地理教师2（第二批序号223，不限人员类别）",
+      "deadline": "2026-12-24",
+      "reason": "北京时间2026-12-24 21:08后复核：原新报名已于今日16:00或17:00结束；初审和缴费不是延长报名，未发现明确延期",
+      "url": "https://hrss.tj.gov.cn/ztzl/ztzl1/sydwgkzp/202612/t20261210_7685030.html"
     }
   ],
-  "changedIds": [
-    "tianjin-2027-second-beichen-geography-222",
-    "tianjin-2027-second-beichen-geography-223",
-    "tianjin-2027-second-dongli-geography-19",
-    "tianjin-2027-second-dongli-geography-20"
-  ],
+  "changedIds": [],
   "newIds": [
     "nantong-2027-geography-2027115",
     "nantong-2027-geography-2027125",
@@ -646,10 +713,10 @@
   "limitations": [
     "非全国全量，云端仍12月23日快照，11/96成功不代表覆盖充分",
     "旧记录未因本日未搜到或动态壳失败而删除；仅有明确过期/下线证据下架",
-    "个人报名未代办，未读取财会库，未上传研究材料"
+    "个人报名未代办，地理未使用财会人物条件；财会在独立阶段读取和提交，未上传研究材料"
   ],
   "validation": {
-    "count": 112,
+    "count": 103,
     "errors": []
   },
   "teacherAudit": {
@@ -840,5 +907,40 @@
       "nantong-2027-geography-2027446",
       "nantong-2027-geography-2027447"
     ]
+  },
+  "intradayFirstCommit": {
+    "sha": "96045832360981cf50167af067b3c88579b7391a",
+    "after": 112,
+    "changed": 4,
+    "removed": 14
+  },
+  "intradayStatisticsOnly": 4,
+  "eveningClosure": {
+    "checkedAt": "北京时间2026-12-24 21:08后",
+    "additionalRemoved": 9,
+    "sources": [
+      {
+        "url": "https://zxbm.tjtalents.com.cn/wsbm_ggfb/beifang/WebPage.aspx?id=2e8bab0db51049ab8e152a784331ae9c",
+        "status": 200
+      },
+      {
+        "url": "https://www.wuch.gov.cn/col/col1229567473/art/2026/art_95fbc9f274e542828f13c89374b9daca.html",
+        "status": 200,
+        "deadlineEvidence": [
+          "审查 此次招聘采用网上报名的形式，请报名的考生按照以下程序进行报考。 1. 注册及报名 时间： 2026 年 12 月 18 日 9 时 —12 月 24 日 16 时。 网址：登录浙江省通用招聘网报平台（ http://qssy.zjks.com ） 报考人员注册个人真实信息后，选择招聘单位和符合条件的岗位进行报名",
+          "传使用官方网站提供的 “ 照片审核处理工具 ” 处理后的本人近期照片。 2. 资格初审 时间： 2026 年 12 月 18 日 9 时 —12 月 24 日 17 时。 教育局对报考人员选定的岗位进行资格初审，报考人员可以上网查询结果及未通过初审的理由。通过初审的不能再改报考其他岗位，未通过资格初审，但仍在网上报名",
+          "期限（ 2026 年 12 月 18 日 9 时 —12 月 24 日 16 时）内的，可再次报名并接受资格初审。 报名人数不足招聘计划数 3 倍的岗位，将核减或取消招聘计划。招聘计划取消的报名人员，可自接到取消计划通知起 24 "
+        ]
+      },
+      {
+        "url": "https://rsj.jinhua.gov.cn/col/col1229708695/art/2026/art_70692432f3fb4815ac8fda528a391045.html",
+        "status": 200,
+        "deadlineEvidence": [
+          "报名网址：浙江省通用招聘网报平台（ http://qssy.zjks.com ） 报名时间： 2026 年 12 月 18 日 9 时 — 12 月 24 日 17 时 。 报考人员注册个人真实信息后，选择符合条件的岗位进行报名，每位 报考 人员限报一个岗位。仅注册不报岗位，视为无效报名。报名与考试使用的身份证号必须",
+          "由 ， 通过 资格 初审的不能再报考其他岗位 ； 未通过资格初审 的可在 报名 时间内 （ 202 6 年 12 月 18 日 9 时 — 12 月 24 日 17 时）再次报名并接受资格初审。 3. 网上缴费 时间： 202 6 年 12 月 25 日 9 时 — 12 月 26 日 17 时。 通过资格初审的 人"
+        ]
+      }
+    ],
+    "note": "不把当日截止视为全天有效；保留原报名人员后续提醒，未操作个人账户。"
   }
 }
